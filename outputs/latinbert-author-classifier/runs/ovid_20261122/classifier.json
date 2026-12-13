@@ -1,0 +1,12 @@
+{
+  "authors": [
+    "Horace",
+    "Propertius",
+    "Tibullus",
+    "Virgil"
+  ],
+  "held_author": "Ovid",
+  "entropy_rejection_threshold": 0.54886794090271,
+  "threshold_scope": "known validation love elegy, couplets",
+  "probabilities_calibrated": false
+}

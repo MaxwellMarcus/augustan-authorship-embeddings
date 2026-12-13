@@ -1,0 +1,20 @@
+{
+  "scope": "20 numbered poems and appended epitaph from supplied PDF only; no external comparison texts",
+  "model": "latincy/latin-bert",
+  "revision": "9059203ef18c6f284ef4524e15e325cfab567472",
+  "seed": 20261117,
+  "main_context_verses": 4,
+  "sensitivity_context_verses": 8,
+  "layer_sets": {"last4": [9,10,11,12], "middle4": [5,6,7,8]},
+  "main_layers": "last4",
+  "views": ["raw", "function", "mask50", "mask100"],
+  "mask50_replicates": 3,
+  "pooling": "Average subtokens within each word, then average words. Function and masked views pool retained function-word positions only. Poem vectors weight blocks by number of pooled words.",
+  "primary_comparison": "Cosine similarity after subtracting equally weighted mean of 21 poem vectors, separately in each representation. Also retain uncentered cosine matrices.",
+  "style_consensus": "Average off-diagonal percentile ranks of function, mask50 and mask100 centered similarities, then average this neural rank score with independent handcrafted structural similarity ranks. Heuristic descriptive score, not probability.",
+  "clustering": "Average linkage; inspect k=2..6 and silhouette descriptively, without choosing k to match conventional attributions",
+  "resampling": "500 block bootstrap replicates of existing 4-verse embeddings, conditional on observed text. Also 500 matched 4-verse block draws per poem.",
+  "short_text_rule": "Fewer than 12 verses is insufficient for stable individual attribution, regardless of apparent similarity",
+  "genre_check": "Repeat ranks/centering/clustering excluding VII and appended epitaph",
+  "validation_limit": "Within-poem split checks are diagnostics only; no verified same-author/different-poem controls and no calibrated authorship likelihoods"
+}

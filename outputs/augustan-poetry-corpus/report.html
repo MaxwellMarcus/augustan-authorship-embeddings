@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Augustan poetry corpus · v1</title><style>body{font:17px/1.65 Georgia,serif;color:#172f34;background:#f8f6ef;margin:0}main{max-width:1000px;margin:auto;padding:40px 28px 90px}h1,h2{font-family:system-ui,sans-serif;line-height:1.2}h1{font-size:38px;color:#155b62}h2{margin-top:46px;font-size:25px}a{color:#096877}table{border-collapse:collapse;width:100%;font:15px/1.5 system-ui}td,th{padding:9px 12px;border-bottom:1px solid #c8d1cc;text-align:left}th{background:#e0ebe5}tr:nth-child(even){background:#f1f2e9}code{font-size:13px;overflow-wrap:anywhere}strong{color:#0c4b51}</style><main><h1>Augustan poetry corpus · version 1</h1>
+<p>Built 17 November 2026. <strong>68,047 verse records, 572 poem/book/fragment documents, 20,967 conservatively filtered two-line training candidates.</strong> Thirteen named poets are represented, plus anonymous/disputed works and the original Book III targets. This is a substantial first collection, <strong>not yet all extant Augustan poetry</strong>. Some records remain provisional source lines rather than verified metrical verses. No fine-tuning or authorship evaluation has been run on this release.</p>
+<p><a href="inventory.json">Dataset inventory</a> · <a href="coverage_ledger.json">Coverage and remaining authors</a> · <a href="evaluation_plan.json">Evaluation design and split sizes</a> · <a href="source_manifest.json">Source provenance</a> · <a href="quality_audit.json">Quality audit</a></p>
+<h2>The contemporary test I recommend</h2>
+<p>The strongest scored test is to <strong>hide a securely attributed contemporary author from fine-tuning</strong>. Three prepared folds separately hide all Tibullus, all Propertius, or all Ovid. For the primary elegiac test, compare only elegiac units: can different poems by the hidden author cluster together, and remain distinguishable from poems by authors the model has learned? The held-out author is known to us, so this question has an answer we can score. Being famous does not invalidate that controlled test. “Unseen” means absent from supervised fine-tuning; LatinBERT may already have encountered these texts during pretraining.</p>
+<p>Each fold retains four other named training authors overall, but <strong>only two substantial elegists</strong>. That is a real limitation: a large number of line pairs does not create a large number of independent author styles. The folds test transfer; they cannot establish universal authorship accuracy. Three folds are separate runs of one proposed encoder, not an ensemble of different attribution methods.</p>
+<p><strong>Grattius</strong> is the strongest niche contemporary control found so far. His incomplete <em>Cynegetica</em> supplies 541 lines, and its Augustan dating is supported by Ovid’s testimony. I have permanently reserved all of it: 270 adjacent pairs, 258 without the current quality flags. However, it is a hunting poem in hexameters. Compare it against hexameter poetry, including didactic passages; otherwise meter or hunting vocabulary could masquerade as a new author’s style. Because only one work survives, even a successful result cannot fully separate author from work/topic. <a href="https://academic.oup.com/book/12660">Oxford’s scholarly collection on Grattius</a>.</p>
+<p><strong>Gallus</strong> is closer to the desired love-elegy control, but the preserved evidence is tiny: the nine principal papyrus lines and one separately quoted pentameter. The papyrus is split into its separate surviving groups, not treated as a continuous ten-line poem. Damaged verses retain flags. This is an exploratory probe, not an adequate accuracy benchmark. Four lines transmitted in Virgil and attributed to Gallus by Servius are recorded as contested testimony, not duplicated as secure Gallus training examples. <a href="https://livingpoets.awh.durham.ac.uk/w/index.php/Gallus%3A_A_Guide_to_Selected_Sources">Durham’s guide to the evidence</a>.</p>
+<p><strong>Anonymous elegy is useful as a challenge, not as ground truth.</strong> The 38-line <em>Copa</em> is included, along with the <em>Catalepton</em>, the <em>Elegies on Maecenas</em>, and other Appendix poems. The <em>Copa</em>’s authorship and date are disputed. The <em>Elegies on Maecenas</em> are particularly unsuitable as a securely Augustan control: the revised Oxford Classical Dictionary account places them after Seneca. They remain chronologically uncertain exploratory material, and no “Unknown” label is used as though all anonymous poems share an author. <a href="https://www.cambridge.org/core/journals/classical-quarterly/article/abs/copa/C25BF1241800F16897040E16B1DDF4C5">Copa scholarship</a>; <a href="https://academic.oup.com/edited-volume/61673/chapter-abstract/548753430">updated account of the Elegies on Maecenas</a>.</p>
+<p>The original Book III poems, including those associated with Sulpicia and Lygdamus, stay completely outside training and tuning. They are the eventual investigation, not a validation answer key. A later imperial poet is no longer the planned primary control.</p>
+<h2>What has been collected</h2>
+<table>
+<thead>
+<tr>
+<th>Attributed author / category</th>
+<th style="text-align: right;">Verse records</th>
+<th style="text-align: right;">Eligible training pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Albinovanus Pedo</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Cornelius Severus</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Gallus</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Germanicus</td>
+<td style="text-align: right;">725</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Grattius</td>
+<td style="text-align: right;">541</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Horace</td>
+<td style="text-align: right;">7,819</td>
+<td style="text-align: right;">2,022</td>
+</tr>
+<tr>
+<td>Maecenas</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Manilius</td>
+<td style="text-align: right;">4,297</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Ovid</td>
+<td style="text-align: right;">32,102</td>
+<td style="text-align: right;">10,129</td>
+</tr>
+<tr>
+<td>Propertius</td>
+<td style="text-align: right;">4,011</td>
+<td style="text-align: right;">1,966</td>
+</tr>
+<tr>
+<td>Sextilius Ena</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Tibullus</td>
+<td style="text-align: right;">1,245</td>
+<td style="text-align: right;">615</td>
+</tr>
+<tr>
+<td>Unknown</td>
+<td style="text-align: right;">4,327</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Virgil</td>
+<td style="text-align: right;">12,915</td>
+<td style="text-align: right;">6,235</td>
+</tr>
+</tbody>
+</table>
+<p>For the five major poets this expands the earlier sampled passages to full source texts: Tibullus I–II; all four books of Propertius; Virgil’s three major works; Horace’s six collections; and ten Ovidian works. “Full source text” does not mean a critical edition has no lacunae or omitted verses. The original edition and every retained line label are preserved. Propertius has 105 source sections, some belonging to the same poem; shared grouping prevents a/b subdivisions leaking across splits.</p>
+<p>Ovid’s <em>Amores</em> 3.5 and <em>Heroides</em> 15–21 are quarantined as disputed cases rather than given Ovid training labels. This is a conservative dataset decision, not a claim that the scholarly case is identical for each poem. The Appendix is similarly never labeled Virgil.</p>
+<p>Manilius and Germanicus are archived separately because their works cross or raise questions at the Augustan/Tiberian boundary, and their plain-text lineation still needs checking. Grattius’s numeric anchors were checked through line 541 and one explicit wrapped line repaired. Small witness quotations by Maecenas, Cornelius Severus, Albinovanus Pedo, and Sextilius Ena are retained as fragments, not training classes. Their collection is partial. Pedo’s Germanicus expedition fragment also carries a Tiberian-date caution.</p>
+<p>The coverage ledger lists missing fragmentary poets, including Varius, Valgius, Marsus, Macer, Rabirius, Montanus, and Augustus. Chronological boundary authors and lost/contested works need individual decisions. The MQDQ author index was used as a coverage reference; its poetry was not bulk downloaded.</p>
+<h2>Source checks and exclusions</h2>
+<p>The initial TEI extraction revealed malformed verse records in <em>Fasti</em>, <em>Tristia</em>, and <em>Ex Ponto</em>. Examples include <em>Fasti</em> 5.625 combining verse material, 5.662 including calendar headings, and <em>Tristia</em> 1.3.101 joining two verses. <strong>All three works are withheld from training pending independent lineation correction.</strong> <em>Tristia</em> remains reserved for a later work-transfer check, but is not yet ready to score. Earlier project comparisons involving those source passages should be revisited before being treated as evidence.</p>
+<p>The training filter additionally excludes marked lacunae, editorial deletions/additions, partial or suspiciously short/long lines, embedded numbers, duplicated line labels, repeated pair inputs, and complete verses shared across poem groups or with the target collection. These checks reduce contamination; they do not prove that every retained line is free from transcription error, allusion, or editorial influence.</p>
+<p>Pairs contain two adjacent source verses, with consecutive numeric labels and a consistent odd/even starting phase. Gaps and rearrangements are recorded rather than silently bridged. Elegiac pairs thus normally retain hexameter–pentameter order. Horace’s lyrics and mixed meters are collected but excluded from the initial elegiac/hexameter training pool. No pair crosses a source poem or book. Tiny fragments and anonymous collections are never silently stitched together.</p>
+<p>The normalized input lowercases, normalizes u/v and i/j, removes editorial punctuation, preserves the line break, and neutralizes literal author-name signatures. Original text is also retained. Metadata, titles, author labels, references, and source filenames are separate fields and must never be passed to LatinBERT.</p>
+<h2>Prepared training and evaluation structure</h2>
+<p>Use one LatinBERT encoder with a contrastive authorship objective. Positive examples should come from <strong>different poems by the same author</strong>; negative examples should use different authors with the same meter and similar token lengths. Sample authors evenly: otherwise Ovid dominates the training pool. Keep whole poem groups or epic books together. For a single-book poem, distant passages can supply a secondary within-work comparison, but not independent cross-work evidence.</p>
+<p>The three <code>fold_without_*.jsonl</code> files assign every eligible pair to train, validation, known-author test, or unseen-author test. Held-out authors have zero training or validation examples. Evaluate the main question using different poems, and summarize uncertainty by poem/author rather than pretending every couplet is an independent observation. Add work/book-holdout diagnostics before relying on results from poems within familiar collections.</p>
+<p>The evaluation should measure both whether unknown-author poems group together and whether the model separates them from known-author poems. It must allow rejection of all candidate authors. No rejection threshold has been selected, and anonymous or Book III outcomes must not be used to select one. With just three substantial elegists, fully independent same-meter calibration of unknown-author rejection is limited; report ranking/separation evidence before claiming a calibrated probability.</p>
+<h2>Files and reproduction</h2>
+<ul>
+<li><code>documents.jsonl</code>: original text, verse records, source labels, authorship/date status, poem groups.</li>
+<li><code>line_pairs.jsonl</code>: all candidate pairs, normalized model inputs, quality flags, and eligibility.</li>
+<li><code>training_pool.jsonl</code>: <strong>20,967</strong> eligible pairs; use an evaluation fold before training.</li>
+<li><code>fold_without_tibullus.jsonl</code>, <code>fold_without_propertius.jsonl</code>, <code>fold_without_ovid.jsonl</code>: group-preserving assignments.</li>
+<li><code>sources/</code>, <code>source_manifest.json</code>: saved source texts, exact repository revisions, hashes, attribution and licensing notes.</li>
+<li><code>quality_audit.json</code>, <code>coverage_ledger.json</code>: source anomalies and remaining coverage work.</li>
+<li><code>build_corpus.py</code>, <code>prepare_evaluation.py</code>, <code>validate_corpus.py</code>: reproducible build, split preparation, and validation.</li>
+</ul>
+<p>Rebuild with Python 3.11+ and lxml: <code>python build_corpus.py</code>, then <code>python prepare_evaluation.py</code>, then <code>python validate_corpus.py</code>. Source snapshots are bundled, so rebuilding needs no network. Report prose is an editorial description of version 1 and should be updated if the corpus changes.</p>
+<p>Perseus-derived material retains its repository’s CC BY-SA 4.0 notice and original edition/transcription credits. CLTK’s Latin Library snapshot carries Public Domain Mark 1.0. Other fragments retain their source-specific provenance; no single permissive license is asserted for every bundled source or the user-provided target text. The package is a local research dataset, not a newly published public corpus.</p></main></html>

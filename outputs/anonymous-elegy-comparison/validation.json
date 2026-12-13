@@ -1,0 +1,16 @@
+{
+  "documents": 49,
+  "used_pairs": 164,
+  "dimension": 768,
+  "finite_unit_vectors": true,
+  "unique_ids": true,
+  "duplicate_normalized_pairs": [],
+  "exact_known_reference_line_overlaps": [],
+  "all_training_ineligible": true,
+  "priapea_all_80_poems_parsed": true,
+  "priapea_elegiac_count": 34,
+  "source_lineation_preserved": true,
+  "independent_centroid_check": true,
+  "centroid_cosine_matrix_checked": true,
+  "comparison_figure_visually_checked": true
+}

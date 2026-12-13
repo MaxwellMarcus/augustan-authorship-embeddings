@@ -1,0 +1,85 @@
+{
+  "comparisons": [
+    {
+      "reference": "Tibullus",
+      "couplet": 0.9784536279286024,
+      "poem": 0.9769005679093664,
+      "poems": 16,
+      "couplets": 615
+    },
+    {
+      "reference": "Propertius",
+      "couplet": 0.9816207920515182,
+      "poem": 0.9816958618797655,
+      "poems": 92,
+      "couplets": 1966
+    },
+    {
+      "reference": "Remaining Propertius",
+      "couplet": 0.9815808242221651,
+      "poem": 0.9815055801833255,
+      "poems": 89,
+      "couplets": 1953
+    },
+    {
+      "reference": "Short Propertius",
+      "couplet": 0.9722796406754667,
+      "poem": 0.9727285856304927,
+      "poems": 3,
+      "couplets": 13
+    },
+    {
+      "reference": "Catalepton",
+      "couplet": 0.9773203832395942,
+      "poem": 0.9795046711491933,
+      "poems": 9,
+      "couplets": 62,
+      "lines": 124
+    },
+    {
+      "reference": "Catalepton (4–10 lines)",
+      "couplet": 0.9769145467036787,
+      "poem": 0.9770963379820075,
+      "poems": 6,
+      "couplets": 19,
+      "lines": 38
+    },
+    {
+      "reference": "Priapea",
+      "couplet": 0.9807955902185475,
+      "poem": 0.976766308986355,
+      "poems": 34,
+      "couplets": 96,
+      "lines": 192
+    },
+    {
+      "reference": "Priapea (4–10 lines)",
+      "couplet": 0.9790863934915801,
+      "poem": 0.9764517878423113,
+      "poems": 23,
+      "couplets": 61,
+      "lines": 122
+    },
+    {
+      "reference": "Synthetic poems",
+      "couplet": 0.9271066976543585,
+      "poem": 0.9235744627657032,
+      "poems": 6,
+      "couplets": 20
+    }
+  ],
+  "regrouping": {
+    "equal_couplet": {
+      "original_six_poems_vs_one_long_poem": 1.0000000000000004,
+      "max_coordinate_change": 0.0,
+      "sulpicia_vs_six_poems": 0.9271066976543585,
+      "sulpicia_vs_one_long_poem": 0.9271066976543585
+    },
+    "equal_poem": {
+      "original_six_poems_vs_one_long_poem": 0.9996390658559485,
+      "max_coordinate_change": 0.003726824028920904,
+      "sulpicia_vs_six_poems": 0.9235744627657032,
+      "sulpicia_vs_one_long_poem": 0.9253038449648728
+    }
+  }
+}

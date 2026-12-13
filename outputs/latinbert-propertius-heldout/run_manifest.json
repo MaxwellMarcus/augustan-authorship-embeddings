@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "seed": 20261118,
+  "device": "mps",
+  "base_weight_dtype": "torch.float16",
+  "adapter_dtype": "torch.float32",
+  "base_revision": "9059203ef18c6f284ef4524e15e325cfab567472",
+  "base_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+  "corpus_sha256": "2dd8d35fd71e6d3584504757545e4228aa4550f047a84755281f8fa489dcfe99",
+  "fold_sha256": "41d19ce6933bf7db8f09ea5384fc669efe2e6ca3e2216db4f734424c23bf9e47",
+  "hardware": {
+    "platform": "macOS-14.7.3-arm64-arm-64bit",
+    "memory_bytes": 19327352832
+  },
+  "versions": {
+    "torch": "2.7.1",
+    "transformers": "4.54.1",
+    "peft": "0.15.2",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.2",
+    "safetensors": "0.5.3"
+  },
+  "total_parameters": 111406848,
+  "trainable_parameters": 98304,
+  "trainable_percent": 0.08823874094346516,
+  "rank": 8,
+  "alpha": 16,
+  "layers": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "modules": [
+    "query",
+    "value"
+  ],
+  "quantization": "None; frozen fp16 weights, fp32 adapters/optimizer. Installed bitsandbytes 0.42 lacks GPU support here.",
+  "microbatch": 8,
+  "accumulation": 2,
+  "steps_max": 600,
+  "learning_rate": 0.0002,
+  "warmup_steps": 30,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "temperature": 0.1,
+  "mask_probability_non_function_words": 0.25,
+  "pooling": "Word-balanced mean of final-layer subtoken states; exclude special tokens; L2 normalize",
+  "pair_input": "[CLS] line 1 [SEP] line 2 [SEP], token types 0/1",
+  "max_sequence_tokens": 96,
+  "observed_train_validation_token_lengths": {
+    "min": 15,
+    "max": 32,
+    "median": 22.0
+  },
+  "selection": "Macro AUC across same-meter author verification strata, validation poems only; earliest checkpoint wins exact ties.",
+  "stop": "600 updates or time/memory limit; early stopping after 3 validations without improvement after step 300.",
+  "held_out_author": "Propertius",
+  "target_poems_used": false,
+  "training_counts": {
+    "Tibullus": 501,
+    "Virgil": 4861,
+    "Horace": 1439,
+    "Ovid": 6216
+  },
+  "split_counts": {
+    "train": 13017,
+    "validation": 2700,
+    "known_author_test": 3284,
+    "unknown_author_test": 1966
+  },
+  "caveat": "Held out from supervised adaptation, not guaranteed absent from base pretraining.",
+  "selected_step": 600,
+  "elapsed_training_seconds": 46.81246519088745
+}

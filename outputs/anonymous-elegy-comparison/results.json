@@ -1,0 +1,1935 @@
+{
+  "labels": [
+    "Sulpicia",
+    "Sulpicia (gender-swapped)",
+    "Garland",
+    "Tibullus",
+    "Propertius",
+    "Ovid",
+    "Catalepton",
+    "Inscriptions",
+    "Priapea",
+    "Catalepton (4–10 lines)",
+    "Priapea (4–10 lines)",
+    "Inscriptions (less edited)",
+    "Catalepton (without epilogue)",
+    "Priapea (without III)"
+  ],
+  "counts": {
+    "Sulpicia": {
+      "poems": 6,
+      "couplets": 20,
+      "lines": 40
+    },
+    "Garland": {
+      "poems": 5,
+      "couplets": 57,
+      "lines": 114
+    },
+    "Tibullus": {
+      "poems": 16,
+      "couplets": 615,
+      "lines": 1230
+    },
+    "Propertius": {
+      "poems": 92,
+      "couplets": 1966,
+      "lines": 3932
+    },
+    "Ovid": {
+      "poems": 69,
+      "couplets": 4195,
+      "lines": 8390
+    },
+    "Sulpicia (gender-swapped)": {
+      "poems": 6,
+      "couplets": 20,
+      "lines": 40
+    },
+    "Catalepton": {
+      "poems": 9,
+      "couplets": 62,
+      "lines": 124
+    },
+    "Inscriptions": {
+      "poems": 6,
+      "couplets": 6,
+      "lines": 12
+    },
+    "Priapea": {
+      "poems": 34,
+      "couplets": 96,
+      "lines": 192
+    },
+    "Catalepton (4–10 lines)": {
+      "poems": 6,
+      "couplets": 19,
+      "lines": 38
+    },
+    "Priapea (4–10 lines)": {
+      "poems": 23,
+      "couplets": 61,
+      "lines": 122
+    },
+    "Inscriptions (less edited)": {
+      "poems": 3,
+      "couplets": 3,
+      "lines": 6
+    },
+    "Catalepton (without epilogue)": {
+      "poems": 8,
+      "couplets": 60,
+      "lines": 120
+    },
+    "Priapea (without III)": {
+      "poems": 33,
+      "couplets": 91,
+      "lines": 182
+    }
+  },
+  "cosine": [
+    [
+      0.999999999999999,
+      0.9990818870546768,
+      0.9792861294284174,
+      0.9784536292435355,
+      0.9816208003866005,
+      0.9823236612891598,
+      0.9773203854140999,
+      0.9664793951656616,
+      0.9807955922650238,
+      0.9769145492095054,
+      0.9790863954577533,
+      0.9406349259033975,
+      0.9774482803800421,
+      0.9803696926617508
+    ],
+    [
+      0.9990818870546768,
+      0.9999999999999999,
+      0.9771183908619471,
+      0.9771198596483973,
+      0.9801261605837345,
+      0.980753634146007,
+      0.9771230093152039,
+      0.9664815638014798,
+      0.9801131587897411,
+      0.9781005882183414,
+      0.9781857669201415,
+      0.9408488119946956,
+      0.9772861598124858,
+      0.9796862340463828
+    ],
+    [
+      0.9792861294284174,
+      0.9771183908619471,
+      1.0000000000000002,
+      0.9944440206423906,
+      0.9920468612657668,
+      0.9919369246797713,
+      0.9815590097149068,
+      0.964771925403372,
+      0.9864290212882764,
+      0.9709344547541885,
+      0.9856096283484548,
+      0.946415176616628,
+      0.9815207701701767,
+      0.9862181357207411
+    ],
+    [
+      0.9784536292435355,
+      0.9771198596483973,
+      0.9944440206423906,
+      0.9999999999999999,
+      0.9970428235293779,
+      0.9961290655508707,
+      0.9860199628966972,
+      0.9661369938893931,
+      0.9885885950472099,
+      0.975920909598461,
+      0.9871038449783206,
+      0.9483467864619457,
+      0.9860219618080168,
+      0.9884889178461032
+    ],
+    [
+      0.9816208003866005,
+      0.9801261605837345,
+      0.9920468612657668,
+      0.9970428235293779,
+      1.0000000000000002,
+      0.9976439000017545,
+      0.9902557512283855,
+      0.9675398599497897,
+      0.990807498976144,
+      0.9815198156101356,
+      0.9888831176965173,
+      0.9469183356353739,
+      0.9902195769709047,
+      0.9907858334370662
+    ],
+    [
+      0.9823236612891598,
+      0.980753634146007,
+      0.9919369246797713,
+      0.9961290655508707,
+      0.9976439000017545,
+      1.0000000000000002,
+      0.9874387351426751,
+      0.9700576877501917,
+      0.992721234973218,
+      0.9812528119387257,
+      0.9913248217464904,
+      0.9505174944269219,
+      0.9873110328899645,
+      0.9926072824520549
+    ],
+    [
+      0.9773203854140999,
+      0.9771230093152039,
+      0.9815590097149068,
+      0.9860199628966972,
+      0.9902557512283855,
+      0.9874387351426751,
+      0.9999999999999998,
+      0.9549950615319241,
+      0.985548130523436,
+      0.9911290025112673,
+      0.9828567784733531,
+      0.9272257273168218,
+      0.9999268606436527,
+      0.9854623580165767
+    ],
+    [
+      0.9664793951656616,
+      0.9664815638014798,
+      0.964771925403372,
+      0.9661369938893931,
+      0.9675398599497897,
+      0.9700576877501917,
+      0.9549950615319241,
+      1.0,
+      0.9676455447403176,
+      0.9555931703522483,
+      0.9656122289828803,
+      0.9763272703491159,
+      0.9552549661276993,
+      0.9674478128690549
+    ],
+    [
+      0.9807955922650238,
+      0.9801131587897411,
+      0.9864290212882764,
+      0.9885885950472099,
+      0.990807498976144,
+      0.992721234973218,
+      0.985548130523436,
+      0.9676455447403176,
+      1.0,
+      0.9835258553727058,
+      0.9989473776763327,
+      0.9468901920807633,
+      0.9853665843476361,
+      0.9999200163688784
+    ],
+    [
+      0.9769145492095054,
+      0.9781005882183414,
+      0.9709344547541885,
+      0.975920909598461,
+      0.9815198156101356,
+      0.9812528119387257,
+      0.9911290025112673,
+      0.9555931703522483,
+      0.9835258553727058,
+      1.0000000000000004,
+      0.9799772739476132,
+      0.9304179240070424,
+      0.9910745714686412,
+      0.9833359973190362
+    ],
+    [
+      0.9790863954577533,
+      0.9781857669201415,
+      0.9856096283484548,
+      0.9871038449783206,
+      0.9888831176965173,
+      0.9913248217464904,
+      0.9828567784733531,
+      0.9656122289828803,
+      0.9989473776763327,
+      0.9799772739476132,
+      1.0000000000000004,
+      0.945491074827596,
+      0.982644797382942,
+      0.9988184802554461
+    ],
+    [
+      0.9406349259033975,
+      0.9408488119946956,
+      0.946415176616628,
+      0.9483467864619457,
+      0.9469183356353739,
+      0.9505174944269219,
+      0.9272257273168218,
+      0.9763272703491159,
+      0.9468901920807633,
+      0.9304179240070424,
+      0.945491074827596,
+      1.0,
+      0.9274455904580071,
+      0.9470975936852901
+    ],
+    [
+      0.9774482803800421,
+      0.9772861598124858,
+      0.9815207701701767,
+      0.9860219618080168,
+      0.9902195769709047,
+      0.9873110328899645,
+      0.9999268606436527,
+      0.9552549661276993,
+      0.9853665843476361,
+      0.9910745714686412,
+      0.982644797382942,
+      0.9274455904580071,
+      1.0000000000000007,
+      0.9852724804764206
+    ],
+    [
+      0.9803696926617508,
+      0.9796862340463828,
+      0.9862181357207411,
+      0.9884889178461032,
+      0.9907858334370662,
+      0.9926072824520549,
+      0.9854623580165767,
+      0.9674478128690549,
+      0.9999200163688784,
+      0.9833359973190362,
+      0.9988184802554461,
+      0.9470975936852901,
+      0.9852724804764206,
+      0.9999999999999997
+    ]
+  ],
+  "equal_poem_cosine": [
+    [
+      1.0000000000000002,
+      0.9989254353821985,
+      0.9783547581621921,
+      0.9769005679216005,
+      0.9816958612979797,
+      0.9816335411596102,
+      0.9795046705060272,
+      0.9651733579674834,
+      0.9767663083024823,
+      0.9770963373486838,
+      0.9764517871478385,
+      0.9384891966359311,
+      0.9800324056806916,
+      0.9763745036368802
+    ],
+    [
+      0.9989254353821985,
+      1.0000000000000004,
+      0.9758924499697488,
+      0.9754197565781131,
+      0.9800148166985873,
+      0.9798215615002724,
+      0.9802778262323723,
+      0.9648847308235114,
+      0.976145194162668,
+      0.9784976669761523,
+      0.9754597602716153,
+      0.9384592528899328,
+      0.9810347219131335,
+      0.9757578121043572
+    ],
+    [
+      0.9783547581621921,
+      0.9758924499697488,
+      0.9999999999999998,
+      0.9945066643039263,
+      0.9918597002945881,
+      0.9913781871761798,
+      0.9793659807538294,
+      0.9649641525173741,
+      0.9833626884681703,
+      0.9708712216269437,
+      0.9842065296375604,
+      0.946636933836578,
+      0.9785827628023468,
+      0.9830791645609711
+    ],
+    [
+      0.9769005679216005,
+      0.9754197565781131,
+      0.9945066643039263,
+      1.0,
+      0.9965147043204168,
+      0.9958672407536084,
+      0.9821676409306056,
+      0.9668805122233861,
+      0.9846255086771963,
+      0.9744982162775039,
+      0.9855501791256925,
+      0.9492245135043497,
+      0.9813313390127834,
+      0.9843798419215511
+    ],
+    [
+      0.9816958612979797,
+      0.9800148166985873,
+      0.9918597002945881,
+      0.9965147043204168,
+      0.9999999999999999,
+      0.99767599261212,
+      0.9875644319859296,
+      0.9684045952074724,
+      0.9870063290050219,
+      0.9809891474499305,
+      0.9872240616460634,
+      0.946973701349261,
+      0.9866871250751472,
+      0.986802386465995
+    ],
+    [
+      0.9816335411596102,
+      0.9798215615002724,
+      0.9913781871761798,
+      0.9958672407536084,
+      0.99767599261212,
+      1.0000000000000007,
+      0.9861075650606773,
+      0.9701794241490638,
+      0.9887019591530162,
+      0.9806134884673898,
+      0.9897786173994171,
+      0.9501651507305089,
+      0.9850547934279029,
+      0.9884397049088817
+    ],
+    [
+      0.9795046705060272,
+      0.9802778262323723,
+      0.9793659807538294,
+      0.9821676409306056,
+      0.9875644319859296,
+      0.9861075650606773,
+      1.0000000000000002,
+      0.9580773423857951,
+      0.9855606444282915,
+      0.9976526398972162,
+      0.9838103211374998,
+      0.9322629595690134,
+      0.9990837887427867,
+      0.9853505034599664
+    ],
+    [
+      0.9651733579674834,
+      0.9648847308235114,
+      0.9649641525173741,
+      0.9668805122233861,
+      0.9684045952074724,
+      0.9701794241490638,
+      0.9580773423857951,
+      1.0000000000000002,
+      0.9671163421346207,
+      0.9554719296982461,
+      0.964988926866302,
+      0.9763272722448586,
+      0.9589648836241758,
+      0.966926834715838
+    ],
+    [
+      0.9767663083024823,
+      0.976145194162668,
+      0.9833626884681703,
+      0.9846255086771963,
+      0.9870063290050219,
+      0.9887019591530162,
+      0.9855606444282915,
+      0.9671163421346207,
+      1.0,
+      0.9825235225388977,
+      0.9984307192797403,
+      0.9467098812167472,
+      0.9853443421341536,
+      0.9999717089500647
+    ],
+    [
+      0.9770963373486838,
+      0.9784976669761523,
+      0.9708712216269437,
+      0.9744982162775039,
+      0.9809891474499305,
+      0.9806134884673898,
+      0.9976526398972162,
+      0.9554719296982461,
+      0.9825235225388977,
+      1.0,
+      0.9801233644456265,
+      0.9301364678387009,
+      0.996928075490265,
+      0.982287051370137
+    ],
+    [
+      0.9764517871478385,
+      0.9754597602716153,
+      0.9842065296375604,
+      0.9855501791256925,
+      0.9872240616460634,
+      0.9897786173994171,
+      0.9838103211374998,
+      0.964988926866302,
+      0.9984307192797403,
+      0.9801233644456265,
+      0.9999999999999998,
+      0.9452980201974346,
+      0.9830465013631186,
+      0.9983483266930239
+    ],
+    [
+      0.9384891966359311,
+      0.9384592528899328,
+      0.946636933836578,
+      0.9492245135043497,
+      0.946973701349261,
+      0.9501651507305089,
+      0.9322629595690134,
+      0.9763272722448586,
+      0.9467098812167472,
+      0.9301364678387009,
+      0.9452980201974346,
+      1.0000000000000002,
+      0.9332570241216177,
+      0.9467626479211428
+    ],
+    [
+      0.9800324056806916,
+      0.9810347219131335,
+      0.9785827628023468,
+      0.9813313390127834,
+      0.9866871250751472,
+      0.9850547934279029,
+      0.9990837887427867,
+      0.9589648836241758,
+      0.9853443421341536,
+      0.996928075490265,
+      0.9830465013631186,
+      0.9332570241216177,
+      0.9999999999999996,
+      0.9851325388089738
+    ],
+    [
+      0.9763745036368802,
+      0.9757578121043572,
+      0.9830791645609711,
+      0.9843798419215511,
+      0.986802386465995,
+      0.9884397049088817,
+      0.9853505034599664,
+      0.966926834715838,
+      0.9999717089500647,
+      0.982287051370137,
+      0.9983483266930239,
+      0.9467626479211428,
+      0.9851325388089738,
+      0.9999999999999999
+    ]
+  ],
+  "groups": {
+    "Catalepton": [
+      "Unknown:Catalepton:1",
+      "Unknown:Catalepton:3",
+      "Unknown:Catalepton:4",
+      "Unknown:Catalepton:7",
+      "Unknown:Catalepton:8",
+      "Unknown:Catalepton:9",
+      "Unknown:Catalepton:11",
+      "Unknown:Catalepton:14",
+      "Unknown:Catalepton:14a"
+    ],
+    "Inscriptions": [
+      "Anonymous:Pompeii:CIL_IV_1904",
+      "Anonymous:Pompeii:CIL_IV_4091",
+      "Anonymous:Pompeii:CIL_IV_4957",
+      "Anonymous:Pompeii:CIL_IV_7698b",
+      "Anonymous:Pompeii:CIL_IV_7698c",
+      "Anonymous:Pompeii:CIL_IV_10241"
+    ],
+    "Priapea": [
+      "Anonymous:CorpusPriapeorum:1",
+      "Anonymous:CorpusPriapeorum:3",
+      "Anonymous:CorpusPriapeorum:5",
+      "Anonymous:CorpusPriapeorum:7",
+      "Anonymous:CorpusPriapeorum:9",
+      "Anonymous:CorpusPriapeorum:11",
+      "Anonymous:CorpusPriapeorum:13",
+      "Anonymous:CorpusPriapeorum:16",
+      "Anonymous:CorpusPriapeorum:18",
+      "Anonymous:CorpusPriapeorum:20",
+      "Anonymous:CorpusPriapeorum:21",
+      "Anonymous:CorpusPriapeorum:22",
+      "Anonymous:CorpusPriapeorum:24",
+      "Anonymous:CorpusPriapeorum:27",
+      "Anonymous:CorpusPriapeorum:30",
+      "Anonymous:CorpusPriapeorum:33",
+      "Anonymous:CorpusPriapeorum:38",
+      "Anonymous:CorpusPriapeorum:40",
+      "Anonymous:CorpusPriapeorum:42",
+      "Anonymous:CorpusPriapeorum:43",
+      "Anonymous:CorpusPriapeorum:49",
+      "Anonymous:CorpusPriapeorum:53",
+      "Anonymous:CorpusPriapeorum:54",
+      "Anonymous:CorpusPriapeorum:55",
+      "Anonymous:CorpusPriapeorum:60",
+      "Anonymous:CorpusPriapeorum:62",
+      "Anonymous:CorpusPriapeorum:65",
+      "Anonymous:CorpusPriapeorum:67",
+      "Anonymous:CorpusPriapeorum:68",
+      "Anonymous:CorpusPriapeorum:71",
+      "Anonymous:CorpusPriapeorum:72",
+      "Anonymous:CorpusPriapeorum:73",
+      "Anonymous:CorpusPriapeorum:74",
+      "Anonymous:CorpusPriapeorum:80"
+    ],
+    "Catalepton (4–10 lines)": [
+      "Unknown:Catalepton:1",
+      "Unknown:Catalepton:3",
+      "Unknown:Catalepton:7",
+      "Unknown:Catalepton:8",
+      "Unknown:Catalepton:11",
+      "Unknown:Catalepton:14a"
+    ],
+    "Priapea (4–10 lines)": [
+      "Anonymous:CorpusPriapeorum:1",
+      "Anonymous:CorpusPriapeorum:3",
+      "Anonymous:CorpusPriapeorum:5",
+      "Anonymous:CorpusPriapeorum:11",
+      "Anonymous:CorpusPriapeorum:16",
+      "Anonymous:CorpusPriapeorum:20",
+      "Anonymous:CorpusPriapeorum:21",
+      "Anonymous:CorpusPriapeorum:24",
+      "Anonymous:CorpusPriapeorum:27",
+      "Anonymous:CorpusPriapeorum:30",
+      "Anonymous:CorpusPriapeorum:33",
+      "Anonymous:CorpusPriapeorum:38",
+      "Anonymous:CorpusPriapeorum:40",
+      "Anonymous:CorpusPriapeorum:42",
+      "Anonymous:CorpusPriapeorum:43",
+      "Anonymous:CorpusPriapeorum:49",
+      "Anonymous:CorpusPriapeorum:53",
+      "Anonymous:CorpusPriapeorum:55",
+      "Anonymous:CorpusPriapeorum:65",
+      "Anonymous:CorpusPriapeorum:67",
+      "Anonymous:CorpusPriapeorum:72",
+      "Anonymous:CorpusPriapeorum:73",
+      "Anonymous:CorpusPriapeorum:80"
+    ],
+    "Inscriptions (less edited)": [
+      "Anonymous:Pompeii:CIL_IV_4957",
+      "Anonymous:Pompeii:CIL_IV_7698b",
+      "Anonymous:Pompeii:CIL_IV_7698c"
+    ],
+    "Catalepton (without epilogue)": [
+      "Unknown:Catalepton:1",
+      "Unknown:Catalepton:3",
+      "Unknown:Catalepton:4",
+      "Unknown:Catalepton:7",
+      "Unknown:Catalepton:8",
+      "Unknown:Catalepton:9",
+      "Unknown:Catalepton:11",
+      "Unknown:Catalepton:14"
+    ],
+    "Priapea (without III)": [
+      "Anonymous:CorpusPriapeorum:1",
+      "Anonymous:CorpusPriapeorum:5",
+      "Anonymous:CorpusPriapeorum:7",
+      "Anonymous:CorpusPriapeorum:9",
+      "Anonymous:CorpusPriapeorum:11",
+      "Anonymous:CorpusPriapeorum:13",
+      "Anonymous:CorpusPriapeorum:16",
+      "Anonymous:CorpusPriapeorum:18",
+      "Anonymous:CorpusPriapeorum:20",
+      "Anonymous:CorpusPriapeorum:21",
+      "Anonymous:CorpusPriapeorum:22",
+      "Anonymous:CorpusPriapeorum:24",
+      "Anonymous:CorpusPriapeorum:27",
+      "Anonymous:CorpusPriapeorum:30",
+      "Anonymous:CorpusPriapeorum:33",
+      "Anonymous:CorpusPriapeorum:38",
+      "Anonymous:CorpusPriapeorum:40",
+      "Anonymous:CorpusPriapeorum:42",
+      "Anonymous:CorpusPriapeorum:43",
+      "Anonymous:CorpusPriapeorum:49",
+      "Anonymous:CorpusPriapeorum:53",
+      "Anonymous:CorpusPriapeorum:54",
+      "Anonymous:CorpusPriapeorum:55",
+      "Anonymous:CorpusPriapeorum:60",
+      "Anonymous:CorpusPriapeorum:62",
+      "Anonymous:CorpusPriapeorum:65",
+      "Anonymous:CorpusPriapeorum:67",
+      "Anonymous:CorpusPriapeorum:68",
+      "Anonymous:CorpusPriapeorum:71",
+      "Anonymous:CorpusPriapeorum:72",
+      "Anonymous:CorpusPriapeorum:73",
+      "Anonymous:CorpusPriapeorum:74",
+      "Anonymous:CorpusPriapeorum:80"
+    ]
+  },
+  "per_poem": [
+    {
+      "id": "Unknown:Catalepton:1",
+      "collection": "Catalepton",
+      "reference": "1",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9364476924979113,
+        "Sulpicia (gender-swapped)": 0.9386793053894913,
+        "Garland": 0.9241575555107246,
+        "Tibullus": 0.9223519439252218,
+        "Propertius": 0.9256334377145802,
+        "Ovid": 0.9281088670361116
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:3",
+      "collection": "Catalepton",
+      "reference": "3",
+      "lines": 10,
+      "used_couplets": 5,
+      "similarities": {
+        "Sulpicia": 0.9300554065890945,
+        "Sulpicia (gender-swapped)": 0.9304126675893967,
+        "Garland": 0.9344837139739748,
+        "Tibullus": 0.9467476469222569,
+        "Propertius": 0.9520254174996404,
+        "Ovid": 0.9498465565377827
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:4",
+      "collection": "Catalepton",
+      "reference": "4",
+      "lines": 12,
+      "used_couplets": 6,
+      "similarities": {
+        "Sulpicia": 0.9572206712031648,
+        "Sulpicia (gender-swapped)": 0.9564986108279885,
+        "Garland": 0.95880147922317,
+        "Tibullus": 0.9539149018195169,
+        "Propertius": 0.9585282560306106,
+        "Ovid": 0.9574392858764845
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:7",
+      "collection": "Catalepton",
+      "reference": "7",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9216640977746758,
+        "Sulpicia (gender-swapped)": 0.9247661543382647,
+        "Garland": 0.8979709686874294,
+        "Tibullus": 0.9011541654567802,
+        "Propertius": 0.9043425323958558,
+        "Ovid": 0.9063303211323848
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:8",
+      "collection": "Catalepton",
+      "reference": "8",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9446042499965522,
+        "Sulpicia (gender-swapped)": 0.9449930405977875,
+        "Garland": 0.9311528436040224,
+        "Tibullus": 0.9332542316732563,
+        "Propertius": 0.9392085037334588,
+        "Ovid": 0.9387986873778186
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:9",
+      "collection": "Catalepton",
+      "reference": "9",
+      "lines": 64,
+      "used_couplets": 31,
+      "similarities": {
+        "Sulpicia": 0.9675081225227443,
+        "Sulpicia (gender-swapped)": 0.9664518291788435,
+        "Garland": 0.9749754076995949,
+        "Tibullus": 0.9813706371002787,
+        "Propertius": 0.9856165198152729,
+        "Ovid": 0.9813619148142854
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:11",
+      "collection": "Catalepton",
+      "reference": "11",
+      "lines": 8,
+      "used_couplets": 4,
+      "similarities": {
+        "Sulpicia": 0.9536516338583034,
+        "Sulpicia (gender-swapped)": 0.9556221232436377,
+        "Garland": 0.9484449999197259,
+        "Tibullus": 0.9528623000654193,
+        "Propertius": 0.9608072445616291,
+        "Ovid": 0.9596679628877784
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:14",
+      "collection": "Catalepton",
+      "reference": "14",
+      "lines": 12,
+      "used_couplets": 6,
+      "similarities": {
+        "Sulpicia": 0.940127988890643,
+        "Sulpicia (gender-swapped)": 0.9404743102633688,
+        "Garland": 0.9622487546954217,
+        "Tibullus": 0.9642340518975531,
+        "Propertius": 0.9633169219208064,
+        "Ovid": 0.9583383300653179
+      }
+    },
+    {
+      "id": "Unknown:Catalepton:14a",
+      "collection": "Catalepton",
+      "reference": "14a",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9156506021564721,
+        "Sulpicia (gender-swapped)": 0.9144910253351264,
+        "Garland": 0.9242265830599421,
+        "Tibullus": 0.9273105837081833,
+        "Propertius": 0.9323489447302216,
+        "Ovid": 0.9322279725627215
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:1",
+      "collection": "Priapea",
+      "reference": "1",
+      "lines": 8,
+      "used_couplets": 4,
+      "similarities": {
+        "Sulpicia": 0.9457546646841136,
+        "Sulpicia (gender-swapped)": 0.9444934765411785,
+        "Garland": 0.9597082928895188,
+        "Tibullus": 0.9609210813598115,
+        "Propertius": 0.9623667697852053,
+        "Ovid": 0.9625494644229641
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:3",
+      "collection": "Priapea",
+      "reference": "3",
+      "lines": 10,
+      "used_couplets": 5,
+      "similarities": {
+        "Sulpicia": 0.9625728032468119,
+        "Sulpicia (gender-swapped)": 0.9619261748713015,
+        "Garland": 0.9642979505936417,
+        "Tibullus": 0.9644558629226934,
+        "Propertius": 0.9652521886529337,
+        "Ovid": 0.9687300236596903
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:5",
+      "collection": "Priapea",
+      "reference": "5",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9248878811926458,
+        "Sulpicia (gender-swapped)": 0.9222638338670143,
+        "Garland": 0.9271669881927835,
+        "Tibullus": 0.9234848780953682,
+        "Propertius": 0.9263064808657611,
+        "Ovid": 0.9306873648811901
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:7",
+      "collection": "Priapea",
+      "reference": "7",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8830964807096211,
+        "Sulpicia (gender-swapped)": 0.8855001829330249,
+        "Garland": 0.8581442275512376,
+        "Tibullus": 0.8624600297061258,
+        "Propertius": 0.8701137949017248,
+        "Ovid": 0.8736544429371349
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:9",
+      "collection": "Priapea",
+      "reference": "9",
+      "lines": 14,
+      "used_couplets": 7,
+      "similarities": {
+        "Sulpicia": 0.9501762475598876,
+        "Sulpicia (gender-swapped)": 0.9490980740544939,
+        "Garland": 0.9637531814995717,
+        "Tibullus": 0.9685330087085351,
+        "Propertius": 0.9691823795940957,
+        "Ovid": 0.9694781375591183
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:11",
+      "collection": "Priapea",
+      "reference": "11",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.8991413619891945,
+        "Sulpicia (gender-swapped)": 0.8991939200599537,
+        "Garland": 0.905679327717694,
+        "Tibullus": 0.9121701302388089,
+        "Propertius": 0.9124672526238473,
+        "Ovid": 0.9157525211861068
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:13",
+      "collection": "Priapea",
+      "reference": "13",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8571856486554619,
+        "Sulpicia (gender-swapped)": 0.8592095175750638,
+        "Garland": 0.8503998612275245,
+        "Tibullus": 0.8553047402351445,
+        "Propertius": 0.855974944867549,
+        "Ovid": 0.8585455251970662
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:16",
+      "collection": "Priapea",
+      "reference": "16",
+      "lines": 8,
+      "used_couplets": 4,
+      "similarities": {
+        "Sulpicia": 0.9425844400367253,
+        "Sulpicia (gender-swapped)": 0.94049881182507,
+        "Garland": 0.9527700309934526,
+        "Tibullus": 0.956330391349159,
+        "Propertius": 0.9590294706903676,
+        "Ovid": 0.9574907309705989
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:18",
+      "collection": "Priapea",
+      "reference": "18",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.9010352970906048,
+        "Sulpicia (gender-swapped)": 0.8972459376512313,
+        "Garland": 0.8830174451252698,
+        "Tibullus": 0.8759992076599112,
+        "Propertius": 0.8876848695754028,
+        "Ovid": 0.8868607929070423
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:20",
+      "collection": "Priapea",
+      "reference": "20",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.8996340234668483,
+        "Sulpicia (gender-swapped)": 0.8985397107085853,
+        "Garland": 0.9213120121528182,
+        "Tibullus": 0.9309586646957736,
+        "Propertius": 0.934577278345178,
+        "Ovid": 0.9370800185476243
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:21",
+      "collection": "Priapea",
+      "reference": "21",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9268942212241842,
+        "Sulpicia (gender-swapped)": 0.928983085575304,
+        "Garland": 0.9172443088655738,
+        "Tibullus": 0.9130945814532838,
+        "Propertius": 0.9151830627232654,
+        "Ovid": 0.9184798018056477
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:22",
+      "collection": "Priapea",
+      "reference": "22",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8507110809699538,
+        "Sulpicia (gender-swapped)": 0.8518263751149516,
+        "Garland": 0.8576804426866329,
+        "Tibullus": 0.8553934903685013,
+        "Propertius": 0.8527097670758306,
+        "Ovid": 0.8561911157739646
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:24",
+      "collection": "Priapea",
+      "reference": "24",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9175983548924257,
+        "Sulpicia (gender-swapped)": 0.920532109996983,
+        "Garland": 0.9055849430756542,
+        "Tibullus": 0.9104779162169139,
+        "Propertius": 0.9106051517767618,
+        "Ovid": 0.9157381567994799
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:27",
+      "collection": "Priapea",
+      "reference": "27",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9230253185161765,
+        "Sulpicia (gender-swapped)": 0.9191927442298611,
+        "Garland": 0.9503773159512465,
+        "Tibullus": 0.95447438195684,
+        "Propertius": 0.9532161932645666,
+        "Ovid": 0.9511875370495476
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:30",
+      "collection": "Priapea",
+      "reference": "30",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9186053915235055,
+        "Sulpicia (gender-swapped)": 0.918173848446013,
+        "Garland": 0.9286874303262977,
+        "Tibullus": 0.9266371262888804,
+        "Propertius": 0.9259163048950225,
+        "Ovid": 0.9301081548354437
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:33",
+      "collection": "Priapea",
+      "reference": "33",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9436660836245658,
+        "Sulpicia (gender-swapped)": 0.9422837857881157,
+        "Garland": 0.949282658060185,
+        "Tibullus": 0.9531310663397955,
+        "Propertius": 0.953540078699567,
+        "Ovid": 0.9581162191672141
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:38",
+      "collection": "Priapea",
+      "reference": "38",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9148263246582135,
+        "Sulpicia (gender-swapped)": 0.9163706228587964,
+        "Garland": 0.9088061416538721,
+        "Tibullus": 0.9042348364243032,
+        "Propertius": 0.9070133803780112,
+        "Ovid": 0.9125782267505403
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:40",
+      "collection": "Priapea",
+      "reference": "40",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9304519082090175,
+        "Sulpicia (gender-swapped)": 0.9272605296120396,
+        "Garland": 0.9433799009083128,
+        "Tibullus": 0.9431782582943207,
+        "Propertius": 0.9469500857074018,
+        "Ovid": 0.9468167145508813
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:42",
+      "collection": "Priapea",
+      "reference": "42",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9092741814109082,
+        "Sulpicia (gender-swapped)": 0.9093293493317476,
+        "Garland": 0.928630369724424,
+        "Tibullus": 0.924880167930422,
+        "Propertius": 0.9201944984036087,
+        "Ovid": 0.9236560877489152
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:43",
+      "collection": "Priapea",
+      "reference": "43",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9330204038021732,
+        "Sulpicia (gender-swapped)": 0.9335653459874476,
+        "Garland": 0.9333711049515512,
+        "Tibullus": 0.9341787210738934,
+        "Propertius": 0.9364859591438031,
+        "Ovid": 0.9418317573507587
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:49",
+      "collection": "Priapea",
+      "reference": "49",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9261059630023789,
+        "Sulpicia (gender-swapped)": 0.9244035882431609,
+        "Garland": 0.9246065329068254,
+        "Tibullus": 0.9236385569509747,
+        "Propertius": 0.9302809303960232,
+        "Ovid": 0.9304450151066428
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:53",
+      "collection": "Priapea",
+      "reference": "53",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9379311323780095,
+        "Sulpicia (gender-swapped)": 0.9374158753675204,
+        "Garland": 0.9451155758938478,
+        "Tibullus": 0.950220059702904,
+        "Propertius": 0.9497178688467791,
+        "Ovid": 0.9504807457036168
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:54",
+      "collection": "Priapea",
+      "reference": "54",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8542349809516652,
+        "Sulpicia (gender-swapped)": 0.8580633772056827,
+        "Garland": 0.8591978862191473,
+        "Tibullus": 0.8594402533636892,
+        "Propertius": 0.8631102587100259,
+        "Ovid": 0.8646909185680507
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:55",
+      "collection": "Priapea",
+      "reference": "55",
+      "lines": 6,
+      "used_couplets": 3,
+      "similarities": {
+        "Sulpicia": 0.9640225312687432,
+        "Sulpicia (gender-swapped)": 0.9643845633993728,
+        "Garland": 0.9566313549684241,
+        "Tibullus": 0.9622749081785303,
+        "Propertius": 0.9661714684337306,
+        "Ovid": 0.9685371890410626
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:60",
+      "collection": "Priapea",
+      "reference": "60",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8622243600074804,
+        "Sulpicia (gender-swapped)": 0.8613382230284019,
+        "Garland": 0.8756517204754047,
+        "Tibullus": 0.8715719924783988,
+        "Propertius": 0.8761308780995833,
+        "Ovid": 0.8772730013779682
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:62",
+      "collection": "Priapea",
+      "reference": "62",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8631153926254773,
+        "Sulpicia (gender-swapped)": 0.8647853492946125,
+        "Garland": 0.8803491315698468,
+        "Tibullus": 0.8842574840621308,
+        "Propertius": 0.884677087605638,
+        "Ovid": 0.8749311468856705
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:65",
+      "collection": "Priapea",
+      "reference": "65",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9224837621447961,
+        "Sulpicia (gender-swapped)": 0.9197067405016797,
+        "Garland": 0.9358174927578071,
+        "Tibullus": 0.936940110182019,
+        "Propertius": 0.9337510720846125,
+        "Ovid": 0.9347265497360098
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:67",
+      "collection": "Priapea",
+      "reference": "67",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9142340924740175,
+        "Sulpicia (gender-swapped)": 0.9120055987645328,
+        "Garland": 0.922436079848569,
+        "Tibullus": 0.9234384648634109,
+        "Propertius": 0.9277502656965045,
+        "Ovid": 0.9308777312305813
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:68",
+      "collection": "Priapea",
+      "reference": "68",
+      "lines": 38,
+      "used_couplets": 19,
+      "similarities": {
+        "Sulpicia": 0.9755777688290355,
+        "Sulpicia (gender-swapped)": 0.9751283810419009,
+        "Garland": 0.9777135933304609,
+        "Tibullus": 0.9818254437298498,
+        "Propertius": 0.9854130351642347,
+        "Ovid": 0.9869331604310132
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:71",
+      "collection": "Priapea",
+      "reference": "71",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8969007046378872,
+        "Sulpicia (gender-swapped)": 0.8958695929897096,
+        "Garland": 0.8873119772244771,
+        "Tibullus": 0.8864504048685358,
+        "Propertius": 0.8900924276077993,
+        "Ovid": 0.8911804874510489
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:72",
+      "collection": "Priapea",
+      "reference": "72",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9065539179638763,
+        "Sulpicia (gender-swapped)": 0.9098202611605779,
+        "Garland": 0.9123685758194526,
+        "Tibullus": 0.910587263021388,
+        "Propertius": 0.9112317889504095,
+        "Ovid": 0.9132708368636996
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:73",
+      "collection": "Priapea",
+      "reference": "73",
+      "lines": 4,
+      "used_couplets": 2,
+      "similarities": {
+        "Sulpicia": 0.9212660428180998,
+        "Sulpicia (gender-swapped)": 0.9182388924341892,
+        "Garland": 0.9245367011437742,
+        "Tibullus": 0.9285505689688647,
+        "Propertius": 0.9349172089662646,
+        "Ovid": 0.9355420644817795
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:74",
+      "collection": "Priapea",
+      "reference": "74",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8677655953078398,
+        "Sulpicia (gender-swapped)": 0.8676659081598138,
+        "Garland": 0.8873870098758629,
+        "Tibullus": 0.8905934584737247,
+        "Propertius": 0.8885095763938256,
+        "Ovid": 0.8887316459622139
+      }
+    },
+    {
+      "id": "Anonymous:CorpusPriapeorum:80",
+      "collection": "Priapea",
+      "reference": "80",
+      "lines": 10,
+      "used_couplets": 5,
+      "similarities": {
+        "Sulpicia": 0.9590507914721943,
+        "Sulpicia (gender-swapped)": 0.9579486024746292,
+        "Garland": 0.9596648317154162,
+        "Tibullus": 0.957261717758696,
+        "Propertius": 0.9607706855127687,
+        "Ovid": 0.9652385211383278
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_1904",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 1904",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8762616221427074,
+        "Sulpicia (gender-swapped)": 0.8782435479456553,
+        "Garland": 0.8540515238006576,
+        "Tibullus": 0.8614628081429623,
+        "Propertius": 0.8720400828866145,
+        "Ovid": 0.8691122952136349
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_4091",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 4091",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8271599355849183,
+        "Sulpicia (gender-swapped)": 0.8259666061863027,
+        "Garland": 0.8328449448357697,
+        "Tibullus": 0.826505034436801,
+        "Propertius": 0.8205399967619316,
+        "Ovid": 0.8291335855070826
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_4957",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 4957",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8937519439325268,
+        "Sulpicia (gender-swapped)": 0.8955069487899916,
+        "Garland": 0.8735097471332488,
+        "Tibullus": 0.8793221752610798,
+        "Propertius": 0.8882575168576088,
+        "Ovid": 0.8914207833898233
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_7698b",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 7698b",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8847561064877361,
+        "Sulpicia (gender-swapped)": 0.8829248066891486,
+        "Garland": 0.901010531826479,
+        "Tibullus": 0.8959819903088087,
+        "Propertius": 0.8920064285989702,
+        "Ovid": 0.8971144256667322
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_7698c",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 7698c",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8597166075956532,
+        "Sulpicia (gender-swapped)": 0.8603927951044682,
+        "Garland": 0.8799164058386215,
+        "Tibullus": 0.8845501591613862,
+        "Propertius": 0.8755839650403687,
+        "Ovid": 0.8774073608277184
+      }
+    },
+    {
+      "id": "Anonymous:Pompeii:CIL_IV_10241",
+      "collection": "Inscriptions",
+      "reference": "CIL IV 10241",
+      "lines": 2,
+      "used_couplets": 1,
+      "similarities": {
+        "Sulpicia": 0.8912876925964721,
+        "Sulpicia (gender-swapped)": 0.8899109428840565,
+        "Garland": 0.882355784088648,
+        "Tibullus": 0.8832578332389689,
+        "Propertius": 0.8902477269424467,
+        "Ovid": 0.8881198674532583
+      }
+    }
+  ],
+  "leave_one_poem_out": {
+    "Catalepton": [
+      {
+        "removed": "Unknown:Catalepton:1",
+        "similarity_to_sulpicia": 0.9755491551841229
+      },
+      {
+        "removed": "Unknown:Catalepton:3",
+        "similarity_to_sulpicia": 0.9780318013228588
+      },
+      {
+        "removed": "Unknown:Catalepton:4",
+        "similarity_to_sulpicia": 0.9762581264646203
+      },
+      {
+        "removed": "Unknown:Catalepton:7",
+        "similarity_to_sulpicia": 0.9762515553104906
+      },
+      {
+        "removed": "Unknown:Catalepton:8",
+        "similarity_to_sulpicia": 0.9765414848297401
+      },
+      {
+        "removed": "Unknown:Catalepton:9",
+        "similarity_to_sulpicia": 0.9793476794815281
+      },
+      {
+        "removed": "Unknown:Catalepton:11",
+        "similarity_to_sulpicia": 0.9764670690671488
+      },
+      {
+        "removed": "Unknown:Catalepton:14",
+        "similarity_to_sulpicia": 0.9772175543460575
+      },
+      {
+        "removed": "Unknown:Catalepton:14a",
+        "similarity_to_sulpicia": 0.9774482803800421
+      }
+    ],
+    "Inscriptions": [
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_1904",
+        "similarity_to_sulpicia": 0.9582518128921524
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_4091",
+        "similarity_to_sulpicia": 0.9638298124664075
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_4957",
+        "similarity_to_sulpicia": 0.9626666335908856
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_7698b",
+        "similarity_to_sulpicia": 0.9613481268355569
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_7698c",
+        "similarity_to_sulpicia": 0.9654023749169378
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_10241",
+        "similarity_to_sulpicia": 0.9611740416543371
+      }
+    ],
+    "Priapea": [
+      {
+        "removed": "Anonymous:CorpusPriapeorum:1",
+        "similarity_to_sulpicia": 0.9808513025144796
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:3",
+        "similarity_to_sulpicia": 0.98036969266175
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:5",
+        "similarity_to_sulpicia": 0.9807329151038588
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:7",
+        "similarity_to_sulpicia": 0.980665269922167
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:9",
+        "similarity_to_sulpicia": 0.9807576607301702
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:11",
+        "similarity_to_sulpicia": 0.9808527906320426
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:13",
+        "similarity_to_sulpicia": 0.9808132205895479
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:16",
+        "similarity_to_sulpicia": 0.980675723680179
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:18",
+        "similarity_to_sulpicia": 0.9805235550060316
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:20",
+        "similarity_to_sulpicia": 0.9814997033603008
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:21",
+        "similarity_to_sulpicia": 0.9805278779627487
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:22",
+        "similarity_to_sulpicia": 0.9808651016982115
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:24",
+        "similarity_to_sulpicia": 0.9806950534738137
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:27",
+        "similarity_to_sulpicia": 0.9810285685257935
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:30",
+        "similarity_to_sulpicia": 0.9809020902089326
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:33",
+        "similarity_to_sulpicia": 0.9807466247049967
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:38",
+        "similarity_to_sulpicia": 0.9807439212869505
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:40",
+        "similarity_to_sulpicia": 0.9808743676212897
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:42",
+        "similarity_to_sulpicia": 0.9809725503376446
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:43",
+        "similarity_to_sulpicia": 0.9807780740872637
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:49",
+        "similarity_to_sulpicia": 0.9806279287425924
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:53",
+        "similarity_to_sulpicia": 0.9806632756050427
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:54",
+        "similarity_to_sulpicia": 0.9809338782233872
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:55",
+        "similarity_to_sulpicia": 0.9802635289138769
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:60",
+        "similarity_to_sulpicia": 0.9808980561611778
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:62",
+        "similarity_to_sulpicia": 0.9808035003018136
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:65",
+        "similarity_to_sulpicia": 0.9807432295783545
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:67",
+        "similarity_to_sulpicia": 0.9808779937665578
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:68",
+        "similarity_to_sulpicia": 0.9795669613667313
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:71",
+        "similarity_to_sulpicia": 0.980640224965579
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:72",
+        "similarity_to_sulpicia": 0.9810142385218001
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:73",
+        "similarity_to_sulpicia": 0.9808269477643728
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:74",
+        "similarity_to_sulpicia": 0.98089982784251
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:80",
+        "similarity_to_sulpicia": 0.9804890891297482
+      }
+    ],
+    "Catalepton (4–10 lines)": [
+      {
+        "removed": "Unknown:Catalepton:1",
+        "similarity_to_sulpicia": 0.9727945933047379
+      },
+      {
+        "removed": "Unknown:Catalepton:3",
+        "similarity_to_sulpicia": 0.9777700187450159
+      },
+      {
+        "removed": "Unknown:Catalepton:7",
+        "similarity_to_sulpicia": 0.9749451680083134
+      },
+      {
+        "removed": "Unknown:Catalepton:8",
+        "similarity_to_sulpicia": 0.9749913902003962
+      },
+      {
+        "removed": "Unknown:Catalepton:11",
+        "similarity_to_sulpicia": 0.9749065949133169
+      },
+      {
+        "removed": "Unknown:Catalepton:14a",
+        "similarity_to_sulpicia": 0.9754815271944872
+      }
+    ],
+    "Priapea (4–10 lines)": [
+      {
+        "removed": "Anonymous:CorpusPriapeorum:1",
+        "similarity_to_sulpicia": 0.9790170856694543
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:3",
+        "similarity_to_sulpicia": 0.9781433923765918
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:5",
+        "similarity_to_sulpicia": 0.9789432064854438
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:11",
+        "similarity_to_sulpicia": 0.9792117894409491
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:16",
+        "similarity_to_sulpicia": 0.9787189630109088
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:20",
+        "similarity_to_sulpicia": 0.9800029659599198
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:21",
+        "similarity_to_sulpicia": 0.9786634644110733
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:24",
+        "similarity_to_sulpicia": 0.9788790943389576
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:27",
+        "similarity_to_sulpicia": 0.9794427241288897
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:30",
+        "similarity_to_sulpicia": 0.9793011452131513
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:33",
+        "similarity_to_sulpicia": 0.9788696565834702
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:38",
+        "similarity_to_sulpicia": 0.9788772846539197
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:40",
+        "similarity_to_sulpicia": 0.9791001471010249
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:42",
+        "similarity_to_sulpicia": 0.9794563845210607
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:43",
+        "similarity_to_sulpicia": 0.9789767640445172
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:49",
+        "similarity_to_sulpicia": 0.978852846406377
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:53",
+        "similarity_to_sulpicia": 0.9789406569306767
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:55",
+        "similarity_to_sulpicia": 0.978013406853762
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:65",
+        "similarity_to_sulpicia": 0.9790625861610625
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:67",
+        "similarity_to_sulpicia": 0.9791547722731493
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:72",
+        "similarity_to_sulpicia": 0.9794723367293163
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:73",
+        "similarity_to_sulpicia": 0.9790075277909093
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:80",
+        "similarity_to_sulpicia": 0.9783756992836707
+      }
+    ],
+    "Inscriptions (less edited)": [
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_4957",
+        "similarity_to_sulpicia": 0.9068097234981306
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_7698b",
+        "similarity_to_sulpicia": 0.9237253376749952
+      },
+      {
+        "removed": "Anonymous:Pompeii:CIL_IV_7698c",
+        "similarity_to_sulpicia": 0.9423015351604915
+      }
+    ],
+    "Catalepton (without epilogue)": [
+      {
+        "removed": "Unknown:Catalepton:1",
+        "similarity_to_sulpicia": 0.9756508111934502
+      },
+      {
+        "removed": "Unknown:Catalepton:3",
+        "similarity_to_sulpicia": 0.9782472468666312
+      },
+      {
+        "removed": "Unknown:Catalepton:4",
+        "similarity_to_sulpicia": 0.9762930145952364
+      },
+      {
+        "removed": "Unknown:Catalepton:7",
+        "similarity_to_sulpicia": 0.9763642996550242
+      },
+      {
+        "removed": "Unknown:Catalepton:8",
+        "similarity_to_sulpicia": 0.9766476946980507
+      },
+      {
+        "removed": "Unknown:Catalepton:9",
+        "similarity_to_sulpicia": 0.9792941642095248
+      },
+      {
+        "removed": "Unknown:Catalepton:11",
+        "similarity_to_sulpicia": 0.9765879146640607
+      },
+      {
+        "removed": "Unknown:Catalepton:14",
+        "similarity_to_sulpicia": 0.9773731734109842
+      }
+    ],
+    "Priapea (without III)": [
+      {
+        "removed": "Anonymous:CorpusPriapeorum:1",
+        "similarity_to_sulpicia": 0.9804366183077808
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:5",
+        "similarity_to_sulpicia": 0.980276060719167
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:7",
+        "similarity_to_sulpicia": 0.9802220970795378
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:9",
+        "similarity_to_sulpicia": 0.9802742025851371
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:11",
+        "similarity_to_sulpicia": 0.9804277353617431
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:13",
+        "similarity_to_sulpicia": 0.9803824219702613
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:16",
+        "similarity_to_sulpicia": 0.980213834989301
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:18",
+        "similarity_to_sulpicia": 0.9800730340502954
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:20",
+        "similarity_to_sulpicia": 0.9811101924022101
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:21",
+        "similarity_to_sulpicia": 0.9800727108405306
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:22",
+        "similarity_to_sulpicia": 0.980437163849984
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:24",
+        "similarity_to_sulpicia": 0.9802574834850221
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:27",
+        "similarity_to_sulpicia": 0.9806112589982665
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:30",
+        "similarity_to_sulpicia": 0.9804712332633638
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:33",
+        "similarity_to_sulpicia": 0.9803135093769701
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:38",
+        "similarity_to_sulpicia": 0.9802729362504643
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:40",
+        "similarity_to_sulpicia": 0.9804457490138594
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:42",
+        "similarity_to_sulpicia": 0.9805493742440435
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:43",
+        "similarity_to_sulpicia": 0.9803254856734402
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:49",
+        "similarity_to_sulpicia": 0.980193526064733
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:53",
+        "similarity_to_sulpicia": 0.980208198684852
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:54",
+        "similarity_to_sulpicia": 0.980511372170233
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:55",
+        "similarity_to_sulpicia": 0.9797871669102666
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:60",
+        "similarity_to_sulpicia": 0.9804730780418192
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:62",
+        "similarity_to_sulpicia": 0.9803816264020176
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:65",
+        "similarity_to_sulpicia": 0.9803165092015527
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:67",
+        "similarity_to_sulpicia": 0.9804544603041917
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:68",
+        "similarity_to_sulpicia": 0.9789146384547152
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:71",
+        "similarity_to_sulpicia": 0.9801993348073095
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:72",
+        "similarity_to_sulpicia": 0.9805931652294066
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:73",
+        "similarity_to_sulpicia": 0.9804062633180672
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:74",
+        "similarity_to_sulpicia": 0.980474720065984
+      },
+      {
+        "removed": "Anonymous:CorpusPriapeorum:80",
+        "similarity_to_sulpicia": 0.9800261178167792
+      }
+    ]
+  },
+  "known_reference_exact_line_overlaps": [],
+  "method": "Frozen LatinBERT, equal-word pooling of each two-line pair, unit couplets, normalized group means. Secondary: normalize each poem mean then average poems equally. No new training or fitted projection.",
+  "limitations": [
+    "Collection centroids are not author labels; unknown numbers of authors.",
+    "Averaging does not remove topic. Genre, editorial practice, dates and sample size remain confounded.",
+    "Short subsets restrict poem length but do not exactly match the six-poem Sulpicia profile.",
+    "Raw cosines are compressed near one and are not probabilities or significance tests.",
+    "Inscriptions are a six-couplet purposive pilot, much smaller than Sulpicia; two share a house.",
+    "Frozen model may have encountered these works in pretraining; no claim of held-out generalization."
+  ]
+}

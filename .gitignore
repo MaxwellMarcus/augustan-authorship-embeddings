@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+work/
+tmp/
+*.zip
+*.pt
+*.pth
+*.safetensors
+model_cache/
+source_cache/

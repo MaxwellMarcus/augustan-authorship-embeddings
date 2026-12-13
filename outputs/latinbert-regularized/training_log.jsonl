@@ -1,0 +1,4 @@
+{"step": 50, "loss": 1.991294264793396, "lr": 0.0001, "mps_driver_GB": 1.181302784, "seconds": 37.41003637504764, "passage_exposures": 800}
+{"step": 100, "loss": 1.9765006303787231, "lr": 9.953429730181653e-05, "mps_driver_GB": 1.181302784, "seconds": 62.111876250011846, "passage_exposures": 1600}
+{"step": 150, "loss": 1.9535682797431946, "lr": 9.814586436738998e-05, "mps_driver_GB": 1.181302784, "seconds": 86.52498354203999, "passage_exposures": 2400}
+{"step": 200, "loss": 1.8848649263381958, "lr": 9.586056507527266e-05, "mps_driver_GB": 1.181302784, "seconds": 111.96712120808661, "passage_exposures": 3200}

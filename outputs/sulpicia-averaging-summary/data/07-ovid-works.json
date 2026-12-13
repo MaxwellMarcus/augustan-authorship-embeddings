@@ -1,0 +1,42 @@
+[
+  {
+    "work": "Amores",
+    "Sulpicia": 0.9828279550792756,
+    "Garland": 0.9919500622478581
+  },
+  {
+    "work": "Heroides",
+    "Sulpicia": 0.9814098275346675,
+    "Garland": 0.9873903526312826
+  },
+  {
+    "work": "Medicamina",
+    "Sulpicia": 0.960451743461834,
+    "Garland": 0.9798185905791129
+  },
+  {
+    "work": "Ars Amatoria",
+    "Sulpicia": 0.9796152849087513,
+    "Garland": 0.992554841489972
+  },
+  {
+    "work": "Remedia Amoris",
+    "Sulpicia": 0.98228260306144,
+    "Garland": 0.9906679746853068
+  },
+  {
+    "work": "Ibis",
+    "Sulpicia": 0.9718595792865607,
+    "Garland": 0.98333119320583
+  },
+  {
+    "work": "All eligible works",
+    "Sulpicia": 0.98232366921106,
+    "Garland": 0.9919369167333938
+  },
+  {
+    "work": "Equal weight per work",
+    "Sulpicia": 0.9805784875834256,
+    "Garland": 0.9918373781580085
+  }
+]

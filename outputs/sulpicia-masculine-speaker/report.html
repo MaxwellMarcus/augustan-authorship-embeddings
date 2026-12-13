@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sulpicia masculine-speaker experiment</title><style>body{max-width:1150px;margin:40px auto;padding:0 22px;font:16px/1.6 system-ui;color:#172b3a}h1{font-size:34px}h2{margin-top:35px}table{width:100%;border-collapse:collapse}td,th{padding:9px;text-align:left;border-bottom:1px solid #ddd}th{background:#edf4f7}img{width:100%}.parallel{display:grid;grid-template-columns:1fr 1fr;gap:24px}pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:14px}a{color:#17658a}@media(max-width:800px){.parallel{grid-template-columns:1fr}}</style><main><h1>Sulpicius, Cerintha, and a male rival</h1><p><strong>Result:</strong> reversing the three erotic roles slightly lowers similarity to the Garland and every known-author reference. This direction holds under equal-couplet and equal-poem weighting. The edited average remains very close to the original; this particular manipulation does not explain away its separation from the reference averages.</p><p>Eighteen word substitutions; six poems; 40 lines. Frozen LatinBERT, without new training.</p><p><strong>Cosine between original and edited group averages: 0.999082</strong> (equal-poem weighting: 0.998925).</p><table><tr><th>Reference average</th><th>Original</th><th>Masculine speaker</th><th>Change</th></tr><tr><td>Garland</td><td>0.979286</td><td>0.977118</td><td>-0.002168</td></tr><tr><td>Tibullus</td><td>0.978453</td><td>0.977120</td><td>-0.001334</td></tr><tr><td>Propertius</td><td>0.981621</td><td>0.980126</td><td>-0.001494</td></tr><tr><td>Ovid</td><td>0.982323</td><td>0.980754</td><td>-0.001569</td></tr><tr><td>Short Propertius</td><td>0.972278</td><td>0.971625</td><td>-0.000653</td></tr></table><img src="comparison.png" alt="Original versus masculine-speaker similarities"><h2>Edit policy</h2><p>This is a synthetic reversal of the erotic roles: Sulpicia becomes Sulpicius, Cerinthus becomes Cerintha, and the female rival becomes male. Deities and relatives retain their identities. Actions, images, word order, and line breaks are preserved, including the rival’s toga and wool basket. The counterfactual necessarily changes gender content and the cultural implications of those images; it does not recreate the social experience of a historical male poet. Puer is the masculine lexical counterpart used for puella, with its own associations of youth and erotic status. No claim is made that the revised verses preserve metre; no metrical repair or stylistic rewriting was attempted.</p><p>Fervida cura and maxima causa remain feminine because of their grammatical nouns, not the speaker’s sex. Pia agrees with cura; tota with iuventa; exorata with Cytherea. Scortum and its adjective pressum remain neuter even with a male rival. We interpret illum in III.13 as the beloved (changed to illam), rather than masculine amor, and illa in III.16 as the rival (changed to ille), rather than neuter plural. These are explicit choices between possible readings, not corrections to the original. The corpus’s tuo in III.15.2 is retained despite alternative readings in other editions. Changes include necessary adjectives, participles, and pronouns as well as nouns.</p><table><tr><th>Poem / line</th><th>Before</th><th>After</th><th>Reason</th></tr><tr><td>III.13.10</td><td>digna</td><td>dignus</td><td>Nominative adjective referring to the speaker.</td></tr><tr><td>III.14.3</td><td>puellae</td><td>puero</td><td>Dative singular after apta: girl → boy/young man.</td></tr><tr><td>III.14.7</td><td>abducta</td><td>abductus</td><td>Nominative participle referring to the speaker.</td></tr><tr><td>III.15.1</td><td>puellae</td><td>pueri</td><td>Genitive singular with animo: the girl’s → the boy’s.</td></tr><tr><td>III.16.2</td><td>inepta</td><td>ineptus</td><td>Nominative adjective referring to the speaker.</td></tr><tr><td>III.16.4</td><td>filia</td><td>filius</td><td>Daughter → son; Servius remains the father.</td></tr><tr><td>III.16.4</td><td>Sulpicia</td><td>Sulpicius</td><td>Masculine form of the speaker’s name.</td></tr><tr><td>III.17.1</td><td>tuae</td><td>tui</td><td>Genitive masculine agreement with pueri.</td></tr><tr><td>III.17.1</td><td>puellae</td><td>pueri</td><td>Objective genitive with cura: your girl → your boy/young man.</td></tr><tr><td>III.18.3</td><td>stulta</td><td>stultus</td><td>Nominative adjective referring to the speaker; not agreement with iuventa.</td></tr><tr><td>III.13.3</td><td>illum</td><td>illam</td><td>Use the beloved-person reading of this ambiguous pronoun, now referring to a woman. The alternative reading refers to masculine amor and would retain illum.</td></tr><tr><td>III.13.8</td><td>meus</td><td>mea</td><td>Substantival possessive referring to the beloved: my man → my woman.</td></tr><tr><td>III.13.10</td><td>digno</td><td>digna</td><td>Ablative after cum, referring to the now female beloved.</td></tr><tr><td>III.14.2</td><td>Cerintho</td><td>Cerintha</td><td>Ablative of synthetic feminine name Cerintha, after sine.</td></tr><tr><td>III.16.1</td><td>securus</td><td>secura</td><td>Nominative adjective describing the female addressee.</td></tr><tr><td>III.16.5</td><td>illa</td><td>ille</td><td>Adopt the rival-person reading of this ambiguous pronoun and make the rival male; an alternative neuter-plural reading exists.</td></tr><tr><td>III.17.1</td><td>Cerinthe</td><td>Cerintha</td><td>Vocative of synthetic feminine name Cerintha.</td></tr><tr><td>III.18.5</td><td>solum</td><td>solam</td><td>Accusative adjective agreeing with te, the now female beloved.</td></tr></table><p>Grammar cross-checks: Dickinson College Commentaries, notes by William Turpin and Ashley Roman Francese: <a href="https://dcc.dickinson.edu/sulpicia/13">III.13</a> · <a href="https://dcc.dickinson.edu/sulpicia/14">III.14</a> · <a href="https://dcc.dickinson.edu/sulpicia/15">III.15</a> · <a href="https://dcc.dickinson.edu/sulpicia/16">III.16</a> · <a href="https://dcc.dickinson.edu/sulpicia/17">III.17</a> · <a href="https://dcc.dickinson.edu/sulpicia/18">III.18</a>. The archived project text, rather than a different edition, remains the base text.</p><h2>Method and limits</h2><p>We reuse the original frozen LatinBERT encoder: equal-word pooling of the last hidden layer, unit couplet vectors, no fine-tuning or trained head. Original and edited couplets are interleaved in the same batches so each pair has the same padding length. Reference vectors come unchanged from the previous corpus analysis. The primary average gives every couplet equal weight; the secondary average gives every normalized poem vector equal weight. Reported before/after differences use the matched rerun of the original. Archived-original similarities and numerical rerun shifts are recorded in results.json.</p><p>A movement toward an elegist’s average would show sensitivity to these particular substitutions, not that the remaining distance is stylistic or that gender explains authorship. The intervention changes vocabulary, grammatical endings, tokenization, and possibly metre together. An unchanged or small effect cannot rule out broader gendered perspective encoded in situations, syntax, or relationships.</p><p>Unedited couplets have maximum original/edit coordinate discrepancy 0. References include all previously usable elegy: Tibullus I–II, Propertius, six Ovid works, the Garland, and the three short Propertius poems. Previous exclusions remain unchanged.</p><h2>Every original and edited line</h2><h3>Target:XIII</h3><div class="parallel"><section><h4>Original</h4><pre>Tandem uenit amor, qualem texisse pudori
+quam nudasse alicui sit mihi fama magis.
+Exorata meis illum Cytherea Camenis
+attulit in nostrum deposuitque sinum.
+Exsoluit promissa Venus: mea gaudia narret,
+dicetur si quis non habuisse sua.
+Non ego signatis quicquam mandare tabellis,
+ne legat id nemo quam meus ante, uelim,
+sed peccasse iuuat, uultus componere famae
+taedet: cum digno digna fuisse ferar.</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Tandem uenit amor, qualem texisse pudori
+quam nudasse alicui sit mihi fama magis.
+Exorata meis illam Cytherea Camenis
+attulit in nostrum deposuitque sinum.
+Exsoluit promissa Venus: mea gaudia narret,
+dicetur si quis non habuisse sua.
+Non ego signatis quicquam mandare tabellis,
+ne legat id nemo quam mea ante, uelim,
+sed peccasse iuuat, uultus componere famae
+taedet: cum digna dignus fuisse ferar.</pre></section></div><h3>Target:XIV</h3><div class="parallel"><section><h4>Original</h4><pre>Inuisus natalis adest, qui rure molesto
+et sine Cerintho tristis agendus erit.
+Dulcius urbe quid est? An uilla sit apta puellae
+atque Arretino frigidus amnis agro?
+Iam, nimium Messalla mei studiose, quiescas;
+non tempestiuae saepe, propinque, uiae.
+Hic animum sensusque meos abducta relinquo
+arbitrio, quamuis non sinis esse, meo.</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Inuisus natalis adest, qui rure molesto
+et sine Cerintha tristis agendus erit.
+Dulcius urbe quid est? An uilla sit apta puero
+atque Arretino frigidus amnis agro?
+Iam, nimium Messalla mei studiose, quiescas;
+non tempestiuae saepe, propinque, uiae.
+Hic animum sensusque meos abductus relinquo
+arbitrio, quamuis non sinis esse, meo.</pre></section></div><h3>Target:XV</h3><div class="parallel"><section><h4>Original</h4><pre>Scis iter ex animo sublatum triste puellae?
+Natali Romae iam licet esse tuo.
+Omnibus ille dies nobis natalis agatur,
+qui nec opinanti nunc tibi forte uenit.</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Scis iter ex animo sublatum triste pueri?
+Natali Romae iam licet esse tuo.
+Omnibus ille dies nobis natalis agatur,
+qui nec opinanti nunc tibi forte uenit.</pre></section></div><h3>Target:XVI</h3><div class="parallel"><section><h4>Original</h4><pre>Gratum est, securus multum quod iam tibi de me
+permittis, subito ne male inepta cadam.
+Sit tibi cura togae potior pressumque quasillo
+scortum quam Serui filia Sulpicia:
+solliciti sunt pro nobis, quibus illa dolori est
+ne cedam ignoto maxima causa toro.</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Gratum est, secura multum quod iam tibi de me
+permittis, subito ne male ineptus cadam.
+Sit tibi cura togae potior pressumque quasillo
+scortum quam Serui filius Sulpicius:
+solliciti sunt pro nobis, quibus ille dolori est
+ne cedam ignoto maxima causa toro.</pre></section></div><h3>Target:XVII</h3><div class="parallel"><section><h4>Original</h4><pre>Estne tibi, Cerinthe, tuae pia cura puellae,
+quod mea nunc uexat corpora fessa calor?
+A ego non aliter tristes euincere morbos
+optarim, quam te si quoque uelle putem.
+At mihi quid prosit morbos euincere, si tu
+nostra potes lento pectore ferre mala?</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Estne tibi, Cerintha, tui pia cura pueri,
+quod mea nunc uexat corpora fessa calor?
+A ego non aliter tristes euincere morbos
+optarim, quam te si quoque uelle putem.
+At mihi quid prosit morbos euincere, si tu
+nostra potes lento pectore ferre mala?</pre></section></div><h3>Target:XVIII</h3><div class="parallel"><section><h4>Original</h4><pre>Ne tibi sim, mea lux, aeque iam feruida cura
+ac uideor paucos ante fuisse dies,
+si quicquam tota commisi stulta iuuenta
+cuius me fatear paenituisse magis,
+hesterna quam te solum quod nocte reliqui,
+ardorem cupiens dissimulare meum.</pre></section><section><h4>Synthetic masculine speaker</h4><pre>Ne tibi sim, mea lux, aeque iam feruida cura
+ac uideor paucos ante fuisse dies,
+si quicquam tota commisi stultus iuuenta
+cuius me fatear paenituisse magis,
+hesterna quam te solam quod nocte reliqui,
+ardorem cupiens dissimulare meum.</pre></section></div><h2>Inspect and reproduce</h2><p><a href="results.json">Full results</a> · <a href="edits.json">Edit audit</a> · <a href="edited_poems.txt">Edited Latin</a> · <a href="paired_inputs.jsonl">Exact inputs</a> · <a href="paired_embeddings.npz">Vectors</a> · <a href="manifest.json">Provenance</a> · <a href="analyze.py">Code</a></p><pre>work/venv/bin/python outputs/sulpicia-masculine-speaker/analyze.py --reuse</pre></main></html>

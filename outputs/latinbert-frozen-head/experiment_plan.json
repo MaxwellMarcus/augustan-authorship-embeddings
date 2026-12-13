@@ -1,0 +1,50 @@
+{
+  "folds": [
+    "Propertius",
+    "Tibullus",
+    "Ovid"
+  ],
+  "seeds": [
+    20261120,
+    20261121,
+    20261122
+  ],
+  "runs": 9,
+  "architecture": "normalize(x + Linear256to768(Dropout0.2(GELU(Linear768to256(LayerNorm(x)))))); no LayerNorm affine parameters; final Linear zero initialized",
+  "base": "Unmodified LatinBERT, eval mode, all requires_grad False; equal-word mean of last hidden states, exclude special tokens; L2 normalized",
+  "trainable_parameters": 394240,
+  "optimizer": "AdamW",
+  "lr": 0.0003,
+  "weight_decay": 0.05,
+  "warmup_updates": 100,
+  "max_updates": 3000,
+  "validation_interval": 100,
+  "patience_checks": 5,
+  "min_auc_improvement": 0.002,
+  "checkpoint_rule": "Start with identity (step 0); replace on known-author validation macro AUC improvement > .002; stop after 5 consecutive nonimproving checks; maximum 3000. No outer-author scores used.",
+  "loss": "Supervised contrastive temperature .1; exclude all same-poem comparisons; average one elegiac and one hexameter microbatch",
+  "sampler": "Random author pairs on fixed cycle within meter; 4 different poems per author and 3 couplets per poem; target word count 10..17, prefer +/-2; documented fallback",
+  "microbatch": 24,
+  "microbatches_per_update": 2,
+  "input_masking": false,
+  "regularization": "Head dropout .2, weight decay .05, development early stopping, identity initialization",
+  "comparison": "Direct paired comparison with original embeddings on identical historical samples; prior LoRA figures contextual, not an isolated architecture ablation (masking, optimization, stopping also differ)",
+  "evaluation": "Reuse previous fixed author-held-out test samples and metric, single couplets plus matched 2/4/6 lines; outer evaluation only after all 9 heads locked",
+  "limitations": "Exploratory reused test authors; base pretraining may contain authors; pooled vectors can lose authorship information; head can still overfit; only two elegiac training authors per fold",
+  "book_III_used": false,
+  "Grattius_used": false,
+  "base_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+  "corpus_sha256": "2dd8d35fd71e6d3584504757545e4228aa4550f047a84755281f8fa489dcfe99",
+  "fold_sha256": {
+    "Propertius": "41d19ce6933bf7db8f09ea5384fc669efe2e6ca3e2216db4f734424c23bf9e47",
+    "Tibullus": "a021ad6bacd59c9fa37cdfa1afabee021e3e994fd80e476005ffe089eeaae8b5",
+    "Ovid": "50da48dca2b264610da7e5f1bc024aa80cbf1513b09a9eee45fe45852e05c1fa"
+  },
+  "test_design_sha256": "90f74f7f6921353f8d1235efcd4dc3db7b3c1dc9bef7695e9ddc1a017609ad55",
+  "probe_design_sha256": "833c19a15ddaaf07bc5ca9f66b0414f959af5c3f011b8cbf6262970d69d3430a",
+  "code_sha256": {
+    "experiment.py": "d51b19c6bd2dda9c77baff7bbe86f36e4d48f8c40cbe799fc08d273e8831a22d",
+    "head.py": "dde7d2afe81376ff8a244366b58822c3cede7aec95587f2beed82d75c353ba72"
+  },
+  "created_at_utc": "2026-11-19T15:11:30Z"
+}

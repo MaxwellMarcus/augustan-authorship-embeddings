@@ -1,0 +1,98 @@
+[
+  {
+    "weighting": "couplet",
+    "reference": "Catalepton",
+    "original": 0.9773203832395942,
+    "edited": 0.9771230093152046
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Catalepton (without epilogue)",
+    "original": 0.9774482781763583,
+    "edited": 0.9772861598124859
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Catalepton (4–10 lines)",
+    "original": 0.9769145467036787,
+    "edited": 0.9781005882183413
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Priapea",
+    "original": 0.9807955902185475,
+    "edited": 0.9801131587897418
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Priapea (without III)",
+    "original": 0.9803696905470585,
+    "edited": 0.9796862340463834
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Priapea (4–10 lines)",
+    "original": 0.9790863934915801,
+    "edited": 0.9781857669201414
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Inscriptions",
+    "original": 0.9664793938579108,
+    "edited": 0.9664815638014796
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Inscriptions (less edited)",
+    "original": 0.9406349242153415,
+    "edited": 0.9408488119946957
+  },
+  {
+    "weighting": "poem",
+    "reference": "Catalepton",
+    "original": 0.9795046711491933,
+    "edited": 0.9802778262323726
+  },
+  {
+    "weighting": "poem",
+    "reference": "Catalepton (without epilogue)",
+    "original": 0.9800324063318557,
+    "edited": 0.9810347219131338
+  },
+  {
+    "weighting": "poem",
+    "reference": "Catalepton (4–10 lines)",
+    "original": 0.9770963379820075,
+    "edited": 0.978497666976152
+  },
+  {
+    "weighting": "poem",
+    "reference": "Priapea",
+    "original": 0.976766308986355,
+    "edited": 0.9761451941626678
+  },
+  {
+    "weighting": "poem",
+    "reference": "Priapea (without III)",
+    "original": 0.9763745043272614,
+    "edited": 0.9757578121043573
+  },
+  {
+    "weighting": "poem",
+    "reference": "Priapea (4–10 lines)",
+    "original": 0.9764517878423113,
+    "edited": 0.9754597602716154
+  },
+  {
+    "weighting": "poem",
+    "reference": "Inscriptions",
+    "original": 0.9651733581753905,
+    "edited": 0.9648847308235116
+  },
+  {
+    "weighting": "poem",
+    "reference": "Inscriptions (less edited)",
+    "original": 0.9384891967897573,
+    "edited": 0.9384592528899326
+  }
+]

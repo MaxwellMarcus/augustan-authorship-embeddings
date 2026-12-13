@@ -1,0 +1,3074 @@
+[
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.7444693545688595,
+    "ci_low": 0.7247673313061599,
+    "ci_high": 0.7644516045588972,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.9683548772293051,
+      "Ovid": 0.553953336061179,
+      "Propertius": 0.6558671958078733,
+      "Tibullus": 0.5949535880575767,
+      "Virgil": 0.949217775688364
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.7120549932610128,
+    "ci_low": 0.6909112361594885,
+    "ci_high": 0.7333495047746221,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.9364738879915049,
+      "Ovid": 0.5596141020510769,
+      "Propertius": 0.6268772890666857,
+      "Tibullus": 0.5347168401563551,
+      "Virgil": 0.9025928470394414
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.6396182025027308,
+    "ci_low": 0.6150665376525253,
+    "ci_high": 0.6612437344035162,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.8855534130995162,
+      "Ovid": 0.5374261437286648,
+      "Propertius": 0.5378187482807048,
+      "Tibullus": 0.4214572464261184,
+      "Virgil": 0.8158354609786497
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.35905055340875597,
+    "ci_low": 0.3355627583387577,
+    "ci_high": 0.3819313428519433,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.31505686540617217,
+      "Ovid": 0.31570913136039175,
+      "Propertius": 0.47283596001385275,
+      "Tibullus": 0.1383746724864515,
+      "Virgil": 0.5532761377769118
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.8117924500902272,
+    "ci_low": 0.7962649280435726,
+    "ci_high": 0.8271602715245234,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.9619543650793652,
+      "Ovid": 0.7472096997307079,
+      "Propertius": 0.7506024822370833,
+      "Tibullus": 0.6444984398831863,
+      "Virgil": 0.9546972635207929
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.26857520712638927,
+    "ci_low": 0.250822913932157,
+    "ci_high": 0.2859831244403164,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.4126947624622278,
+      "Ovid": 0.006708238851095993,
+      "Propertius": 0.0,
+      "Tibullus": 0.003125,
+      "Virgil": 0.9203480343186227
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.4373923068095701,
+    "ci_low": 0.4146767101630391,
+    "ci_high": 0.4599232174078036,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.5981530454391035,
+      "Ovid": 0.3544457733883503,
+      "Propertius": 0.3539151973978111,
+      "Tibullus": 0.34220334885086195,
+      "Virgil": 0.5382441689717232
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.45519286978228835,
+    "ci_low": 0.43222049872490437,
+    "ci_high": 0.478836190605924,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.5883560155911751,
+      "Ovid": 0.3904511364245257,
+      "Propertius": 0.40334258029636594,
+      "Tibullus": 0.45140323326306886,
+      "Virgil": 0.442411383336306
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.7019969339106549,
+    "ci_low": 0.6815510907024833,
+    "ci_high": 0.7211049406266066,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.867951251404105,
+      "Ovid": 0.6351748080739678,
+      "Propertius": 0.705838667545214,
+      "Tibullus": 0.5311566466411499,
+      "Virgil": 0.7698632958888376
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.4825087714349193,
+    "ci_low": 0.46048561701883456,
+    "ci_high": 0.5041365901696826,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.6097336591352441,
+      "Ovid": 0.46874226121424983,
+      "Propertius": 0.46223847131157353,
+      "Tibullus": 0.3966071688903034,
+      "Virgil": 0.4752222966232254
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.46463199214069606,
+    "ci_low": 0.44480478113426647,
+    "ci_high": 0.4861766189690373,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.6098456468954685,
+      "Ovid": 0.38568724174466473,
+      "Propertius": 0.44047802027729405,
+      "Tibullus": 0.37238152871744623,
+      "Virgil": 0.5147675230686066
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.5439512588896657,
+    "ci_low": 0.5170878846939123,
+    "ci_high": 0.5702766395766772,
+    "groups": 237,
+    "passages": 3463,
+    "author_accuracy": {
+      "Horace": 0.699888259408888,
+      "Ovid": 0.48723091023511195,
+      "Propertius": 0.536934243927951,
+      "Tibullus": 0.3563398874886163,
+      "Virgil": 0.6393629933877611
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 92,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.6558880682662401,
+    "ci_low": 0.6261659162475994,
+    "ci_high": 0.6883857600230222,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.7204350286151757,
+      "Propertius": 0.6275059865694504,
+      "Tibullus": 0.6197231896140943
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.6303376268830988,
+    "ci_low": 0.5985689608255934,
+    "ci_high": 0.6628362912356088,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.680048439101748,
+      "Propertius": 0.5915411633629971,
+      "Tibullus": 0.6194232781845516
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.6033422075457769,
+    "ci_low": 0.5705632429228871,
+    "ci_high": 0.6357529094536026,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.6694802984325042,
+      "Propertius": 0.5094634345082062,
+      "Tibullus": 0.6310828896966205
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.45359639678849756,
+    "ci_low": 0.4215815262269009,
+    "ci_high": 0.4895374013189797,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.41983811735649973,
+      "Propertius": 0.4509189677695921,
+      "Tibullus": 0.49003210523940094
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.7154164256943467,
+    "ci_low": 0.6832037214720096,
+    "ci_high": 0.7441588822014968,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.712811910651984,
+      "Propertius": 0.7651402244297231,
+      "Tibullus": 0.6682971420013333
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.43270564644827353,
+    "ci_low": 0.4051987723534509,
+    "ci_high": 0.46277575927687625,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.6723916844321257,
+      "Propertius": 0.5507769604675384,
+      "Tibullus": 0.07494829444515641
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.4835360661720964,
+    "ci_low": 0.455327714877657,
+    "ci_high": 0.5129173652953319,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.5089697645763822,
+      "Propertius": 0.43582772244254925,
+      "Tibullus": 0.5058107114973576
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5174975009098369,
+    "ci_low": 0.4905719547962073,
+    "ci_high": 0.5463995955978609,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.5120109516708782,
+      "Propertius": 0.5142080502725588,
+      "Tibullus": 0.5262735007860739
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.6988716207858889,
+    "ci_low": 0.6718856610825384,
+    "ci_high": 0.7247306847732887,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.6815555478698861,
+      "Propertius": 0.8459853641974825,
+      "Tibullus": 0.5690739502902984
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.5608204184276616,
+    "ci_low": 0.5362908993285721,
+    "ci_high": 0.5867105005776927,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.5600259796031856,
+      "Propertius": 0.5982991331635122,
+      "Tibullus": 0.524136142516287
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.4864203983476301,
+    "ci_low": 0.4579301045070363,
+    "ci_high": 0.5140379132103732,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.52366502472201,
+      "Propertius": 0.5121405312592756,
+      "Tibullus": 0.42345563906160466
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.5608935361357795,
+    "ci_low": 0.529067674839212,
+    "ci_high": 0.5934878493324925,
+    "groups": 156,
+    "passages": 1843,
+    "author_accuracy": {
+      "Ovid": 0.6228178633049957,
+      "Propertius": 0.5423230964237457,
+      "Tibullus": 0.5175396486785974
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 92,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9138455044124547,
+    "ci_low": 0.8937020275243476,
+    "ci_high": 0.9326528681354048,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.9711805555555555,
+      "Ovid": 0.9083333333333332,
+      "Virgil": 0.8620226243484755
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.8777016545689147,
+    "ci_low": 0.856173241085683,
+    "ci_high": 0.8986899718340798,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.9368465587989583,
+      "Ovid": 0.8666666666666668,
+      "Virgil": 0.8295917382411191
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.8289639593380002,
+    "ci_low": 0.8029211721441979,
+    "ci_high": 0.8542192102634456,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.9005292318022832,
+      "Ovid": 0.7944444444444445,
+      "Virgil": 0.7919182017672729
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5193880103359845,
+    "ci_low": 0.48721043550984067,
+    "ci_high": 0.5567015479398035,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.5929068187499673,
+      "Ovid": 0.4805555555555555,
+      "Virgil": 0.48470165670243076
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9369553235273723,
+    "ci_low": 0.918470927827924,
+    "ci_high": 0.9534179050996697,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.9626941260867428,
+      "Ovid": 0.9138888888888891,
+      "Virgil": 0.934282955606485
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.5235253958020313,
+    "ci_low": 0.4851588690430308,
+    "ci_high": 0.5636406897734886,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.22924288835220655,
+      "Ovid": 0.5138888888888888,
+      "Virgil": 0.8274444101649985
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6179154121442788,
+    "ci_low": 0.5915165621968922,
+    "ci_high": 0.6448402847293702,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.6746770900649283,
+      "Ovid": 0.6,
+      "Virgil": 0.5790691463679081
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5888000621575968,
+    "ci_low": 0.5628798894048992,
+    "ci_high": 0.6145979254513273,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.6524054759030025,
+      "Ovid": 0.5333333333333333,
+      "Virgil": 0.5806613772364547
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8258946384886956,
+    "ci_low": 0.8020110293030501,
+    "ci_high": 0.8489309573761784,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.9316492397874482,
+      "Ovid": 0.7166666666666666,
+      "Virgil": 0.8293680090119719
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6576520050571067,
+    "ci_low": 0.6334576237983871,
+    "ci_high": 0.68119635845629,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.7431616544752566,
+      "Ovid": 0.5972222222222221,
+      "Virgil": 0.6325721384738413
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.6064668361886191,
+    "ci_low": 0.5761818556657406,
+    "ci_high": 0.6355120533046145,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.6760561508252146,
+      "Ovid": 0.5555555555555556,
+      "Virgil": 0.587788802185087
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 4,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.6923931981530581,
+    "ci_low": 0.661677425801883,
+    "ci_high": 0.7222228934870294,
+    "groups": 81,
+    "passages": 1620,
+    "author_accuracy": {
+      "Horace": 0.759309044816179,
+      "Ovid": 0.6944444444444444,
+      "Virgil": 0.6234261051985511
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.7982116775420346,
+    "ci_low": 0.7732671961388479,
+    "ci_high": 0.8220601313369171,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.9854166666666666,
+      "Ovid": 0.6017762660619804,
+      "Propertius": 0.7452745667031381,
+      "Tibullus": 0.6759762806637806,
+      "Virgil": 0.9826146076146076
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.788665341933199,
+    "ci_low": 0.7638798404802869,
+    "ci_high": 0.8118328542984793,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.9724999999999999,
+      "Ovid": 0.6224678760393044,
+      "Propertius": 0.7079773401201973,
+      "Tibullus": 0.6825532106782106,
+      "Virgil": 0.9578282828282828
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.7231225860779432,
+    "ci_low": 0.696702953461882,
+    "ci_high": 0.7488108436124061,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.9558333333333333,
+      "Ovid": 0.6084656084656084,
+      "Propertius": 0.667531278245564,
+      "Tibullus": 0.5141121031746032,
+      "Virgil": 0.8696706071706071
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.44801325603408937,
+    "ci_low": 0.41232712898323015,
+    "ci_high": 0.48055186840551417,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.4972041847041847,
+      "Ovid": 0.37706601158982117,
+      "Propertius": 0.5522663844092416,
+      "Tibullus": 0.23170319264069264,
+      "Virgil": 0.5818265068265068
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.8813101634917111,
+    "ci_low": 0.8619241041035683,
+    "ci_high": 0.8985058101235184,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.9870833333333333,
+      "Ovid": 0.815784832451499,
+      "Propertius": 0.8257024721310435,
+      "Tibullus": 0.7930442821067821,
+      "Virgil": 0.9849358974358975
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.32434589616732473,
+    "ci_low": 0.3025628633601848,
+    "ci_high": 0.34593123255712543,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.6848412698412698,
+      "Ovid": 0.04937641723356009,
+      "Propertius": 0.01272061272061272,
+      "Tibullus": 0.00625,
+      "Virgil": 0.8685411810411809
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.5182077815262339,
+    "ci_low": 0.48824644570046355,
+    "ci_high": 0.547664830735292,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.7265106421356421,
+      "Ovid": 0.4466112370874276,
+      "Propertius": 0.43378883021740167,
+      "Tibullus": 0.42345553751803755,
+      "Virgil": 0.5606726606726606
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.47691393119666925,
+    "ci_low": 0.44320602750974775,
+    "ci_high": 0.5087439668301273,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.6082828282828283,
+      "Ovid": 0.46048122952884857,
+      "Propertius": 0.48334205477062614,
+      "Tibullus": 0.35722628066378065,
+      "Virgil": 0.4752372627372627
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8157650163989449,
+    "ci_low": 0.7944259344491487,
+    "ci_high": 0.8362026502680522,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.9620833333333334,
+      "Ovid": 0.7690854119425549,
+      "Propertius": 0.8523088023088025,
+      "Tibullus": 0.6101979617604618,
+      "Virgil": 0.8851495726495726
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6022317656990275,
+    "ci_low": 0.5716822907857135,
+    "ci_high": 0.6328979589772001,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.7207656926406927,
+      "Ovid": 0.5909549004787101,
+      "Propertius": 0.6144216894216893,
+      "Tibullus": 0.49285037878787874,
+      "Virgil": 0.5921661671661671
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5034568679777014,
+    "ci_low": 0.4748345315068529,
+    "ci_high": 0.5328169592174801,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.70369227994228,
+      "Ovid": 0.4466238347190729,
+      "Propertius": 0.5305523841238127,
+      "Tibullus": 0.2983247655122655,
+      "Virgil": 0.5380910755910756
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.6404759289431908,
+    "ci_low": 0.6070080194221563,
+    "ci_high": 0.6741089153351059,
+    "groups": 236,
+    "passages": 1676,
+    "author_accuracy": {
+      "Horace": 0.7728174603174602,
+      "Ovid": 0.6049382716049381,
+      "Propertius": 0.6198503877075305,
+      "Tibullus": 0.4939912518037518,
+      "Virgil": 0.7107822732822734
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 63,
+      "Propertius": 91,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.7264626494537209,
+    "ci_low": 0.6868464090060071,
+    "ci_high": 0.7650426126039965,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.8115575396825397,
+      "Propertius": 0.7087146980004123,
+      "Tibullus": 0.6591157106782106
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.6988024073589548,
+    "ci_low": 0.6535023732605577,
+    "ci_high": 0.7434049487769726,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.7535383597883598,
+      "Propertius": 0.6312639741211169,
+      "Tibullus": 0.7116048881673882
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.6821975588344635,
+    "ci_low": 0.6370737940548209,
+    "ci_high": 0.7275246646954235,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.7499421296296296,
+      "Propertius": 0.5840310483167626,
+      "Tibullus": 0.7126194985569985
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5208440231505708,
+    "ci_low": 0.47088478265561595,
+    "ci_high": 0.5738449306976092,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.539823082010582,
+      "Propertius": 0.4986604665176093,
+      "Tibullus": 0.5240485209235208
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.7878836716634335,
+    "ci_low": 0.7492794398337552,
+    "ci_high": 0.8260911332246897,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.7858052248677249,
+      "Propertius": 0.8303823160966018,
+      "Tibullus": 0.747463474025974
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.4452648294166151,
+    "ci_low": 0.40495075815388315,
+    "ci_high": 0.4891020985050003,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.5263144841269841,
+      "Propertius": 0.6914965986394558,
+      "Tibullus": 0.1179834054834055
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.5579338650767222,
+    "ci_low": 0.522607544365357,
+    "ci_high": 0.5950523344050129,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.6236855158730159,
+      "Propertius": 0.4828925043210757,
+      "Tibullus": 0.567223575036075
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5117118386463625,
+    "ci_low": 0.4744847641611034,
+    "ci_high": 0.5506197517897666,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.4845320767195767,
+      "Propertius": 0.590193536622108,
+      "Tibullus": 0.4604099025974026
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.7925103225698464,
+    "ci_low": 0.7589127986486619,
+    "ci_high": 0.8245505430140847,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.7594080687830687,
+      "Propertius": 0.9286523000808716,
+      "Tibullus": 0.6894705988455988
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6372021772319391,
+    "ci_low": 0.6006222490169663,
+    "ci_high": 0.6752263165488611,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.6020998677248678,
+      "Propertius": 0.6961859569002427,
+      "Tibullus": 0.613320707070707
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.4850675861836576,
+    "ci_low": 0.4447406576145416,
+    "ci_high": 0.5264371330554366,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.5236111111111111,
+      "Propertius": 0.5673893566750708,
+      "Tibullus": 0.36420229076479077
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.6555925060389347,
+    "ci_low": 0.6083618392602768,
+    "ci_high": 0.7023554675731015,
+    "groups": 155,
+    "passages": 877,
+    "author_accuracy": {
+      "Ovid": 0.7068204365079366,
+      "Propertius": 0.5880662987805846,
+      "Tibullus": 0.6718907828282829
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 91,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9668900543900544,
+    "ci_low": 0.948957604895105,
+    "ci_high": 0.9830772872960373,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.9833333333333332,
+      "Ovid": 0.9722222222222222,
+      "Virgil": 0.9451146076146076
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9385460372960374,
+    "ci_low": 0.916950271950272,
+    "ci_high": 0.957044637075887,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.9829166666666665,
+      "Ovid": 0.9333333333333335,
+      "Virgil": 0.8993881118881119
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.9020804195804196,
+    "ci_low": 0.8773821548821548,
+    "ci_high": 0.9266069428256929,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.96,
+      "Ovid": 0.8833333333333333,
+      "Virgil": 0.8629079254079255
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.6134104552854552,
+    "ci_low": 0.5685648367835868,
+    "ci_high": 0.6621747991591741,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.7431881313131312,
+      "Ovid": 0.5833333333333334,
+      "Virgil": 0.5137099012099012
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9829095441595442,
+    "ci_low": 0.9710662393162394,
+    "ci_high": 0.9931494836182337,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.9912500000000002,
+      "Ovid": 0.9777777777777777,
+      "Virgil": 0.9797008547008547
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.6782817876567876,
+    "ci_low": 0.6348623095654345,
+    "ci_high": 0.7194543558293558,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.5688988095238096,
+      "Ovid": 0.6833333333333333,
+      "Virgil": 0.7826132201132201
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6981297175047176,
+    "ci_low": 0.6628378577441078,
+    "ci_high": 0.7324054672179672,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.7532025613275614,
+      "Ovid": 0.7055555555555556,
+      "Virgil": 0.6356310356310357
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.6211093073593074,
+    "ci_low": 0.5796041100103599,
+    "ci_high": 0.6597663887038887,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.698320707070707,
+      "Ovid": 0.5444444444444444,
+      "Virgil": 0.6205627705627705
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8801282051282051,
+    "ci_low": 0.8523116987179488,
+    "ci_high": 0.90715900997151,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.9680555555555557,
+      "Ovid": 0.7666666666666665,
+      "Virgil": 0.905662393162393
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7611155511155511,
+    "ci_low": 0.731028261090761,
+    "ci_high": 0.792702624921375,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.8316414141414141,
+      "Ovid": 0.7111111111111109,
+      "Virgil": 0.7405941280941281
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.6100741156991157,
+    "ci_low": 0.5744227300477301,
+    "ci_high": 0.6422356168137417,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.6705528499278499,
+      "Ovid": 0.5444444444444444,
+      "Virgil": 0.6152250527250527
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 8,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.7662611693861695,
+    "ci_low": 0.7289328663234913,
+    "ci_high": 0.8024213691401192,
+    "groups": 81,
+    "passages": 799,
+    "author_accuracy": {
+      "Horace": 0.8201704545454545,
+      "Ovid": 0.7500000000000001,
+      "Virgil": 0.7286130536130536
+    },
+    "author_groups": {
+      "Horace": 40,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.8502751882948513,
+    "ci_low": 0.8208004868427973,
+    "ci_high": 0.8784334321395416,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.9871794871794872,
+      "Ovid": 0.6595238095238094,
+      "Propertius": 0.7823970037453183,
+      "Tibullus": 0.8479166666666667,
+      "Virgil": 0.9743589743589743
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.8236669336177764,
+    "ci_low": 0.7939805189283771,
+    "ci_high": 0.8510547933586907,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.9914529914529916,
+      "Ovid": 0.6449735449735449,
+      "Propertius": 0.7940074906367041,
+      "Tibullus": 0.7135416666666667,
+      "Virgil": 0.9743589743589743
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.8062391018781468,
+    "ci_low": 0.7717885088408263,
+    "ci_high": 0.8348786163443819,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.9743589743589746,
+      "Ovid": 0.6992063492063492,
+      "Propertius": 0.7945692883895131,
+      "Tibullus": 0.665625,
+      "Virgil": 0.8974358974358974
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5288731147649687,
+    "ci_low": 0.4823764952406103,
+    "ci_high": 0.5780022838753527,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.6324786324786325,
+      "Ovid": 0.4298941798941799,
+      "Propertius": 0.5801498127340824,
+      "Tibullus": 0.34479166666666666,
+      "Virgil": 0.657051282051282
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.925965088282504,
+    "ci_low": 0.9026669174692348,
+    "ci_high": 0.9474250629793116,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 0.8738095238095238,
+      "Propertius": 0.9205992509363297,
+      "Tibullus": 0.8354166666666667,
+      "Virgil": 1.0
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.38619009319852016,
+    "ci_low": 0.36173197751322755,
+    "ci_high": 0.412263565489338,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.9264957264957263,
+      "Ovid": 0.1267195767195767,
+      "Propertius": 0.07340823970037454,
+      "Tibullus": 0.04791666666666667,
+      "Virgil": 0.7564102564102565
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6056042784202896,
+    "ci_low": 0.5591395107506413,
+    "ci_high": 0.6509380297579034,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.8594017094017093,
+      "Ovid": 0.5029100529100529,
+      "Propertius": 0.4861423220973782,
+      "Tibullus": 0.47187499999999993,
+      "Virgil": 0.7076923076923077
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5356467247899832,
+    "ci_low": 0.48724987874303183,
+    "ci_high": 0.5840192142634207,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.6743589743589744,
+      "Ovid": 0.5105820105820106,
+      "Propertius": 0.5312734082397004,
+      "Tibullus": 0.4145833333333333,
+      "Virgil": 0.5474358974358974
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8980513197788478,
+    "ci_low": 0.8668042055089104,
+    "ci_high": 0.9243509589661275,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.9829059829059827,
+      "Ovid": 0.8492063492063492,
+      "Propertius": 0.9153558052434457,
+      "Tibullus": 0.78125,
+      "Virgil": 0.9615384615384616
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7254348444938332,
+    "ci_low": 0.6840163387512405,
+    "ci_high": 0.7657280009706273,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.8730769230769232,
+      "Ovid": 0.6817460317460317,
+      "Propertius": 0.7805243445692884,
+      "Tibullus": 0.5354166666666667,
+      "Virgil": 0.7564102564102563
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5391761014162699,
+    "ci_low": 0.4934962520378602,
+    "ci_high": 0.5840375378561825,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.6452991452991453,
+      "Ovid": 0.5687830687830688,
+      "Propertius": 0.5754681647940074,
+      "Tibullus": 0.328125,
+      "Virgil": 0.5782051282051283
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.7148638292107393,
+    "ci_low": 0.6652156814198598,
+    "ci_high": 0.7638319664950634,
+    "groups": 233,
+    "passages": 792,
+    "author_accuracy": {
+      "Horace": 0.861965811965812,
+      "Ovid": 0.7031746031746032,
+      "Propertius": 0.7108614232209738,
+      "Tibullus": 0.5322916666666667,
+      "Virgil": 0.766025641025641
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 63,
+      "Propertius": 89,
+      "Tibullus": 16,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.8112554619225968,
+    "ci_low": 0.7656497412089056,
+    "ci_high": 0.8543336129317519,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.8697916666666666,
+      "Propertius": 0.7868913857677903,
+      "Tibullus": 0.7770833333333333
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.790229660840616,
+    "ci_low": 0.7413332618081564,
+    "ci_high": 0.8426383361943404,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.8836805555555557,
+      "Propertius": 0.7265917602996254,
+      "Tibullus": 0.7604166666666667
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.7571759259259259,
+    "ci_low": 0.7050656731169371,
+    "ci_high": 0.812470187005826,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.8402777777777777,
+      "Propertius": 0.65,
+      "Tibullus": 0.78125
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5705407303370787,
+    "ci_low": 0.513769571889305,
+    "ci_high": 0.6303440686121514,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.5750000000000001,
+      "Propertius": 0.4855805243445692,
+      "Tibullus": 0.6510416666666667
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.887390761548065,
+    "ci_low": 0.8504013212650853,
+    "ci_high": 0.9249716825322513,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.8802083333333334,
+      "Propertius": 0.9288389513108615,
+      "Tibullus": 0.8531249999999999
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.5413324490220557,
+    "ci_low": 0.4803638680815647,
+    "ci_high": 0.6127917251872659,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.5506944444444444,
+      "Propertius": 0.6743445692883895,
+      "Tibullus": 0.3989583333333333
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.646992041198502,
+    "ci_low": 0.5911072747607157,
+    "ci_high": 0.7050383635039534,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.6458333333333334,
+      "Propertius": 0.5857677902621723,
+      "Tibullus": 0.709375
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5942597794423636,
+    "ci_low": 0.5415420503017062,
+    "ci_high": 0.6503976799833541,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.5472222222222222,
+      "Propertius": 0.7043071161048688,
+      "Tibullus": 0.53125
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8514253017062007,
+    "ci_low": 0.8081700283499792,
+    "ci_high": 0.8934364271223472,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.8038194444444445,
+      "Propertius": 0.9681647940074906,
+      "Tibullus": 0.7822916666666666
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7102072929671245,
+    "ci_low": 0.6573117587390762,
+    "ci_high": 0.7597561641697878,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.6184027777777777,
+      "Propertius": 0.8247191011235957,
+      "Tibullus": 0.6875
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5367340303786933,
+    "ci_low": 0.4881309495942571,
+    "ci_high": 0.5883305698605908,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.6388888888888888,
+      "Propertius": 0.6827715355805243,
+      "Tibullus": 0.2885416666666667
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.6963873283395755,
+    "ci_low": 0.6411816934560965,
+    "ci_high": 0.752728620474407,
+    "groups": 153,
+    "passages": 401,
+    "author_accuracy": {
+      "Ovid": 0.7614583333333332,
+      "Propertius": 0.6870786516853933,
+      "Tibullus": 0.640625
+    },
+    "author_groups": {
+      "Ovid": 48,
+      "Propertius": 89,
+      "Tibullus": 16
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9888888888888889,
+    "ci_low": 0.9658119658119659,
+    "ci_high": 1.0,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 1.0,
+      "Virgil": 0.9666666666666667
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9687321937321937,
+    "ci_low": 0.9435897435897437,
+    "ci_high": 0.9893198005698006,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.9914529914529916,
+      "Ovid": 1.0,
+      "Virgil": 0.9147435897435897
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.9436609686609687,
+    "ci_low": 0.9118945868945869,
+    "ci_high": 0.9673112535612536,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.982905982905983,
+      "Ovid": 0.9333333333333335,
+      "Virgil": 0.9147435897435897
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.678846153846154,
+    "ci_low": 0.6150997150997152,
+    "ci_high": 0.7391470797720796,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.7914529914529915,
+      "Ovid": 0.6444444444444445,
+      "Virgil": 0.6006410256410256
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 1.0,
+      "Virgil": 1.0
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.7616809116809117,
+    "ci_low": 0.7131695156695156,
+    "ci_high": 0.808979700854701,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.7444444444444445,
+      "Ovid": 0.7111111111111111,
+      "Virgil": 0.8294871794871794
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.8054843304843304,
+    "ci_low": 0.7707140313390314,
+    "ci_high": 0.8389618945868946,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.8794871794871794,
+      "Ovid": 0.788888888888889,
+      "Virgil": 0.7480769230769231
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.7376068376068375,
+    "ci_low": 0.6878080484330483,
+    "ci_high": 0.785835113960114,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.7752136752136751,
+      "Ovid": 0.6888888888888888,
+      "Virgil": 0.7487179487179488
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.9413105413105414,
+    "ci_low": 0.9180733618233617,
+    "ci_high": 0.9658190883190884,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.9829059829059827,
+      "Ovid": 0.8666666666666668,
+      "Virgil": 0.9743589743589745
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.8411680911680911,
+    "ci_low": 0.7999180911680911,
+    "ci_high": 0.8752849002849002,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.905128205128205,
+      "Ovid": 0.788888888888889,
+      "Virgil": 0.8294871794871794
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.7557692307692307,
+    "ci_low": 0.7150925925925924,
+    "ci_high": 0.7948041310541311,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.8128205128205128,
+      "Ovid": 0.7333333333333332,
+      "Virgil": 0.7211538461538461
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 16,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.8542735042735043,
+    "ci_low": 0.8099323361823362,
+    "ci_high": 0.8933048433048433,
+    "groups": 80,
+    "passages": 391,
+    "author_accuracy": {
+      "Horace": 0.8807692307692309,
+      "Ovid": 0.9000000000000001,
+      "Virgil": 0.782051282051282
+    },
+    "author_groups": {
+      "Horace": 39,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.880650183150183,
+    "ci_low": 0.8408875,
+    "ci_high": 0.9142279304029304,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 0.65,
+      "Propertius": 0.8660714285714286,
+      "Tibullus": 0.9,
+      "Virgil": 0.9871794871794871
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.8884716117216117,
+    "ci_low": 0.8497994047619046,
+    "ci_high": 0.9243894688644689,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.9895833333333333,
+      "Ovid": 0.7566666666666666,
+      "Propertius": 0.8422619047619049,
+      "Tibullus": 0.8666666666666667,
+      "Virgil": 0.9871794871794871
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.8543278388278388,
+    "ci_low": 0.8054444826007326,
+    "ci_high": 0.8977146291208791,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.9791666666666666,
+      "Ovid": 0.7733333333333333,
+      "Propertius": 0.8511904761904763,
+      "Tibullus": 0.7,
+      "Virgil": 0.9679487179487178
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5741507936507936,
+    "ci_low": 0.5055990537240537,
+    "ci_high": 0.638944536019536,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.7291666666666667,
+      "Ovid": 0.5566666666666665,
+      "Propertius": 0.6071428571428571,
+      "Tibullus": 0.31111111111111106,
+      "Virgil": 0.6666666666666666
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9536507936507936,
+    "ci_low": 0.9253626984126985,
+    "ci_high": 0.9781339285714287,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 0.9166666666666665,
+      "Propertius": 0.9404761904761906,
+      "Tibullus": 0.9111111111111112,
+      "Virgil": 1.0
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.5699059829059829,
+    "ci_low": 0.5181897206959707,
+    "ci_high": 0.6264802503052505,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.9375,
+      "Ovid": 0.4599999999999999,
+      "Propertius": 0.2708333333333333,
+      "Tibullus": 0.3222222222222222,
+      "Virgil": 0.8589743589743589
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.7249224664224664,
+    "ci_low": 0.6700301663614164,
+    "ci_high": 0.7802868513431012,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.9166666666666667,
+      "Ovid": 0.63,
+      "Propertius": 0.6339285714285714,
+      "Tibullus": 0.6555555555555556,
+      "Virgil": 0.7884615384615384
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.6731741452991453,
+    "ci_low": 0.6197275602869352,
+    "ci_high": 0.7248034226190476,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.8385416666666666,
+      "Ovid": 0.6133333333333333,
+      "Propertius": 0.6041666666666666,
+      "Tibullus": 0.6111111111111112,
+      "Virgil": 0.6987179487179488
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.9587295482295483,
+    "ci_low": 0.9330519688644688,
+    "ci_high": 0.9791978021978022,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 0.9066666666666666,
+      "Propertius": 0.9553571428571429,
+      "Tibullus": 0.9444444444444444,
+      "Virgil": 0.9871794871794871
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7846721611721612,
+    "ci_low": 0.7349895070207569,
+    "ci_high": 0.8365325473137974,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.9375,
+      "Ovid": 0.7966666666666665,
+      "Propertius": 0.6904761904761906,
+      "Tibullus": 0.6333333333333333,
+      "Virgil": 0.8653846153846154
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.6264291819291821,
+    "ci_low": 0.5690255151098901,
+    "ci_high": 0.6831151862026862,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.8125,
+      "Ovid": 0.6766666666666665,
+      "Propertius": 0.6190476190476192,
+      "Tibullus": 0.34444444444444444,
+      "Virgil": 0.6794871794871795
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.7945140415140414,
+    "ci_low": 0.7410252670940172,
+    "ci_high": 0.8473071733821733,
+    "groups": 179,
+    "passages": 339,
+    "author_accuracy": {
+      "Horace": 0.8958333333333333,
+      "Ovid": 0.7899999999999998,
+      "Propertius": 0.8363095238095237,
+      "Tibullus": 0.6555555555555556,
+      "Virgil": 0.7948717948717948
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 50,
+      "Propertius": 56,
+      "Tibullus": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.889616402116402,
+    "ci_low": 0.8329993386243386,
+    "ci_high": 0.9406746031746032,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.8285714285714286,
+      "Propertius": 0.8958333333333333,
+      "Tibullus": 0.9444444444444444
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.8320767195767195,
+    "ci_low": 0.7692691798941799,
+    "ci_high": 0.8910912698412699,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.8142857142857143,
+      "Propertius": 0.7708333333333333,
+      "Tibullus": 0.9111111111111111
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.848015873015873,
+    "ci_low": 0.7847172619047619,
+    "ci_high": 0.9077430555555556,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.7857142857142857,
+      "Propertius": 0.7916666666666666,
+      "Tibullus": 0.9666666666666667
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.6487433862433862,
+    "ci_low": 0.5706051587301587,
+    "ci_high": 0.7237632275132275,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.7190476190476189,
+      "Propertius": 0.44940476190476186,
+      "Tibullus": 0.7777777777777778
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9451719576719576,
+    "ci_low": 0.9029712301587302,
+    "ci_high": 0.9812896825396825,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.9238095238095236,
+      "Propertius": 0.9672619047619048,
+      "Tibullus": 0.9444444444444444
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.6319444444444445,
+    "ci_low": 0.5464252645502645,
+    "ci_high": 0.7202496693121693,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.7,
+      "Propertius": 0.7291666666666666,
+      "Tibullus": 0.4666666666666667
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.7617724867724868,
+    "ci_low": 0.689348544973545,
+    "ci_high": 0.8346081349206349,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.7428571428571429,
+      "Propertius": 0.7202380952380951,
+      "Tibullus": 0.8222222222222222
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.6672619047619047,
+    "ci_low": 0.5788227513227512,
+    "ci_high": 0.7556299603174603,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.5666666666666667,
+      "Propertius": 0.7351190476190476,
+      "Tibullus": 0.7
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.8798941798941798,
+    "ci_low": 0.8211507936507936,
+    "ci_high": 0.9344047619047618,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.7619047619047619,
+      "Propertius": 1.0,
+      "Tibullus": 0.8777777777777778
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.758862433862434,
+    "ci_low": 0.6790013227513227,
+    "ci_high": 0.8265277777777776,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.6142857142857143,
+      "Propertius": 0.8511904761904762,
+      "Tibullus": 0.8111111111111111
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.6410052910052909,
+    "ci_low": 0.563487103174603,
+    "ci_high": 0.7193915343915345,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.638095238095238,
+      "Propertius": 0.7738095238095237,
+      "Tibullus": 0.5111111111111112
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.8208333333333333,
+    "ci_low": 0.750651455026455,
+    "ci_high": 0.8849355158730159,
+    "groups": 106,
+    "passages": 153,
+    "author_accuracy": {
+      "Ovid": 0.780952380952381,
+      "Propertius": 0.8482142857142857,
+      "Tibullus": 0.8333333333333334
+    },
+    "author_groups": {
+      "Ovid": 35,
+      "Propertius": 56,
+      "Tibullus": 15
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9957264957264957,
+    "ci_low": 0.9871794871794872,
+    "ci_high": 1.0,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 1.0,
+      "Virgil": 0.9871794871794871
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9957264957264957,
+    "ci_low": 0.9871794871794872,
+    "ci_high": 1.0,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 1.0,
+      "Virgil": 0.9871794871794871
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.9771011396011396,
+    "ci_low": 0.9498562143874644,
+    "ci_high": 0.9965277777777777,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.9791666666666666,
+      "Ovid": 0.9777777777777777,
+      "Virgil": 0.9743589743589743
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.718482905982906,
+    "ci_low": 0.6384192485754985,
+    "ci_high": 0.7995971331908832,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.8541666666666666,
+      "Ovid": 0.6666666666666666,
+      "Virgil": 0.6346153846153846
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 1.0,
+      "Virgil": 1.0
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.8907852564102564,
+    "ci_low": 0.8467781784188032,
+    "ci_high": 0.9295584045584047,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.8697916666666666,
+      "Ovid": 0.8666666666666667,
+      "Virgil": 0.9358974358974359
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.9155537749287749,
+    "ci_low": 0.8740992254273505,
+    "ci_high": 0.9559383903133902,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.921875,
+      "Ovid": 0.8888888888888888,
+      "Virgil": 0.9358974358974359
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.8676103988603989,
+    "ci_low": 0.8180649038461539,
+    "ci_high": 0.9173651175213674,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.90625,
+      "Ovid": 0.8888888888888888,
+      "Virgil": 0.8076923076923077
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.9840455840455841,
+    "ci_low": 0.964957264957265,
+    "ci_high": 1.0,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 1.0,
+      "Ovid": 0.9777777777777777,
+      "Virgil": 0.9743589743589743
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.9316417378917379,
+    "ci_low": 0.8909156873219372,
+    "ci_high": 0.96811120014245,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.9479166666666666,
+      "Ovid": 0.9111111111111111,
+      "Virgil": 0.9358974358974359
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.8328525641025641,
+    "ci_low": 0.7714302884615386,
+    "ci_high": 0.8894101673789173,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.90625,
+      "Ovid": 0.7333333333333333,
+      "Virgil": 0.8589743589743589
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  },
+  {
+    "scenario": "hexameter_three",
+    "length": 32,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.9171474358974359,
+    "ci_low": 0.8690656160968662,
+    "ci_high": 0.9629487179487181,
+    "groups": 73,
+    "passages": 186,
+    "author_accuracy": {
+      "Horace": 0.9270833333333333,
+      "Ovid": 0.9333333333333333,
+      "Virgil": 0.8910256410256411
+    },
+    "author_groups": {
+      "Horace": 32,
+      "Ovid": 15,
+      "Virgil": 26
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 100, "loss": 3.045678734779358, "seconds": 18.766902457922697, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 200, "loss": 2.983639359474182, "seconds": 36.51564541598782, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 300, "loss": 3.0374051332473755, "seconds": 54.17337204096839, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 400, "loss": 2.9331151247024536, "seconds": 72.2630470409058, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 500, "loss": 2.956947088241577, "seconds": 89.67583891609684, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 600, "loss": 2.942841649055481, "seconds": 107.29953479091637, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 700, "loss": 3.0182230472564697, "seconds": 125.30261183297262, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 800, "loss": 2.871179938316345, "seconds": 142.61232904088683, "mps_driver_GB": 1.264959488}
+{"status": "training", "run": "propertius_topic_controlled_20261122", "step": 900, "loss": 3.01203989982605, "seconds": 159.91410266608, "mps_driver_GB": 1.264959488}

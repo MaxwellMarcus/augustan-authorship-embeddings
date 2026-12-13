@@ -1,0 +1,82 @@
+{
+  "all_runs": {
+    "propertius_control_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "propertius_topic_controlled_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_control_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_topic_controlled_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_control_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_topic_controlled_20261120": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "propertius_topic_controlled_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "propertius_control_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_topic_controlled_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_control_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_topic_controlled_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_control_20261121": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "propertius_control_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "propertius_topic_controlled_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_control_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "tibullus_topic_controlled_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_control_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    },
+    "ovid_topic_controlled_20261122": {
+      "inference_max_abs_error": 0.0,
+      "development_reload_auc_error": 0.0
+    }
+  },
+  "paired_initializations_identical": true,
+  "all_base_weights_unchanged": true,
+  "same_budget_all_runs": 900,
+  "test_evaluation_after_global_lock": true,
+  "finite_unit_vectors": true,
+  "book_III_excluded": true
+}

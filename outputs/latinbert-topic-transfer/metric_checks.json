@@ -1,0 +1,7 @@
+{
+  "single_couplet_score_matches_previous_metric": true,
+  "single_couplet_aggregation_identity": true,
+  "length_blocks_nested": true,
+  "test_ids_exclude_train_and_validation": true,
+  "outer_test_model_scores_examined": false
+}

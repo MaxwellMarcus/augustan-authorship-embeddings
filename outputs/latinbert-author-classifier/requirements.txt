@@ -1,0 +1,7 @@
+torch==2.7.1
+transformers==4.54.1
+peft==0.15.2
+numpy==1.26.4
+scikit-learn==1.5.2
+safetensors==0.5.3
+psutil==5.9.0

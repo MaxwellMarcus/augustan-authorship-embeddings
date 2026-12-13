@@ -1,0 +1,72 @@
+[
+  {
+    "group": "Sulpicia",
+    "poems": 6,
+    "couplets": 20
+  },
+  {
+    "group": "Gender-edited Sulpicia",
+    "poems": 6,
+    "couplets": 20
+  },
+  {
+    "group": "Garland",
+    "poems": 5,
+    "couplets": 57
+  },
+  {
+    "group": "Tibullus",
+    "poems": 16,
+    "couplets": 615
+  },
+  {
+    "group": "Propertius",
+    "poems": 92,
+    "couplets": 1966
+  },
+  {
+    "group": "Ovid",
+    "poems": 69,
+    "couplets": 4195
+  },
+  {
+    "group": "Short Propertius",
+    "poems": 3,
+    "couplets": 13
+  },
+  {
+    "group": "Catalepton",
+    "poems": 9,
+    "couplets": 62,
+    "lines": 124
+  },
+  {
+    "group": "Catalepton (4–10 lines)",
+    "poems": 6,
+    "couplets": 19,
+    "lines": 38
+  },
+  {
+    "group": "Priapea",
+    "poems": 34,
+    "couplets": 96,
+    "lines": 192
+  },
+  {
+    "group": "Priapea (4–10 lines)",
+    "poems": 23,
+    "couplets": 61,
+    "lines": 122
+  },
+  {
+    "group": "Inscriptions",
+    "poems": 6,
+    "couplets": 6,
+    "lines": 12
+  },
+  {
+    "group": "Synthetic poems",
+    "poems": 6,
+    "couplets": 20
+  }
+]

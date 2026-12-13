@@ -1,0 +1,21 @@
+{
+  "winner": "larger_adapter",
+  "selected_step": 2500,
+  "selection_metric": "Validation love-elegy query AUC",
+  "candidates": {
+    "long_control": {
+      "step": 4500,
+      "validation_auc": 0.7332415914289868
+    },
+    "larger_adapter": {
+      "step": 2500,
+      "validation_auc": 0.7775768514300059
+    },
+    "margin_elegy": {
+      "step": 500,
+      "validation_auc": 0.7589200280489531
+    }
+  },
+  "test_status": "No new test embeddings evaluated at time of this lock. Propertius was inspected in the earlier pilot; subsequent evaluation is exploratory.",
+  "adapter_sha256": "173d448186e3a5a406bb4f8215e28b1fc79aef6f9d1b71be5109a7035cb99ea7"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "all_training_complete",
+  "checkpoint_rule": "Exactly update 900 for every run, fixed before training; no author-test or development checkpoint selection",
+  "runs": {
+    "propertius_control_20261120": "5afd00a1debbb22ce71f7d3aa171640fefd94e989f90b33858b6c4e4b815d2f7",
+    "propertius_topic_controlled_20261120": "4ff03e25e7ff185429298507fa7976dcc1aa450301afeca627d2c73bf4d325ea",
+    "tibullus_control_20261120": "f7100d23aae4377c01e58a99309366be4dd06f79134e48568cffde6b6e891b4e",
+    "tibullus_topic_controlled_20261120": "1aae7712f0450ab09964ca41d82ea71608e349d6cdbcb2071117fd2557a7bea5",
+    "ovid_control_20261120": "e1f450f229de1620ffeaa0028dbeaec7a2f76a79aa28aa060b6eddf383ef0129",
+    "ovid_topic_controlled_20261120": "fb63d6ac96b9c82a172e6264d524154ef6de0ac174339eeab31210896531a1be",
+    "propertius_topic_controlled_20261121": "afe8b11fe1cb524eba20b780ecd4bda70d5408d71bf72a0519a28461ae5826cd",
+    "propertius_control_20261121": "78e12e3802e1de6bfb9deb8dee337204752eb106ac8077bd176712aaa87f392c",
+    "tibullus_topic_controlled_20261121": "cb461e4c9efe553c2477fbfcef041c7bf7224e29a4e0ee8807c96a126b26c161",
+    "tibullus_control_20261121": "c339b9c0644e2c38334324b0f6975d157c03d4c17ef1138a0a8234fb96174ef7",
+    "ovid_topic_controlled_20261121": "652c8314b7ed503a8e7e5d6c2d7b55555c0cb3b41b372872abd2ef882ccfad12",
+    "ovid_control_20261121": "0a3ef74409f3bbc5fc9037850a56654726ded59c4d9a9d92595d306e77d6d6fe",
+    "propertius_control_20261122": "6db996ec88876782cc498419f87eaeb278edc3eb736b825cdd749cf386a499dc",
+    "propertius_topic_controlled_20261122": "8665da63f50a98e5660555a1be5ea2344efc7f44548b8c9f11eba88922cefda3",
+    "tibullus_control_20261122": "dffd54c5406bf27a6a416386e765563a207596d7d09212e33c0e74e6798bf013",
+    "tibullus_topic_controlled_20261122": "7a06240653f3af745e21f35683a0cb51596a99a47fd6e9aff19385e8542d6e80",
+    "ovid_control_20261122": "1dfc89991d96efde276fe410515e3d969eaaa7918f93a99a2f670c3eb7b7d2a8",
+    "ovid_topic_controlled_20261122": "274f0c434f06435f259ce3501a7086f1beeb04a8f864e4fd4be2ce1d243a6f5b"
+  },
+  "test_metrics_examined_during_this_experiment": false
+}

@@ -1,0 +1,28 @@
+{
+  "source_embedding_sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+  "encoder_script_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+  "source_model_manifest": {
+    "corpus_sha256": "cd524f14896e69ad8fea0d00b3edbaa5479bbab5595ba64ca099a988d34739d4",
+    "base_model_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+    "script_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+    "tokenizer_sha256": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+    "seed": 20261119,
+    "trials_per_author_pair": 1000,
+    "input_sha256": "67c25b12356d27c044241264484f642eaf2a318acd771f7c44b41d97eb2a80a9",
+    "runtime": {
+      "device": "mps",
+      "dtype": "torch.float16",
+      "torch": "2.7.1",
+      "batch_size": 24
+    }
+  },
+  "paired_input_sha256": "d00a3184ecade21c2934bc6a4e558ae7a5bfbc3b327071b7a9541aeec8ba2da9",
+  "analysis_script_sha256": "0651e3fdf0bb02cd1079611db1c5da01ece64df5bdd23c6468ad93739cce1a8e",
+  "control": "Original and edited versions are adjacent within the same batch (batch size 24); each pair has identical padding length and encoder settings. Reference vectors remain unchanged.",
+  "runtime": {
+    "device": "mps",
+    "dtype": "torch.float16",
+    "torch": "2.7.1",
+    "batch_size": 24
+  }
+}

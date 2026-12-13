@@ -1,0 +1,10 @@
+{
+  "mtime_utc": {
+    "experiment_plan.json": "2026-11-17T22:23:42.787480+00:00",
+    "evaluation_extension_before_test.json": "2026-11-18T16:40:32.917987+00:00",
+    "selection_locked.json": "2026-11-18T16:40:59.003744+00:00",
+    "margin_elegy/manifest.json": "2026-11-18T16:00:43.793898+00:00"
+  },
+  "evaluation_extension_precedes_selection_lock": true,
+  "note": "Modification timestamps are audit context, not cryptographic preregistration."
+}

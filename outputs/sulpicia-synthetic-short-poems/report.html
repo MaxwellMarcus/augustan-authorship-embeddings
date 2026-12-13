@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Synthetic short Latin poems</title><style>body{max-width:1050px;margin:40px auto;padding:0 24px;font:17px/1.6 system-ui;color:#172b3a}h1{font-size:34px}h2{margin-top:38px}img{width:100%}td,th{padding:10px;border-bottom:1px solid #ddd;text-align:left}table{width:100%;border-collapse:collapse}th,.lead{background:#edf4f7}.lead{padding:18px}pre{white-space:pre-wrap;font:16px/1.7 Georgia;background:#f6f7f8;padding:18px}a{color:#17658a}</style><main><h1>Synthetic short Latin poems versus Sulpicia</h1><p>Six poems on unrelated topics, with the same line-count profile as Sulpicia: 10, 8, 4, 6, 6, 6. No new training.</p><p class="lead"><strong>Sulpicia–synthetic cosine: 0.927107</strong> with equal-couplet weighting; 0.923574 with equal-poem weighting.</p><table><tr><th>Reference</th><th>Sulpicia average</th><th>Synthetic average</th></tr><tr><td>Garland</td><td>0.979286</td><td>0.944739</td></tr><tr><td>Tibullus</td><td>0.978454</td><td>0.959351</td></tr><tr><td>Propertius</td><td>0.981621</td><td>0.957848</td></tr><tr><td>Ovid</td><td>0.982324</td><td>0.958227</td></tr><tr><td>Short Propertius</td><td>0.972280</td><td>0.937082</td></tr></table><img src="comparison.png" alt="Pairwise cosine similarities including generated short poems"><h2>Result</h2><p>The generated average is farther from Sulpicia (0.9271) than the averages of Tibullus, Propertius or Ovid are (0.9785–0.9823). It is also closer to those three elegists (0.9578–0.9594) than to Sulpicia. Matching the six poem lengths therefore did not reproduce Sulpicia’s embedding pattern. This single synthetic corpus cannot determine how much of the original separation comes from length-related language, topic, style or sampling variation; averaging unrelated topics does not remove topic information.</p><h2>What this says about length</h2><p>Our model sees only individual couplets, with no poem title, poem ID, line number, or total poem length. With equal-couplet averaging, regrouping these same 20 couplets as one 40-line poem produces exactly the same vector. Thus the number of lines per poem cannot directly cause a change through the encoder or this averaging formula. Real short poems may nevertheless have different language and structure, and a collection with fewer couplets has a noisier average. Equal-poem weighting adds a separate dependence on grouping because each normalized poem mean receives equal weight.</p><p>Relabeling the synthetic corpus as one long poem changes the equal-couplet vector by exactly zero. Under equal-poem weighting, similarity to Sulpicia changes from 0.923574 to 0.925304, solely through reweighting.</p><p>This is an exploratory synthetic control, not a test that isolates poem length. Topic, vocabulary, narrative voice, syntax, poetic quality, metre and AI generation all differ from the ancient poems. The generated poems use deliberately simple Latin and repeated constructions. They are not independent ancient-author samples. The draft targets elegiac couplets but is only approximate: 39 of 40 lines were accepted by CLTK’s scanner with supplied vowel lengths; one was not. Automatic acceptance is not independent proof of correct metre or idiom. Text was frozen before embedding; no poems were selected or revised because of their cosine scores. Exact line counts and total couplet count match Sulpicia; word counts are reported rather than forced to match.</p><h2>Method</h2><p>Original Sulpicia and synthetic couplets are encoded in adjacent pairs within the same batches using the previous frozen LatinBERT encoder. Equal-word pooling of the last hidden layer, followed by normalization, is unchanged. Primary collection averages weight all couplets equally; secondary averages weight normalized poem vectors equally. Reference vectors are reused unchanged. Sulpicia has 256 normalized words; the synthetic corpus has 284. No complete synthetic line matches a line in the archived comparison inputs (0 exact matches). This is not a general originality search.</p><h2>The complete synthetic corpus</h2><h3>A gust scattering leaves (10 lines)</h3><pre>Frondibus excussis nunc sibilat aura per arva.
+Frons cadit et vento fertur in alta loca.
+Pulveris in medio stat quercus frondibus orba.
+Nuda sub astris stat, nec timet illa Notum.
+Saepe levis ventus volvit per prata favillas.
+Sic cinis ipse volat, pulvere mixtus abit.
+Frons fugit a terra levibus iam vecta per arva
+Ventis; fit navis, nec mare nosse potest.
+Mox cadit in fossam, tacito sub sole quiescit.
+Non manet in ventis parvula forma diu.</pre><h3>An old bridge (8 lines)</h3><pre>Saxea moles stat super amnem frigida nocte.
+Pons vetus et lapides pondera multa ferunt.
+Fluminis impetus est gravis; arcus pondera tollunt.
+Saxa sub arcu stant, nec fugit inde lapis.
+Non tamen annorum vestigia candidus arcus
+Celat: iam fessus vulnera multa gerit.
+Rusticus hunc pontem plaustro transire parabat.
+Nec timet adventum, saxa quieta manent.</pre><h3>A stone wall (4 lines)</h3><pre>Hic lapis ordine nunc stat firmus margine campi.
+Non cadit et pluvias sustinet ille graves.
+Tempore consumptus stat murus; frigida saxa
+Muscus iam tegit haec, nec movet illa gelu.</pre><h3>A cat watching mice (6 lines)</h3><pre>Parvula feles stat nunc prono corpore iuxta.
+Mus fugit in latebras; parva foramina sunt.
+Saepe levis feles captat per tecta fugaces
+Mures; nec cessat, dum tacet alta domus.
+Cauda levis motu nunc pulsat frigida saxa.
+Mus tamen in tenebris tutus ab ore latet.</pre><h3>A child skipping stones (6 lines)</h3><pre>Parvulus innocuus nunc mittit in aequora saxum.
+Saxum ter salit et conditur inde freto.
+Circulus in medio fit latus gurgite longo.
+Unda levis pulsat litora nota mihi.
+Ille manu saxum rursus de litore tollit.
+Et numerat saltus, dum movet unda latus.</pre><h3>A jar of honey (6 lines)</h3><pre>Dulcia dona gerit vas parvum, mella sub umbra.
+Parva sed in fundo copia mellis erat.
+Aureus in tenebris nitet umor; parvula gutta
+Labitur et mensam flumine lenta rigat.
+Musca levis venit et dulcem petit ore liquorem.
+Nec tamen in suco libera penna manet.</pre><h2>Data and reproducibility</h2><p><a href="poems.txt">Poems</a> · <a href="corpus.json">Corpus metadata</a> · <a href="results.json">Results</a> · <a href="inputs.jsonl">Exact model inputs</a> · <a href="scansion_audit.json">Scansion audit</a> · <a href="manifest.json">Provenance</a> · <a href="analyze.py">Code</a></p><p>Scansion tool: <a href="https://v1.cltk.org/en/latest/cltk.prosody.lat.html">CLTK 1.5.0</a>. Its supplied macrons and heuristic corrections are recorded, not treated as a critical edition.</p></main></html>

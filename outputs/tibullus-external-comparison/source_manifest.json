@@ -1,0 +1,185 @@
+{
+  "sources": [
+    {
+      "author": "Tibullus",
+      "work": "Elegies",
+      "file": "phi0660.phi001.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0660/phi001/phi0660.phi001.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "bcbec6571f86a3f34717cb88f039432af72495d1270ac39fcf239a1ed39b97b8"
+    },
+    {
+      "author": "Propertius",
+      "work": "Elegies",
+      "file": "phi0620.phi001.perseus-lat3.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0620/phi001/phi0620.phi001.perseus-lat3.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "36db8975bad90a5ce73967b54025dad7fa2811f1dd71ad7a14c44e7121188a10"
+    },
+    {
+      "author": "Ovid",
+      "work": "Amores",
+      "file": "phi0959.phi001.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi001/phi0959.phi001.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "19c354ab8058ce3f3316ecdf5097db6c4d1801b95c9dfde385f4052b6f7b7add"
+    },
+    {
+      "author": "Ovid",
+      "work": "Tristia",
+      "file": "phi0959.phi008.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi008/phi0959.phi008.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "fac018274ae76cd3d0528e10841d3ee600bb4f8c663007af66434d68be18669d"
+    },
+    {
+      "author": "Ovid",
+      "work": "Metamorphoses",
+      "file": "phi0959.phi006.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "8719b7d375018d4f519561287badb7bc55de57341c136e6ff4c3141bad45d407"
+    },
+    {
+      "author": "Horace",
+      "work": "Satires",
+      "file": "phi0893.phi004.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi004/phi0893.phi004.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "7c5273536472bb9226caae8927ad873513cb75cbc6916721152e5b96528964dd"
+    },
+    {
+      "author": "Horace",
+      "work": "Epistles",
+      "file": "phi0893.phi005.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi005/phi0893.phi005.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "803a3f31c2a9520583318e69f5baec603083f92fd5daa4ec076d90faf96fb2ed"
+    },
+    {
+      "author": "Virgil",
+      "work": "Eclogues",
+      "file": "phi0690.phi001.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi001/phi0690.phi001.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "9ee345595bb859b452b421df0dd32eb4b9f99e3abaa383fafbb8ec9832299005"
+    },
+    {
+      "author": "Virgil",
+      "work": "Georgics",
+      "file": "phi0690.phi002.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi002/phi0690.phi002.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "dfc41a5863b4979d78901bddc526b37452167eda949699f0d1c9ec1564f4729b"
+    },
+    {
+      "author": "Virgil",
+      "work": "Aeneid",
+      "file": "phi0690.phi003.perseus-lat2.xml",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+      "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+      "sha256": "91a1882ad5c348c86120f5af374d38f2e35a18c044e077323ebb5aaa885dd09b"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "Tibullus Elegies 3.1",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.2",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.3",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.4",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.5",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.6",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.7",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.8",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.9",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.10",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.11",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.12",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.13",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.14",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.15",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.16",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.17",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.18",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.19",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.20",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Tibullus Elegies 3.dm",
+      "reason": "Disputed Book III excluded from references"
+    },
+    {
+      "id": "Ovid Amores 1.ep",
+      "reason": "Prefatory epigram, not a numbered elegy"
+    },
+    {
+      "id": "Ovid Amores 3.5",
+      "reason": "Authorship disputed; avoid using as known-author ground truth"
+    }
+  ],
+  "rules": [
+    "References: Tibullus I\u2013II only; no Sulpicia or disputed Heroides.",
+    "At most 96 verses per source group; long groups sampled in 3 disjoint spans of 32 at beginning, middle and end.",
+    "All passages from a poem, or an epic book, remain in one CV group.",
+    "All Tristia poems are held out from CV/training for an Ovid work-transfer diagnostic.",
+    "v/u, j/i and diacritics normalized; punctuation omitted; literal author-name signatures neutralized."
+  ]
+}

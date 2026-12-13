@@ -1,0 +1,14 @@
+{"step": 100, "loss": 3.0074727535247803, "lr": 0.0001, "mps_driver_GB": 1.25657088, "seconds": 24.417299000080675, "passage_exposures": 4800}
+{"step": 200, "loss": 2.9702489376068115, "lr": 9.953429730181653e-05, "mps_driver_GB": 1.260765184, "seconds": 45.21697195805609, "passage_exposures": 9600}
+{"step": 300, "loss": 2.8583381175994873, "lr": 9.814586436738998e-05, "mps_driver_GB": 1.25657088, "seconds": 65.76759883295745, "passage_exposures": 14400}
+{"step": 400, "loss": 2.8144232034683228, "lr": 9.586056507527266e-05, "mps_driver_GB": 1.260765184, "seconds": 86.15791637497023, "passage_exposures": 19200}
+{"step": 500, "loss": 2.843538761138916, "lr": 9.272097022732443e-05, "mps_driver_GB": 1.25657088, "seconds": 106.63023254205473, "passage_exposures": 24000}
+{"step": 600, "loss": 2.9291136264801025, "lr": 8.8785564535221e-05, "mps_driver_GB": 1.25657088, "seconds": 127.3393885830883, "passage_exposures": 28800}
+{"step": 700, "loss": 3.002299666404724, "lr": 8.412765716093272e-05, "mps_driver_GB": 1.260765184, "seconds": 147.98739458294585, "passage_exposures": 33600}
+{"step": 800, "loss": 2.647354245185852, "lr": 7.883401610574336e-05, "mps_driver_GB": 1.25657088, "seconds": 169.094004167011, "passage_exposures": 38400}
+{"step": 900, "loss": 2.750556707382202, "lr": 7.300325188655761e-05, "mps_driver_GB": 1.25657088, "seconds": 189.9316914170049, "passage_exposures": 43200}
+{"step": 1000, "loss": 2.7738254070281982, "lr": 6.674398060854931e-05, "mps_driver_GB": 1.25657088, "seconds": 210.55542816710658, "passage_exposures": 48000}
+{"step": 1100, "loss": 2.774283289909363, "lr": 6.01728006526317e-05, "mps_driver_GB": 1.260765184, "seconds": 231.25527020799927, "passage_exposures": 52800}
+{"step": 1200, "loss": 3.102645993232727, "lr": 5.341212066823355e-05, "mps_driver_GB": 1.25657088, "seconds": 251.68366495799273, "passage_exposures": 57600}
+{"step": 1300, "loss": 2.7418588399887085, "lr": 4.658787933176646e-05, "mps_driver_GB": 1.25657088, "seconds": 272.6341228329111, "passage_exposures": 62400}
+{"step": 1400, "loss": 2.5552639961242676, "lr": 3.982719934736832e-05, "mps_driver_GB": 1.25657088, "seconds": 293.3990994170308, "passage_exposures": 67200}

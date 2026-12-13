@@ -1,0 +1,42 @@
+{
+  "seed": 20261119,
+  "initialization": "Untouched LatinBERT; no previous trained adapter",
+  "rank": 4,
+  "alpha": 8,
+  "layers": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "targets": [
+    "query",
+    "value"
+  ],
+  "lora_dropout": 0.2,
+  "weight_decay": 0.1,
+  "lr": 0.0001,
+  "warmup_steps": 50,
+  "max_updates": 1200,
+  "validation_interval": 50,
+  "patience_checks": 4,
+  "minimum_improvement_for_patience": 0.005,
+  "first_stop_eligible_update": 200,
+  "selection": "Earliest evaluated checkpoint within 0.01 AUC of the highest validation love-elegy AUC; baseline eligible",
+  "selection_tolerance": 0.01,
+  "mask_probability": 0.25,
+  "temperature": 0.1,
+  "microbatch": 8,
+  "accumulation": 2,
+  "meter_mix": "50% elegiac, 50% hexameter",
+  "sampling": "2 authors, 4 distinct poems each, one length-matched couplet per poem; unchanged small-adapter sampler",
+  "training_probe": "Identical saved training probe from previous experiment; diagnostic only",
+  "validation": "Identical poem-held-out development sample and query AUC as previous experiment",
+  "propertius_used_for_training_or_selection": false,
+  "book_III_used": false,
+  "interpretation": "Bundled regularization experiment, not an isolated causal ablation. Propertius test is exploratory after prior inspection.",
+  "frozen_base_precision": "float16 on MPS; float32 adapters; no integer quantization",
+  "source_helpers_sha256": "e6796b2d96d8f9f040cb5daef7b8e78d37a0f2344f2c49873b85ab7bb3557984",
+  "corpus_sha256": "2dd8d35fd71e6d3584504757545e4228aa4550f047a84755281f8fa489dcfe99",
+  "fold_sha256": "41d19ce6933bf7db8f09ea5384fc669efe2e6ca3e2216db4f734424c23bf9e47"
+}

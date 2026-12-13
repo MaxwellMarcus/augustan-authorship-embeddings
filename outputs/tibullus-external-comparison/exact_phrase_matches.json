@@ -1,0 +1,14 @@
+[
+  {
+    "poem": "V",
+    "line": 18,
+    "phrase": "cum cecidit fato consul uterque pari",
+    "references": [
+      {
+        "reference": "Ovid Tristia 4.10",
+        "line": "6",
+        "source_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi008/phi0959.phi008.perseus-lat2.xml"
+      }
+    ]
+  }
+]

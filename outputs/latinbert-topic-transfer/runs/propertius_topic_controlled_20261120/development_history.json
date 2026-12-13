@@ -1,0 +1,1254 @@
+[
+  {
+    "step": 0,
+    "training": {
+      "auc": 0.5254641445719709,
+      "author_auc": {
+        "Ovid": 0.4628560425903979,
+        "Tibullus": 0.5880722465535438
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.5497926311728396,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.38539830555889587,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.4275253986625515,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.5311294367283951,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.4419256767618314,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.47839506172839497,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.4687822332383176,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.4385087127057613,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.4356232317386831,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.39844955632716056,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.44498697916666674,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.48187165763120626,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.5044166345164609,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.4625249164094651,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.441354005915638,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.44016444830246915,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.44999035493827166,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.4058933336548355,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.40866082782315427,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.5075070730452675,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.5060241448045268,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.5364020704732511,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.40843219521604945,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.48387365772890956,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.47000787680041156,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.44765142746913583,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.4360140576774692,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.4104764472603015,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.5171011432947197,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.5033855732423441,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.470286177019033,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.4967910075874486,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.45862268518518534,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.48687467849794247,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.5223604681069959,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.4651089891975309,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.40336050025720177,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.1": {
+          "author": "Tibullus",
+          "auc": 0.5942819110432745,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.10": {
+          "author": "Tibullus",
+          "auc": 0.6049856674856675,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.2": {
+          "author": "Tibullus",
+          "auc": 0.5391798048048049,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.3": {
+          "author": "Tibullus",
+          "auc": 0.6215619028119028,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.4": {
+          "author": "Tibullus",
+          "auc": 0.5119266994266994,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.6": {
+          "author": "Tibullus",
+          "auc": 0.5313447486742942,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.7": {
+          "author": "Tibullus",
+          "auc": 0.6435425008341674,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.8": {
+          "author": "Tibullus",
+          "auc": 0.5943173286923287,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.9": {
+          "author": "Tibullus",
+          "auc": 0.5705133077292168,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.1": {
+          "author": "Tibullus",
+          "auc": 0.6412136331407164,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.4": {
+          "author": "Tibullus",
+          "auc": 0.5947822822822821,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.5": {
+          "author": "Tibullus",
+          "auc": 0.6092171717171717,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.5582403273809524,
+      "author_auc": {
+        "Ovid": 0.5817997685185184,
+        "Tibullus": 0.5346808862433863
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.6070601851851851,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.5739293981481481,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.501880787037037,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.6139756944444443,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.5908564814814815,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.5478877314814815,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.6370081018518519,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.5": {
+          "author": "Tibullus",
+          "auc": 0.5297619047619048,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.6": {
+          "author": "Tibullus",
+          "auc": 0.5395998677248677,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 300,
+    "training": {
+      "auc": 0.5593587065875872,
+      "author_auc": {
+        "Ovid": 0.5105076513156336,
+        "Tibullus": 0.6082097618595409
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.6145833333333333,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.4756885780757309,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.5367999292695473,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.5045532728909465,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.428488900141461,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.4441832240226338,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.46771938330591273,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.5401234567901234,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.45757780349794236,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.4618015367798355,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.42458365483539107,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.6099357288159372,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.5277174961419755,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.6280824009773662,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.4984809027777778,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.6556431648662552,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.5346016589506174,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.4552820778677984,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.41129493015343715,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.5958317258230453,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.6031057098765431,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.6301601080246915,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.40840808256172845,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.5764511799125513,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.4617734053497942,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.4078735853909465,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.46242344232253096,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.612362359541179,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.4852170222395916,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.42266306626115663,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.5769485034079218,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.5164679382073046,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.5037173675411523,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.4502475565843622,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.5285694765946503,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.552782600308642,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.41663853523662553,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.1": {
+          "author": "Tibullus",
+          "auc": 0.6639268400632036,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.10": {
+          "author": "Tibullus",
+          "auc": 0.6892574392574391,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.2": {
+          "author": "Tibullus",
+          "auc": 0.415386977886978,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.3": {
+          "author": "Tibullus",
+          "auc": 0.6450313950313951,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.4": {
+          "author": "Tibullus",
+          "auc": 0.5547706797706797,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.6": {
+          "author": "Tibullus",
+          "auc": 0.6175832340605067,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.7": {
+          "author": "Tibullus",
+          "auc": 0.7368186131206964,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.8": {
+          "author": "Tibullus",
+          "auc": 0.5141021703521704,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.9": {
+          "author": "Tibullus",
+          "auc": 0.5674533004078459,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.1": {
+          "author": "Tibullus",
+          "auc": 0.5919367994888828,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.4": {
+          "author": "Tibullus",
+          "auc": 0.6533920283920283,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.5": {
+          "author": "Tibullus",
+          "auc": 0.6488576644826644,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.6542307374338624,
+      "author_auc": {
+        "Ovid": 0.6156291335978835,
+        "Tibullus": 0.6928323412698413
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.6471354166666666,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.6296296296296297,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.5843460648148148,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.7722222222222223,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.5525173611111112,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.6782407407407407,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.44531250000000006,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.5": {
+          "author": "Tibullus",
+          "auc": 0.654265873015873,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.6": {
+          "author": "Tibullus",
+          "auc": 0.7313988095238095,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 600,
+    "training": {
+      "auc": 0.6578782816353839,
+      "author_auc": {
+        "Ovid": 0.6337787388410812,
+        "Tibullus": 0.6819778244296867
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.7216194058641976,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.5554544389830849,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.7964932163065842,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.7029923804012346,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.6266517168209877,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.4881245177469137,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.5033792672755545,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.6381253215020577,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.5231722608024691,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.5074668852880658,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.489330150462963,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.6409693621065149,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.5396010159465021,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.7378632973251028,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.6539110725308642,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.779003504372428,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.5440136316872428,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.6803546167695473,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.5834966078401409,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.7581862461419753,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.7743377057613169,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.7658058449074074,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.5015150784465022,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.7100413130144033,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.6486625514403292,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.4894909014917696,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.5205912020961934,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.8024788017409544,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.6594895507655925,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.5928715686962214,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.7014361095036009,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.6344340760030864,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.7075657471707819,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.5564637988683128,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.7817041216563786,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.5942242155349795,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.5384918338477367,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.1": {
+          "author": "Tibullus",
+          "auc": 0.7750166230279866,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.10": {
+          "author": "Tibullus",
+          "auc": 0.8210568523068522,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.2": {
+          "author": "Tibullus",
+          "auc": 0.4747346778596778,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.3": {
+          "author": "Tibullus",
+          "auc": 0.7700441919191918,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.4": {
+          "author": "Tibullus",
+          "auc": 0.5652214714714714,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.6": {
+          "author": "Tibullus",
+          "auc": 0.7690581852513669,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.7": {
+          "author": "Tibullus",
+          "auc": 0.8012465827569992,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.8": {
+          "author": "Tibullus",
+          "auc": 0.43120393120393125,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.9": {
+          "author": "Tibullus",
+          "auc": 0.6263634502270866,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.1": {
+          "author": "Tibullus",
+          "auc": 0.7930448203885703,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.4": {
+          "author": "Tibullus",
+          "auc": 0.7147659022659021,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.5": {
+          "author": "Tibullus",
+          "auc": 0.6419772044772045,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.6938512731481481,
+      "author_auc": {
+        "Ovid": 0.6956142526455026,
+        "Tibullus": 0.6920882936507936
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.7272858796296297,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.618923611111111,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.5931712962962964,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.8512152777777777,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.8032407407407407,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.7921006944444444,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.48336226851851855,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.5": {
+          "author": "Tibullus",
+          "auc": 0.6800595238095237,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.6": {
+          "author": "Tibullus",
+          "auc": 0.7041170634920635,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 900,
+    "training": {
+      "auc": 0.7504348407656389,
+      "author_auc": {
+        "Ovid": 0.7669714191016077,
+        "Tibullus": 0.7338982624296703
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.9006799768518519,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.7064694251543209,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.8879806455761317,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.8388551311728395,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.7990340872556585,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.6187708976337449,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.8137155800162823,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.7778621720679013,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.5820473251028806,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.5950520833333334,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.7863859953703705,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.7810731112380418,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.6817571694958847,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.7602076903292181,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.8012112590020577,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.8834354102366254,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.7039126800411524,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.7948404947916666,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.7057610625373213,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.8106634194958847,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.8358490869341565,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.8789223251028806,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.7539223251028806,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.8433129581404321,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.7968709812242798,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.7526965985082306,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.5984991882073045,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.8966146772787398,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.7110850047264978,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.7209762660500507,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.7452186615869343,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.6780166939943416,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.8587520897633745,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.8399602944958846,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.8849464699074074,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.666477784207819,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.6861054848251028,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.1": {
+          "author": "Tibullus",
+          "auc": 0.8400246837746836,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.10": {
+          "author": "Tibullus",
+          "auc": 0.8832838520338521,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.2": {
+          "author": "Tibullus",
+          "auc": 0.4395261739011739,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.3": {
+          "author": "Tibullus",
+          "auc": 0.843438609063609,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.4": {
+          "author": "Tibullus",
+          "auc": 0.643824221949222,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.6": {
+          "author": "Tibullus",
+          "auc": 0.7756272543204361,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.7": {
+          "author": "Tibullus",
+          "auc": 0.8886452740619406,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.8": {
+          "author": "Tibullus",
+          "auc": 0.3733236076986077,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.9": {
+          "author": "Tibullus",
+          "auc": 0.7334843883139338,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.1": {
+          "author": "Tibullus",
+          "auc": 0.8986496439621439,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.4": {
+          "author": "Tibullus",
+          "auc": 0.7913851351351351,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.5": {
+          "author": "Tibullus",
+          "auc": 0.695566304941305,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.7069795800264551,
+      "author_auc": {
+        "Ovid": 0.7585772156084657,
+        "Tibullus": 0.6553819444444444
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.8288483796296295,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.6843171296296297,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.6953125,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.8489583333333334,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.8321759259259259,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.8284143518518519,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.5920138888888888,
+          "queries": 4
+        },
+        "Tibullus:Elegies:1.5": {
+          "author": "Tibullus",
+          "auc": 0.654265873015873,
+          "queries": 4
+        },
+        "Tibullus:Elegies:2.6": {
+          "author": "Tibullus",
+          "auc": 0.6564980158730158,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  }
+]

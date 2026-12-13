@@ -1,0 +1,7 @@
+{
+  "source_inputs_sha256": "aab8cfb7ab0a64cbf457e56f804a3344e57f352269ff65d8b0d70401f554b134",
+  "source_embeddings_sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+  "code_sha256": "6efc9d1529d47e0ecfd3193e3031083b3b4ea34a88a502dd07b33ee4364efd22",
+  "independent_cosine_check_passed": true,
+  "line_counts_verified": true
+}

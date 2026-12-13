@@ -1,0 +1,10 @@
+{
+  "entropy_uniform_and_onehot": true,
+  "mean_distribution_does_not_replace_mean_entropy": true,
+  "perfect_classification_and_novelty_synthetic_cases": true,
+  "author_poem_balanced_sampler": true,
+  "fold_poem_groups_disjoint": true,
+  "head_gradients_finite": true,
+  "inputs_unchanged": true,
+  "probabilities_normalized": true
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "word_changes": 18,
+  "changed_couplets": 13,
+  "original_vs_edited_cosine": 0.9990817437333929,
+  "unchanged_pairs_exactly_equal": true,
+  "reference_embedding_hash_unchanged": true,
+  "all_local_links_exist": true,
+  "final_script_hash_matches": true
+}

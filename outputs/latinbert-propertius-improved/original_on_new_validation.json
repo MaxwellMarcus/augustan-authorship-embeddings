@@ -1,0 +1,68 @@
+{
+  "love_elegy": {
+    "auc": 0.5603584788961374,
+    "author_auc": {
+      "Ovid": 0.5235183907618826,
+      "Tibullus": 0.5971985670303923
+    },
+    "poems": {
+      "Ovid:Amores:1.10": {
+        "author": "Ovid",
+        "auc": 0.5388937103763933,
+        "queries": 24
+      },
+      "Ovid:Amores:1.13": {
+        "author": "Ovid",
+        "auc": 0.4805330387037985,
+        "queries": 23
+      },
+      "Ovid:Amores:1.14": {
+        "author": "Ovid",
+        "auc": 0.5316178176636982,
+        "queries": 24
+      },
+      "Ovid:Amores:2.12": {
+        "author": "Ovid",
+        "auc": 0.5732291798837926,
+        "queries": 14
+      },
+      "Ovid:Amores:2.14": {
+        "author": "Ovid",
+        "auc": 0.5536344082046359,
+        "queries": 22
+      },
+      "Ovid:Amores:3.11": {
+        "author": "Ovid",
+        "auc": 0.4776599471816616,
+        "queries": 24
+      },
+      "Ovid:Amores:3.13": {
+        "author": "Ovid",
+        "auc": 0.5090606333191974,
+        "queries": 18
+      },
+      "Tibullus:Elegies:1.5": {
+        "author": "Tibullus",
+        "auc": 0.6145467126115076,
+        "queries": 24
+      },
+      "Tibullus:Elegies:2.6": {
+        "author": "Tibullus",
+        "auc": 0.5798504214492771,
+        "queries": 24
+      }
+    },
+    "skipped_queries": 0
+  },
+  "legacy": {
+    "macro_auc": 0.6342425198959291,
+    "stratum_auc": {
+      "hexameter:Horace": 0.7297453703703703,
+      "elegiac:Ovid": 0.6003213957759412,
+      "hexameter:Ovid": 0.5920138888888888,
+      "elegiac:Tibullus": 0.4826388888888889,
+      "hexameter:Virgil": 0.7664930555555556
+    },
+    "elegy_auc": 0.541480142332415
+  }
+}

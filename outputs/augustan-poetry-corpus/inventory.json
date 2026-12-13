@@ -1,0 +1,170 @@
+{
+  "authors": [
+    {
+      "author": "Albinovanus Pedo",
+      "documents": 1,
+      "verse_records": 22,
+      "pairs": 11,
+      "training_pairs": 0,
+      "partitions": {
+        "fragment_challenge": 1
+      }
+    },
+    {
+      "author": "Cornelius Severus",
+      "documents": 2,
+      "verse_records": 27,
+      "pairs": 13,
+      "training_pairs": 0,
+      "partitions": {
+        "fragment_challenge": 2
+      }
+    },
+    {
+      "author": "Gallus",
+      "documents": 4,
+      "verse_records": 10,
+      "pairs": 4,
+      "training_pairs": 0,
+      "partitions": {
+        "fragment_challenge": 4
+      }
+    },
+    {
+      "author": "Germanicus",
+      "documents": 1,
+      "verse_records": 725,
+      "pairs": 362,
+      "training_pairs": 0,
+      "partitions": {
+        "supplemental_date_and_lineation_review": 1
+      }
+    },
+    {
+      "author": "Grattius",
+      "documents": 1,
+      "verse_records": 541,
+      "pairs": 270,
+      "training_pairs": 0,
+      "partitions": {
+        "unseen_author_test": 1
+      }
+    },
+    {
+      "author": "Horace",
+      "documents": 162,
+      "verse_records": 7819,
+      "pairs": 3900,
+      "training_pairs": 2022,
+      "partitions": {
+        "training_pool": 162
+      }
+    },
+    {
+      "author": "Maecenas",
+      "documents": 2,
+      "verse_records": 5,
+      "pairs": 2,
+      "training_pairs": 0,
+      "partitions": {
+        "fragment_challenge": 2
+      }
+    },
+    {
+      "author": "Manilius",
+      "documents": 5,
+      "verse_records": 4297,
+      "pairs": 2065,
+      "training_pairs": 0,
+      "partitions": {
+        "supplemental_date_and_lineation_review": 5
+      }
+    },
+    {
+      "author": "Ovid",
+      "documents": 189,
+      "verse_records": 32102,
+      "pairs": 16016,
+      "training_pairs": 10129,
+      "partitions": {
+        "training_pool": 86,
+        "source_lineation_review": 52,
+        "heldout_work_needs_lineation_review": 51
+      }
+    },
+    {
+      "author": "Propertius",
+      "documents": 105,
+      "verse_records": 4011,
+      "pairs": 1986,
+      "training_pairs": 1966,
+      "partitions": {
+        "training_pool": 105
+      }
+    },
+    {
+      "author": "Sextilius Ena",
+      "documents": 1,
+      "verse_records": 1,
+      "pairs": 0,
+      "training_pairs": 0,
+      "partitions": {
+        "fragment_challenge": 1
+      }
+    },
+    {
+      "author": "Tibullus",
+      "documents": 16,
+      "verse_records": 1245,
+      "pairs": 619,
+      "training_pairs": 615,
+      "partitions": {
+        "training_pool": 16
+      }
+    },
+    {
+      "author": "Unknown",
+      "documents": 57,
+      "verse_records": 4327,
+      "pairs": 2157,
+      "training_pairs": 0,
+      "partitions": {
+        "disputed_challenge": 8,
+        "anonymous_challenge": 28,
+        "target_only": 21
+      }
+    },
+    {
+      "author": "Virgil",
+      "documents": 26,
+      "verse_records": 12915,
+      "pairs": 6450,
+      "training_pairs": 6235,
+      "partitions": {
+        "training_pool": 26
+      }
+    }
+  ],
+  "documents": 572,
+  "verse_records": 68047,
+  "pairs": 33855,
+  "training_pairs": 20967,
+  "pair_flags": {
+    "lacuna": 22,
+    "short_or_partial_line": 809,
+    "shared_verse_across_authors_or_target": 16,
+    "shared_verse_across_documents": 176,
+    "duplicate_pair_input": 16,
+    "editorially_deleted": 88,
+    "editorially_added": 3,
+    "partial_verse_in_source": 36,
+    "embedded_nonverse_number": 13,
+    "long_line_review": 2,
+    "editorial_or_damage_marker": 140,
+    "duplicate_line_number": 42,
+    "fragment": 30,
+    "damaged_or_reconstructed": 2
+  },
+  "audit_events": 207,
+  "source_snapshots": 46
+}

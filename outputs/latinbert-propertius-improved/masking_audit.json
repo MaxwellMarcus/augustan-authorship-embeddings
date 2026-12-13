@@ -1,0 +1,37 @@
+{
+  "Tibullus:elegiac": {
+    "words": 6402,
+    "function_words": 1880,
+    "pairs": 501,
+    "function_word_fraction": 0.2936582318025617,
+    "expected_fraction_all_words_masked": 0.17658544204935958
+  },
+  "Virgil:hexameter": {
+    "words": 63030,
+    "function_words": 15039,
+    "pairs": 4861,
+    "function_word_fraction": 0.23860066634935745,
+    "expected_fraction_all_words_masked": 0.19034983341266065
+  },
+  "Horace:hexameter": {
+    "words": 19149,
+    "function_words": 5750,
+    "pairs": 1439,
+    "function_word_fraction": 0.3002767768551883,
+    "expected_fraction_all_words_masked": 0.17493080578620293
+  },
+  "Ovid:elegiac": {
+    "words": 38412,
+    "function_words": 11888,
+    "pairs": 3021,
+    "function_word_fraction": 0.3094866187649693,
+    "expected_fraction_all_words_masked": 0.17262834530875767
+  },
+  "Ovid:hexameter": {
+    "words": 41554,
+    "function_words": 10731,
+    "pairs": 3195,
+    "function_word_fraction": 0.2582422871444386,
+    "expected_fraction_all_words_masked": 0.18543942821389037
+  }
+}

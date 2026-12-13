@@ -1,0 +1,54 @@
+{
+  "source_sections": 324,
+  "reference_main_groups": 237,
+  "target_poems": 21,
+  "benchmarks": 144,
+  "target_comparisons": 1296,
+  "group_weight_balance": true,
+  "train_test_group_overlap": false,
+  "exact_cross_fold_duplicate_passages": [],
+  "all_arrays_finite": true,
+  "exclusions_passed": true,
+  "main_sample_counts": [
+    {
+      "length": 4,
+      "passages": 3463,
+      "groups": 237
+    },
+    {
+      "length": 8,
+      "passages": 1676,
+      "groups": 236
+    },
+    {
+      "length": 16,
+      "passages": 792,
+      "groups": 233
+    },
+    {
+      "length": 32,
+      "passages": 339,
+      "groups": 179
+    }
+  ],
+  "sha256": {
+    "verification.py": "c378c233b7202a262c1edc0758d11710c2f9c3bee9c49e1a88b1d4932a3a5895",
+    "encode.py": "992450352d40c2d192ed5ec6971fa72acc67f86fb9add4a1fae1977792c1087c",
+    "benchmark.py": "475cef61ee8cc12860fce63e7fa473b3f90c064a0e9bd581547ff33f3e109ca0",
+    "audit.py": "90ea1dfdfa83f012a0ac9a009d835718c4b68abfa20b7cb133d6fc6470b49ea3",
+    "style.py": "1e700216537adaf08696f5cf221552fcaeb89dbd0a6e3449f076cad5b5af6623",
+    "block_embeddings.npz": "5c565802c7512551495e69218f5e0a6b879ecd73c5c64c58295d5c5970d52c1b",
+    "build_report.py": "16217a528cd823cd449fd4012f212cac043509ddcc1d6ddfbbd01bacc1e724e4",
+    "passages.py": "12182a3d2be1ac2761a2c3b84899c867e27c55257ad4aac3ab06982523bedaa0",
+    "phrase_matches.py": "c24d1c6ffbd118287c9de21040f4f3e3a25388acd234ccebe8c07c736db9ceea",
+    "setup_models.py": "a25addb2aafa925f200d64d030dab61ff2f008dc2a8e8f92adda8f0a2ce5aba3",
+    "corpus.py": "eefb7b7ad23d6127ba8dac12fc2b6d43f0f65e77d38a5949d2eda7bfcf73226f"
+  },
+  "report_checks": {
+    "expandable_poems": 21,
+    "tables": 5,
+    "figures": 2,
+    "broken_local_links": 0,
+    "figures_visually_inspected": true
+  }
+}

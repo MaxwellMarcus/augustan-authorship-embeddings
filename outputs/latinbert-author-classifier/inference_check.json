@@ -1,0 +1,7 @@
+{
+  "fixed_run": "propertius_20261120",
+  "fresh_base_encoding": true,
+  "passages": 1559,
+  "public_cli_max_abs_probability_error": 5.960464477539063e-08,
+  "batching": "Original global cache order, batch size 24; different padding may yield small float16 rounding differences"
+}

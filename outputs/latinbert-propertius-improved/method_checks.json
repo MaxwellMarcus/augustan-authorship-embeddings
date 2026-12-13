@@ -1,0 +1,7 @@
+{
+  "perfect_separation_query_auc": 1.0,
+  "query_poems_count": 6,
+  "both_losses_finite_with_finite_gradients": true,
+  "cross_split_poem_groups_disjoint": true,
+  "training_couplets_unique_and_eligible": true
+}

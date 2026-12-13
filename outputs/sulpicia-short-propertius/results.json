@@ -1,0 +1,211 @@
+{
+  "labels": [
+    "Sulpicia",
+    "Short Propertius",
+    "Remaining Propertius",
+    "Garland"
+  ],
+  "groups": {
+    "Sulpicia": [
+      "Target:XIII",
+      "Target:XIV",
+      "Target:XV",
+      "Target:XVI",
+      "Target:XVII",
+      "Target:XVIII"
+    ],
+    "Short Propertius": [
+      "Propertius:Elegies:1.21",
+      "Propertius:Elegies:1.22",
+      "Propertius:Elegies:2.11"
+    ],
+    "Remaining Propertius": [
+      "Propertius:Elegies:1.1",
+      "Propertius:Elegies:1.2",
+      "Propertius:Elegies:1.3",
+      "Propertius:Elegies:1.4",
+      "Propertius:Elegies:1.5",
+      "Propertius:Elegies:1.6",
+      "Propertius:Elegies:1.7",
+      "Propertius:Elegies:1.8",
+      "Propertius:Elegies:1.9",
+      "Propertius:Elegies:1.10",
+      "Propertius:Elegies:1.11",
+      "Propertius:Elegies:1.12",
+      "Propertius:Elegies:1.13",
+      "Propertius:Elegies:1.14",
+      "Propertius:Elegies:1.15",
+      "Propertius:Elegies:1.16",
+      "Propertius:Elegies:1.17",
+      "Propertius:Elegies:1.18",
+      "Propertius:Elegies:1.19",
+      "Propertius:Elegies:1.20",
+      "Propertius:Elegies:2.1",
+      "Propertius:Elegies:2.2",
+      "Propertius:Elegies:2.3",
+      "Propertius:Elegies:2.4",
+      "Propertius:Elegies:2.5",
+      "Propertius:Elegies:2.6",
+      "Propertius:Elegies:2.7",
+      "Propertius:Elegies:2.8",
+      "Propertius:Elegies:2.9",
+      "Propertius:Elegies:2.10",
+      "Propertius:Elegies:2.12",
+      "Propertius:Elegies:2.13",
+      "Propertius:Elegies:2.14",
+      "Propertius:Elegies:2.15",
+      "Propertius:Elegies:2.16",
+      "Propertius:Elegies:2.17",
+      "Propertius:Elegies:2.18",
+      "Propertius:Elegies:2.19",
+      "Propertius:Elegies:2.20",
+      "Propertius:Elegies:2.21",
+      "Propertius:Elegies:2.22",
+      "Propertius:Elegies:2.23",
+      "Propertius:Elegies:2.24",
+      "Propertius:Elegies:2.25",
+      "Propertius:Elegies:2.26",
+      "Propertius:Elegies:2.27",
+      "Propertius:Elegies:2.28",
+      "Propertius:Elegies:2.29",
+      "Propertius:Elegies:2.30",
+      "Propertius:Elegies:2.31",
+      "Propertius:Elegies:2.32",
+      "Propertius:Elegies:2.33",
+      "Propertius:Elegies:2.34",
+      "Propertius:Elegies:3.1",
+      "Propertius:Elegies:3.2",
+      "Propertius:Elegies:3.3",
+      "Propertius:Elegies:3.4",
+      "Propertius:Elegies:3.5",
+      "Propertius:Elegies:3.6",
+      "Propertius:Elegies:3.7",
+      "Propertius:Elegies:3.8",
+      "Propertius:Elegies:3.9",
+      "Propertius:Elegies:3.10",
+      "Propertius:Elegies:3.11",
+      "Propertius:Elegies:3.12",
+      "Propertius:Elegies:3.13",
+      "Propertius:Elegies:3.14",
+      "Propertius:Elegies:3.15",
+      "Propertius:Elegies:3.16",
+      "Propertius:Elegies:3.17",
+      "Propertius:Elegies:3.18",
+      "Propertius:Elegies:3.19",
+      "Propertius:Elegies:3.20",
+      "Propertius:Elegies:3.21",
+      "Propertius:Elegies:3.22",
+      "Propertius:Elegies:3.23",
+      "Propertius:Elegies:3.24",
+      "Propertius:Elegies:3.25",
+      "Propertius:Elegies:4.1",
+      "Propertius:Elegies:4.2",
+      "Propertius:Elegies:4.3",
+      "Propertius:Elegies:4.4",
+      "Propertius:Elegies:4.5",
+      "Propertius:Elegies:4.6",
+      "Propertius:Elegies:4.7",
+      "Propertius:Elegies:4.8",
+      "Propertius:Elegies:4.9",
+      "Propertius:Elegies:4.10",
+      "Propertius:Elegies:4.11"
+    ],
+    "Garland": [
+      "Target:VIII",
+      "Target:IX",
+      "Target:X",
+      "Target:XI",
+      "Target:XII"
+    ]
+  },
+  "counts": {
+    "Sulpicia": {
+      "poems": 6,
+      "usable_couplets": 20
+    },
+    "Short Propertius": {
+      "poems": 3,
+      "usable_couplets": 13
+    },
+    "Remaining Propertius": {
+      "poems": 89,
+      "usable_couplets": 1953
+    },
+    "Garland": {
+      "poems": 5,
+      "usable_couplets": 57
+    }
+  },
+  "cosine": {
+    "equal_couplet": [
+      [
+        0.9999999999999998,
+        0.9722796406754665,
+        0.9815808242221651,
+        0.9792861273182899
+      ],
+      [
+        0.9722796406754665,
+        0.9999999999999991,
+        0.9843753927770562,
+        0.9726917014074412
+      ],
+      [
+        0.9815808242221651,
+        0.9843753927770562,
+        0.9999999999999999,
+        0.9920737035813396
+      ],
+      [
+        0.9792861273182899,
+        0.9726917014074412,
+        0.9920737035813396,
+        0.9999999999999998
+      ]
+    ],
+    "equal_poem": [
+      [
+        1.0000000000000004,
+        0.972728585630493,
+        0.9815055801833259,
+        0.9783547590423687
+      ],
+      [
+        0.972728585630493,
+        1.0,
+        0.9845715575846407,
+        0.9734785628502173
+      ],
+      [
+        0.9815055801833259,
+        0.9845715575846407,
+        1.0,
+        0.9919790262080543
+      ],
+      [
+        0.9783547590423687,
+        0.9734785628502173,
+        0.9919790262080543,
+        1.0000000000000004
+      ]
+    ]
+  },
+  "source_embedding_sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+  "encoder_manifest": {
+    "corpus_sha256": "cd524f14896e69ad8fea0d00b3edbaa5479bbab5595ba64ca099a988d34739d4",
+    "base_model_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+    "script_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+    "tokenizer_sha256": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+    "seed": 20261119,
+    "trials_per_author_pair": 1000,
+    "input_sha256": "67c25b12356d27c044241264484f642eaf2a318acd771f7c44b41d97eb2a80a9",
+    "runtime": {
+      "device": "mps",
+      "dtype": "torch.float16",
+      "torch": "2.7.1",
+      "batch_size": 24
+    }
+  },
+  "method": "Reuse frozen LatinBERT unit couplet embeddings. Equal-couplet: normalize their group mean. Equal-poem: normalize each poem mean, then normalize the mean of these unit poem vectors. Float64 aggregation. No training or new encoding.",
+  "limitations": "The short Propertius group has only three poems (26 lines), versus six Sulpicia poems (40 lines). Topics and text quantity remain unmatched. Cosine is not an authorship probability. The remaining Propertius reference excludes the three short poems."
+}

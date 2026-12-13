@@ -1,0 +1,15 @@
+{
+  "seed": 20261117,
+  "reference_revision": "8cef51623130f2412da410858e32c322eb796c0a",
+  "benchmark_lengths": [4, 8, 16, 32],
+  "cross_validation": "5 folds stratified by author at the source-poem level; an epic book is one indivisible group",
+  "scenarios": ["all_five", "elegiac_three", "hexameter_three"],
+  "transfer": "All Ovid Tristia held out from fitting and method selection; train Ovid elegiac references on Amores",
+  "sample_weight": "Each author has equal total weight; within author each source poem/book has equal total weight, regardless of passages",
+  "report_metric": "Macro-average of per-author mean per-source-group passage accuracy; intervals bootstrap source groups within author",
+  "methods": ["bert_raw_centroid", "bert_function_centroid", "bert_mask50_centroid", "bert_mask100_centroid", "bert_function_svm", "burrows_delta_100", "cosine_delta_100", "function_svm", "char_3_5_svm", "masked_char_3_5_svm", "grammar_svm", "old_rank_consensus"],
+  "hyperparameters": "Fixed in advance: linear SVM C=1, TF-IDF character 3–5 grams max 20000 min_df=2; Delta uses 100 training-most-frequent word forms; all feature selection/scaling fitted only on training folds",
+  "target_interpretation": "Closest reference style among the offered authors; unknown authors are possible; no posterior probabilities or automatic attribution",
+  "pretrained_exposure": "LatinBERT and Stanza may have seen reference/target texts during pretraining; held-out testing assesses the frozen representation plus classifier, not unseen pretraining material",
+  "metrical_benchmark": "Literature comparison only: no claim to reproduce validated quantitative scansion from unscanned source texts"
+}

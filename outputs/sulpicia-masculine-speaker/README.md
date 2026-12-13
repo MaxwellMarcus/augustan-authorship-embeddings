@@ -1,0 +1,9 @@
+# Sulpicia masculine-speaker experiment
+
+This is a synthetic reversal of the erotic roles: Sulpicia becomes Sulpicius, Cerinthus becomes Cerintha, and the female rival becomes male. Deities and relatives retain their identities. Actions, images, word order, and line breaks are preserved, including the rival’s toga and wool basket. The counterfactual necessarily changes gender content and the cultural implications of those images; it does not recreate the social experience of a historical male poet. Puer is the masculine lexical counterpart used for puella, with its own associations of youth and erotic status. No claim is made that the revised verses preserve metre; no metrical repair or stylistic rewriting was attempted.
+
+We reuse the original frozen LatinBERT encoder: equal-word pooling of the last hidden layer, unit couplet vectors, no fine-tuning or trained head. Original and edited couplets are interleaved in the same batches so each pair has the same padding length. Reference vectors come unchanged from the previous corpus analysis. The primary average gives every couplet equal weight; the secondary average gives every normalized poem vector equal weight. Reported before/after differences use the matched rerun of the original. Archived-original similarities and numerical rerun shifts are recorded in results.json.
+
+A movement toward an elegist’s average would show sensitivity to these particular substitutions, not that the remaining distance is stylistic or that gender explains authorship. The intervention changes vocabulary, grammatical endings, tokenization, and possibly metre together. An unchanged or small effect cannot rule out broader gendered perspective encoded in situations, syntax, or relationships.
+
+Open report.html for all results, all changes, parallel original/edited Latin and citations.

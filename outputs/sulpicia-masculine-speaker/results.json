@@ -1,0 +1,467 @@
+{
+  "metrics": {
+    "equal_couplet": {
+      "original_vs_masculine": 0.9990817437333929,
+      "comparisons": {
+        "Garland": {
+          "original": 0.9792860805993056,
+          "masculine": 0.9771183889974508,
+          "change": -0.0021676916018540503,
+          "archived_original": 0.9792861273182902,
+          "original_rerun_shift": -4.671898440425087e-08
+        },
+        "Tibullus": {
+          "original": 0.9784534827256055,
+          "masculine": 0.9771198611233249,
+          "change": -0.0013336216022801794,
+          "archived_original": 0.9784536279286024,
+          "original_rerun_shift": -1.4520299667687056e-07
+        },
+        "Propertius": {
+          "original": 0.9816206005435214,
+          "masculine": 0.9801261520605716,
+          "change": -0.001494448482950047,
+          "archived_original": 0.9816207920515182,
+          "original_rerun_shift": -1.915079969704435e-07
+        },
+        "Ovid": {
+          "original": 0.9823230130751006,
+          "masculine": 0.9807536479789232,
+          "change": -0.0015693650961773895,
+          "archived_original": 0.98232366921106,
+          "original_rerun_shift": -6.561359587526512e-07
+        },
+        "Short Propertius": {
+          "original": 0.9722781648517883,
+          "masculine": 0.971624885094958,
+          "change": -0.0006532797568297229,
+          "archived_original": 0.9722796406754667,
+          "original_rerun_shift": -1.4758236785547842e-06
+        }
+      },
+      "original_rerun_vs_archived_cosine": 0.9999999893297893,
+      "change_vector_norm": 0.04285455090435644,
+      "angular_change_degrees": 2.4555728279592177
+    },
+    "equal_poem": {
+      "original_vs_masculine": 0.9989252707248227,
+      "comparisons": {
+        "Garland": {
+          "original": 0.9783537632574887,
+          "masculine": 0.9758924508273756,
+          "change": -0.0024613124301140345,
+          "archived_original": 0.9783547590423691,
+          "original_rerun_shift": -9.95784879270259e-07
+        },
+        "Tibullus": {
+          "original": 0.9768997571790647,
+          "masculine": 0.975419755985083,
+          "change": -0.001480001193981742,
+          "archived_original": 0.9769005679093664,
+          "original_rerun_shift": -8.107303016375391e-07
+        },
+        "Propertius": {
+          "original": 0.9816951461059713,
+          "masculine": 0.9800148168430466,
+          "change": -0.0016803292629245033,
+          "archived_original": 0.9816958618797655,
+          "original_rerun_shift": -7.157737938549088e-07
+        },
+        "Ovid": {
+          "original": 0.9816329543984907,
+          "masculine": 0.9798215616314162,
+          "change": -0.001811392767074588,
+          "archived_original": 0.981633541692288,
+          "original_rerun_shift": -5.87293797938915e-07
+        },
+        "Short Propertius": {
+          "original": 0.9727275358645355,
+          "masculine": 0.9720870097507288,
+          "change": -0.0006405261138056943,
+          "archived_original": 0.9727285856304927,
+          "original_rerun_shift": -1.0497659583295213e-06
+        }
+      },
+      "original_rerun_vs_archived_cosine": 0.9999999889686678,
+      "change_vector_norm": 0.04636225350816044,
+      "angular_change_degrees": 2.6565994180653885
+    }
+  },
+  "per_poem": {
+    "Target:XIII": {
+      "couplets": 5,
+      "original_vs_masculine": 0.9977580775004401
+    },
+    "Target:XIV": {
+      "couplets": 4,
+      "original_vs_masculine": 0.9986370389447299
+    },
+    "Target:XV": {
+      "couplets": 2,
+      "original_vs_masculine": 0.9945693688838285
+    },
+    "Target:XVI": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9922276729761411
+    },
+    "Target:XVII": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9979757510242822
+    },
+    "Target:XVIII": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9981673096279121
+    }
+  },
+  "edits": [
+    {
+      "poem": "III.13",
+      "line": 10,
+      "before": "digna",
+      "after": "dignus",
+      "reason": "Nominative adjective referring to the speaker.",
+      "source": "https://dcc.dickinson.edu/sulpicia/13"
+    },
+    {
+      "poem": "III.14",
+      "line": 3,
+      "before": "puellae",
+      "after": "puero",
+      "reason": "Dative singular after apta: girl \u2192 boy/young man.",
+      "source": "https://dcc.dickinson.edu/sulpicia/14"
+    },
+    {
+      "poem": "III.14",
+      "line": 7,
+      "before": "abducta",
+      "after": "abductus",
+      "reason": "Nominative participle referring to the speaker.",
+      "source": "https://dcc.dickinson.edu/sulpicia/14"
+    },
+    {
+      "poem": "III.15",
+      "line": 1,
+      "before": "puellae",
+      "after": "pueri",
+      "reason": "Genitive singular with animo: the girl\u2019s \u2192 the boy\u2019s.",
+      "source": "https://dcc.dickinson.edu/sulpicia/15"
+    },
+    {
+      "poem": "III.16",
+      "line": 2,
+      "before": "inepta",
+      "after": "ineptus",
+      "reason": "Nominative adjective referring to the speaker.",
+      "source": "https://dcc.dickinson.edu/sulpicia/16"
+    },
+    {
+      "poem": "III.16",
+      "line": 4,
+      "before": "filia",
+      "after": "filius",
+      "reason": "Daughter \u2192 son; Servius remains the father.",
+      "source": "https://dcc.dickinson.edu/sulpicia/16"
+    },
+    {
+      "poem": "III.16",
+      "line": 4,
+      "before": "Sulpicia",
+      "after": "Sulpicius",
+      "reason": "Masculine form of the speaker\u2019s name.",
+      "source": "https://dcc.dickinson.edu/sulpicia/16"
+    },
+    {
+      "poem": "III.17",
+      "line": 1,
+      "before": "tuae",
+      "after": "tui",
+      "reason": "Genitive masculine agreement with pueri.",
+      "source": "https://dcc.dickinson.edu/sulpicia/17"
+    },
+    {
+      "poem": "III.17",
+      "line": 1,
+      "before": "puellae",
+      "after": "pueri",
+      "reason": "Objective genitive with cura: your girl \u2192 your boy/young man.",
+      "source": "https://dcc.dickinson.edu/sulpicia/17"
+    },
+    {
+      "poem": "III.18",
+      "line": 3,
+      "before": "stulta",
+      "after": "stultus",
+      "reason": "Nominative adjective referring to the speaker; not agreement with iuventa.",
+      "source": "https://dcc.dickinson.edu/sulpicia/18"
+    },
+    {
+      "poem": "III.13",
+      "line": 3,
+      "before": "illum",
+      "after": "illam",
+      "reason": "Use the beloved-person reading of this ambiguous pronoun, now referring to a woman. The alternative reading refers to masculine amor and would retain illum.",
+      "source": "https://dcc.dickinson.edu/sulpicia/13"
+    },
+    {
+      "poem": "III.13",
+      "line": 8,
+      "before": "meus",
+      "after": "mea",
+      "reason": "Substantival possessive referring to the beloved: my man \u2192 my woman.",
+      "source": "https://dcc.dickinson.edu/sulpicia/13"
+    },
+    {
+      "poem": "III.13",
+      "line": 10,
+      "before": "digno",
+      "after": "digna",
+      "reason": "Ablative after cum, referring to the now female beloved.",
+      "source": "https://dcc.dickinson.edu/sulpicia/13"
+    },
+    {
+      "poem": "III.14",
+      "line": 2,
+      "before": "Cerintho",
+      "after": "Cerintha",
+      "reason": "Ablative of synthetic feminine name Cerintha, after sine.",
+      "source": "https://dcc.dickinson.edu/sulpicia/14"
+    },
+    {
+      "poem": "III.16",
+      "line": 1,
+      "before": "securus",
+      "after": "secura",
+      "reason": "Nominative adjective describing the female addressee.",
+      "source": "https://dcc.dickinson.edu/sulpicia/16"
+    },
+    {
+      "poem": "III.16",
+      "line": 5,
+      "before": "illa",
+      "after": "ille",
+      "reason": "Adopt the rival-person reading of this ambiguous pronoun and make the rival male; an alternative neuter-plural reading exists.",
+      "source": "https://dcc.dickinson.edu/sulpicia/16"
+    },
+    {
+      "poem": "III.17",
+      "line": 1,
+      "before": "Cerinthe",
+      "after": "Cerintha",
+      "reason": "Vocative of synthetic feminine name Cerintha.",
+      "source": "https://dcc.dickinson.edu/sulpicia/17"
+    },
+    {
+      "poem": "III.18",
+      "line": 5,
+      "before": "solum",
+      "after": "solam",
+      "reason": "Accusative adjective agreeing with te, the now female beloved.",
+      "source": "https://dcc.dickinson.edu/sulpicia/18"
+    }
+  ],
+  "counts": {
+    "poems": 6,
+    "lines": 40,
+    "couplets": 20,
+    "edited_couplets": 13,
+    "edited_words": 18
+  },
+  "unchanged_pair_max_absolute_error": 0.0,
+  "reference_groups": {
+    "Garland": [
+      "Target:VIII",
+      "Target:IX",
+      "Target:X",
+      "Target:XI",
+      "Target:XII"
+    ],
+    "Tibullus": [
+      "Tibullus:Elegies:1.1",
+      "Tibullus:Elegies:1.2",
+      "Tibullus:Elegies:1.3",
+      "Tibullus:Elegies:1.4",
+      "Tibullus:Elegies:1.5",
+      "Tibullus:Elegies:1.6",
+      "Tibullus:Elegies:1.7",
+      "Tibullus:Elegies:1.8",
+      "Tibullus:Elegies:1.9",
+      "Tibullus:Elegies:1.10",
+      "Tibullus:Elegies:2.1",
+      "Tibullus:Elegies:2.2",
+      "Tibullus:Elegies:2.3",
+      "Tibullus:Elegies:2.4",
+      "Tibullus:Elegies:2.5",
+      "Tibullus:Elegies:2.6"
+    ],
+    "Propertius": [
+      "Propertius:Elegies:1.1",
+      "Propertius:Elegies:1.2",
+      "Propertius:Elegies:1.3",
+      "Propertius:Elegies:1.4",
+      "Propertius:Elegies:1.5",
+      "Propertius:Elegies:1.6",
+      "Propertius:Elegies:1.7",
+      "Propertius:Elegies:1.8",
+      "Propertius:Elegies:1.9",
+      "Propertius:Elegies:1.10",
+      "Propertius:Elegies:1.11",
+      "Propertius:Elegies:1.12",
+      "Propertius:Elegies:1.13",
+      "Propertius:Elegies:1.14",
+      "Propertius:Elegies:1.15",
+      "Propertius:Elegies:1.16",
+      "Propertius:Elegies:1.17",
+      "Propertius:Elegies:1.18",
+      "Propertius:Elegies:1.19",
+      "Propertius:Elegies:1.20",
+      "Propertius:Elegies:1.21",
+      "Propertius:Elegies:1.22",
+      "Propertius:Elegies:2.1",
+      "Propertius:Elegies:2.2",
+      "Propertius:Elegies:2.3",
+      "Propertius:Elegies:2.4",
+      "Propertius:Elegies:2.5",
+      "Propertius:Elegies:2.6",
+      "Propertius:Elegies:2.7",
+      "Propertius:Elegies:2.8",
+      "Propertius:Elegies:2.9",
+      "Propertius:Elegies:2.10",
+      "Propertius:Elegies:2.11",
+      "Propertius:Elegies:2.12",
+      "Propertius:Elegies:2.13",
+      "Propertius:Elegies:2.14",
+      "Propertius:Elegies:2.15",
+      "Propertius:Elegies:2.16",
+      "Propertius:Elegies:2.17",
+      "Propertius:Elegies:2.18",
+      "Propertius:Elegies:2.19",
+      "Propertius:Elegies:2.20",
+      "Propertius:Elegies:2.21",
+      "Propertius:Elegies:2.22",
+      "Propertius:Elegies:2.23",
+      "Propertius:Elegies:2.24",
+      "Propertius:Elegies:2.25",
+      "Propertius:Elegies:2.26",
+      "Propertius:Elegies:2.27",
+      "Propertius:Elegies:2.28",
+      "Propertius:Elegies:2.29",
+      "Propertius:Elegies:2.30",
+      "Propertius:Elegies:2.31",
+      "Propertius:Elegies:2.32",
+      "Propertius:Elegies:2.33",
+      "Propertius:Elegies:2.34",
+      "Propertius:Elegies:3.1",
+      "Propertius:Elegies:3.2",
+      "Propertius:Elegies:3.3",
+      "Propertius:Elegies:3.4",
+      "Propertius:Elegies:3.5",
+      "Propertius:Elegies:3.6",
+      "Propertius:Elegies:3.7",
+      "Propertius:Elegies:3.8",
+      "Propertius:Elegies:3.9",
+      "Propertius:Elegies:3.10",
+      "Propertius:Elegies:3.11",
+      "Propertius:Elegies:3.12",
+      "Propertius:Elegies:3.13",
+      "Propertius:Elegies:3.14",
+      "Propertius:Elegies:3.15",
+      "Propertius:Elegies:3.16",
+      "Propertius:Elegies:3.17",
+      "Propertius:Elegies:3.18",
+      "Propertius:Elegies:3.19",
+      "Propertius:Elegies:3.20",
+      "Propertius:Elegies:3.21",
+      "Propertius:Elegies:3.22",
+      "Propertius:Elegies:3.23",
+      "Propertius:Elegies:3.24",
+      "Propertius:Elegies:3.25",
+      "Propertius:Elegies:4.1",
+      "Propertius:Elegies:4.2",
+      "Propertius:Elegies:4.3",
+      "Propertius:Elegies:4.4",
+      "Propertius:Elegies:4.5",
+      "Propertius:Elegies:4.6",
+      "Propertius:Elegies:4.7",
+      "Propertius:Elegies:4.8",
+      "Propertius:Elegies:4.9",
+      "Propertius:Elegies:4.10",
+      "Propertius:Elegies:4.11"
+    ],
+    "Ovid": [
+      "Ovid:Amores:1.",
+      "Ovid:Amores:1.1",
+      "Ovid:Amores:1.2",
+      "Ovid:Amores:1.3",
+      "Ovid:Amores:1.4",
+      "Ovid:Amores:1.5",
+      "Ovid:Amores:1.6",
+      "Ovid:Amores:1.7",
+      "Ovid:Amores:1.8",
+      "Ovid:Amores:1.9",
+      "Ovid:Amores:1.10",
+      "Ovid:Amores:1.11",
+      "Ovid:Amores:1.12",
+      "Ovid:Amores:1.13",
+      "Ovid:Amores:1.14",
+      "Ovid:Amores:1.15",
+      "Ovid:Amores:2.1",
+      "Ovid:Amores:2.2",
+      "Ovid:Amores:2.3",
+      "Ovid:Amores:2.4",
+      "Ovid:Amores:2.5",
+      "Ovid:Amores:2.6",
+      "Ovid:Amores:2.7",
+      "Ovid:Amores:2.8",
+      "Ovid:Amores:2.9",
+      "Ovid:Amores:2.10",
+      "Ovid:Amores:2.11",
+      "Ovid:Amores:2.12",
+      "Ovid:Amores:2.13",
+      "Ovid:Amores:2.14",
+      "Ovid:Amores:2.15",
+      "Ovid:Amores:2.16",
+      "Ovid:Amores:2.17",
+      "Ovid:Amores:2.18",
+      "Ovid:Amores:2.19",
+      "Ovid:Amores:3.1",
+      "Ovid:Amores:3.2",
+      "Ovid:Amores:3.3",
+      "Ovid:Amores:3.4",
+      "Ovid:Amores:3.6",
+      "Ovid:Amores:3.7",
+      "Ovid:Amores:3.8",
+      "Ovid:Amores:3.9",
+      "Ovid:Amores:3.10",
+      "Ovid:Amores:3.11",
+      "Ovid:Amores:3.12",
+      "Ovid:Amores:3.13",
+      "Ovid:Amores:3.14",
+      "Ovid:Amores:3.15",
+      "Ovid:Heroides:1",
+      "Ovid:Heroides:2",
+      "Ovid:Heroides:3",
+      "Ovid:Heroides:4",
+      "Ovid:Heroides:5",
+      "Ovid:Heroides:6",
+      "Ovid:Heroides:7",
+      "Ovid:Heroides:8",
+      "Ovid:Heroides:9",
+      "Ovid:Heroides:10",
+      "Ovid:Heroides:11",
+      "Ovid:Heroides:12",
+      "Ovid:Heroides:13",
+      "Ovid:Heroides:14",
+      "Ovid:Medicamina:1",
+      "Ovid:Ars Amatoria:1",
+      "Ovid:Ars Amatoria:2",
+      "Ovid:Ars Amatoria:3",
+      "Ovid:Remedia Amoris:",
+      "Ovid:Ibis:"
+    ],
+    "Short Propertius": [
+      "Propertius:Elegies:1.21",
+      "Propertius:Elegies:1.22",
+      "Propertius:Elegies:2.11"
+    ]
+  }
+}

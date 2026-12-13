@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "trainable_parameters": 49152,
+  "device": "mps",
+  "base_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+  "base_dtype": "torch.float16",
+  "adapter_dtype": "torch.float32",
+  "available_memory_start_GB": 5.758435328,
+  "completed_updates": 200,
+  "stop_reason": "validation_plateau",
+  "selected_step": 0,
+  "selected_validation_auc": 0.5424165938079539,
+  "highest_validation_auc": 0.5447990789765897,
+  "selection_rule": "Earliest evaluated checkpoint within 0.01 AUC of the highest validation love-elegy AUC; baseline eligible",
+  "adapter_sha256": "16db7115bf4deb33dca159947e686b10baa8099fcdcfb6bff9c2a7e32a8db3cc",
+  "new_test_evaluated": false,
+  "propertius_used_for_selection": false,
+  "peak_observed_mps_driver_GB": 1.181302784,
+  "training_seconds": 112.34093225002289,
+  "base_unchanged": true,
+  "passage_exposures": 3200,
+  "unique_training_pairs_seen": 2313,
+  "author_exposures": {
+    "Ovid": 1332,
+    "Tibullus": 800,
+    "Horace": 536,
+    "Virgil": 532
+  },
+  "maximum_pair_repetitions": 13
+}

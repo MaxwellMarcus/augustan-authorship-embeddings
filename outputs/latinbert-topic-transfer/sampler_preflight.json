@@ -1,0 +1,80 @@
+{
+  "Propertius": {
+    "control": {
+      "elegiac:positive_content_cosine": 0.06242204532027244,
+      "elegiac:negative_content_cosine": 0.05800254568457604,
+      "elegiac:matched_negative_content_cosine": 0.06012138463556767,
+      "elegiac:positive_cross_work_fraction": 0.25833333333333336,
+      "elegiac:negative_wordcount_difference": 0.8805555555555555,
+      "hexameter:positive_content_cosine": 0.04482676237821579,
+      "hexameter:negative_content_cosine": -0.0022780404950026424,
+      "hexameter:matched_negative_content_cosine": 0.005768957687541843,
+      "hexameter:positive_cross_work_fraction": 0.4083333333333334,
+      "hexameter:negative_wordcount_difference": 0.9666666666666666
+    },
+    "topic_controlled": {
+      "elegiac:positive_content_cosine": 0.029438904579728843,
+      "elegiac:negative_content_cosine": 0.04506025761365891,
+      "elegiac:matched_negative_content_cosine": 0.10895344130694866,
+      "elegiac:positive_cross_work_fraction": 0.5,
+      "elegiac:negative_wordcount_difference": 0.9458333333333332,
+      "hexameter:positive_content_cosine": 0.0071766898734495045,
+      "hexameter:negative_content_cosine": 0.02776130987331271,
+      "hexameter:matched_negative_content_cosine": 0.12294314429163933,
+      "hexameter:positive_cross_work_fraction": 0.475,
+      "hexameter:negative_wordcount_difference": 0.9375
+    }
+  },
+  "Tibullus": {
+    "control": {
+      "elegiac:positive_content_cosine": 0.05135470516979694,
+      "elegiac:negative_content_cosine": 0.04905537739396095,
+      "elegiac:matched_negative_content_cosine": 0.049027080088853835,
+      "elegiac:positive_cross_work_fraction": 0.2666666666666667,
+      "elegiac:negative_wordcount_difference": 1.0097222222222224,
+      "hexameter:positive_content_cosine": 0.041041573509573936,
+      "hexameter:negative_content_cosine": -0.008252840233035385,
+      "hexameter:matched_negative_content_cosine": -0.008431658108020202,
+      "hexameter:positive_cross_work_fraction": 0.37500000000000006,
+      "hexameter:negative_wordcount_difference": 0.9638888888888888
+    },
+    "topic_controlled": {
+      "elegiac:positive_content_cosine": 0.015329944004770368,
+      "elegiac:negative_content_cosine": 0.038588746823370455,
+      "elegiac:matched_negative_content_cosine": 0.10737822577357292,
+      "elegiac:positive_cross_work_fraction": 0.5,
+      "elegiac:negative_wordcount_difference": 0.8472222222222221,
+      "hexameter:positive_content_cosine": 0.008678772579878568,
+      "hexameter:negative_content_cosine": 0.02709863563068211,
+      "hexameter:matched_negative_content_cosine": 0.12569949626922608,
+      "hexameter:positive_cross_work_fraction": 0.5083333333333334,
+      "hexameter:negative_wordcount_difference": 1.0069444444444442
+    }
+  },
+  "Ovid": {
+    "control": {
+      "elegiac:positive_content_cosine": 0.06186673268675804,
+      "elegiac:negative_content_cosine": 0.061231480538845064,
+      "elegiac:matched_negative_content_cosine": 0.06823422126471997,
+      "elegiac:positive_cross_work_fraction": 0.0,
+      "elegiac:negative_wordcount_difference": 1.0375,
+      "hexameter:positive_content_cosine": 0.05554553978145123,
+      "hexameter:negative_content_cosine": -0.006524201191496104,
+      "hexameter:matched_negative_content_cosine": -0.005615157903230283,
+      "hexameter:positive_cross_work_fraction": 0.6333333333333334,
+      "hexameter:negative_wordcount_difference": 0.9930555555555556
+    },
+    "topic_controlled": {
+      "elegiac:positive_content_cosine": 0.051883823797106744,
+      "elegiac:negative_content_cosine": 0.06090214811265469,
+      "elegiac:matched_negative_content_cosine": 0.11964896470308303,
+      "elegiac:positive_cross_work_fraction": 0.0,
+      "elegiac:negative_wordcount_difference": 1.351388888888889,
+      "hexameter:positive_content_cosine": 0.025749427318805827,
+      "hexameter:negative_content_cosine": 0.02932933270931244,
+      "hexameter:matched_negative_content_cosine": 0.09708296619355679,
+      "hexameter:positive_cross_work_fraction": 0.7666666666666668,
+      "hexameter:negative_wordcount_difference": 0.9819444444444443
+    }
+  }
+}

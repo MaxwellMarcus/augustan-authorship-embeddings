@@ -1,0 +1,1890 @@
+{
+  "groups": {
+    "Sulpicia": [
+      "Target:XIII",
+      "Target:XIV",
+      "Target:XV",
+      "Target:XVI",
+      "Target:XVII",
+      "Target:XVIII"
+    ],
+    "Garland": [
+      "Target:VIII",
+      "Target:IX",
+      "Target:X",
+      "Target:XI",
+      "Target:XII"
+    ],
+    "Tibullus": [
+      "Tibullus:Elegies:1.1",
+      "Tibullus:Elegies:1.2",
+      "Tibullus:Elegies:1.3",
+      "Tibullus:Elegies:1.4",
+      "Tibullus:Elegies:1.5",
+      "Tibullus:Elegies:1.6",
+      "Tibullus:Elegies:1.7",
+      "Tibullus:Elegies:1.8",
+      "Tibullus:Elegies:1.9",
+      "Tibullus:Elegies:1.10",
+      "Tibullus:Elegies:2.1",
+      "Tibullus:Elegies:2.2",
+      "Tibullus:Elegies:2.3",
+      "Tibullus:Elegies:2.4",
+      "Tibullus:Elegies:2.5",
+      "Tibullus:Elegies:2.6"
+    ],
+    "Propertius": [
+      "Propertius:Elegies:1.1",
+      "Propertius:Elegies:1.2",
+      "Propertius:Elegies:1.3",
+      "Propertius:Elegies:1.4",
+      "Propertius:Elegies:1.5",
+      "Propertius:Elegies:1.6",
+      "Propertius:Elegies:1.7",
+      "Propertius:Elegies:1.8",
+      "Propertius:Elegies:1.9",
+      "Propertius:Elegies:1.10",
+      "Propertius:Elegies:1.11",
+      "Propertius:Elegies:1.12",
+      "Propertius:Elegies:1.13",
+      "Propertius:Elegies:1.14",
+      "Propertius:Elegies:1.15",
+      "Propertius:Elegies:1.16",
+      "Propertius:Elegies:1.17",
+      "Propertius:Elegies:1.18",
+      "Propertius:Elegies:1.19",
+      "Propertius:Elegies:1.20",
+      "Propertius:Elegies:1.21",
+      "Propertius:Elegies:1.22",
+      "Propertius:Elegies:2.1",
+      "Propertius:Elegies:2.2",
+      "Propertius:Elegies:2.3",
+      "Propertius:Elegies:2.4",
+      "Propertius:Elegies:2.5",
+      "Propertius:Elegies:2.6",
+      "Propertius:Elegies:2.7",
+      "Propertius:Elegies:2.8",
+      "Propertius:Elegies:2.9",
+      "Propertius:Elegies:2.10",
+      "Propertius:Elegies:2.11",
+      "Propertius:Elegies:2.12",
+      "Propertius:Elegies:2.13",
+      "Propertius:Elegies:2.14",
+      "Propertius:Elegies:2.15",
+      "Propertius:Elegies:2.16",
+      "Propertius:Elegies:2.17",
+      "Propertius:Elegies:2.18",
+      "Propertius:Elegies:2.19",
+      "Propertius:Elegies:2.20",
+      "Propertius:Elegies:2.21",
+      "Propertius:Elegies:2.22",
+      "Propertius:Elegies:2.23",
+      "Propertius:Elegies:2.24",
+      "Propertius:Elegies:2.25",
+      "Propertius:Elegies:2.26",
+      "Propertius:Elegies:2.27",
+      "Propertius:Elegies:2.28",
+      "Propertius:Elegies:2.29",
+      "Propertius:Elegies:2.30",
+      "Propertius:Elegies:2.31",
+      "Propertius:Elegies:2.32",
+      "Propertius:Elegies:2.33",
+      "Propertius:Elegies:2.34",
+      "Propertius:Elegies:3.1",
+      "Propertius:Elegies:3.2",
+      "Propertius:Elegies:3.3",
+      "Propertius:Elegies:3.4",
+      "Propertius:Elegies:3.5",
+      "Propertius:Elegies:3.6",
+      "Propertius:Elegies:3.7",
+      "Propertius:Elegies:3.8",
+      "Propertius:Elegies:3.9",
+      "Propertius:Elegies:3.10",
+      "Propertius:Elegies:3.11",
+      "Propertius:Elegies:3.12",
+      "Propertius:Elegies:3.13",
+      "Propertius:Elegies:3.14",
+      "Propertius:Elegies:3.15",
+      "Propertius:Elegies:3.16",
+      "Propertius:Elegies:3.17",
+      "Propertius:Elegies:3.18",
+      "Propertius:Elegies:3.19",
+      "Propertius:Elegies:3.20",
+      "Propertius:Elegies:3.21",
+      "Propertius:Elegies:3.22",
+      "Propertius:Elegies:3.23",
+      "Propertius:Elegies:3.24",
+      "Propertius:Elegies:3.25",
+      "Propertius:Elegies:4.1",
+      "Propertius:Elegies:4.2",
+      "Propertius:Elegies:4.3",
+      "Propertius:Elegies:4.4",
+      "Propertius:Elegies:4.5",
+      "Propertius:Elegies:4.6",
+      "Propertius:Elegies:4.7",
+      "Propertius:Elegies:4.8",
+      "Propertius:Elegies:4.9",
+      "Propertius:Elegies:4.10",
+      "Propertius:Elegies:4.11"
+    ],
+    "Ovid": [
+      "Ovid:Amores:1.",
+      "Ovid:Amores:1.1",
+      "Ovid:Amores:1.2",
+      "Ovid:Amores:1.3",
+      "Ovid:Amores:1.4",
+      "Ovid:Amores:1.5",
+      "Ovid:Amores:1.6",
+      "Ovid:Amores:1.7",
+      "Ovid:Amores:1.8",
+      "Ovid:Amores:1.9",
+      "Ovid:Amores:1.10",
+      "Ovid:Amores:1.11",
+      "Ovid:Amores:1.12",
+      "Ovid:Amores:1.13",
+      "Ovid:Amores:1.14",
+      "Ovid:Amores:1.15",
+      "Ovid:Amores:2.1",
+      "Ovid:Amores:2.2",
+      "Ovid:Amores:2.3",
+      "Ovid:Amores:2.4",
+      "Ovid:Amores:2.5",
+      "Ovid:Amores:2.6",
+      "Ovid:Amores:2.7",
+      "Ovid:Amores:2.8",
+      "Ovid:Amores:2.9",
+      "Ovid:Amores:2.10",
+      "Ovid:Amores:2.11",
+      "Ovid:Amores:2.12",
+      "Ovid:Amores:2.13",
+      "Ovid:Amores:2.14",
+      "Ovid:Amores:2.15",
+      "Ovid:Amores:2.16",
+      "Ovid:Amores:2.17",
+      "Ovid:Amores:2.18",
+      "Ovid:Amores:2.19",
+      "Ovid:Amores:3.1",
+      "Ovid:Amores:3.2",
+      "Ovid:Amores:3.3",
+      "Ovid:Amores:3.4",
+      "Ovid:Amores:3.6",
+      "Ovid:Amores:3.7",
+      "Ovid:Amores:3.8",
+      "Ovid:Amores:3.9",
+      "Ovid:Amores:3.10",
+      "Ovid:Amores:3.11",
+      "Ovid:Amores:3.12",
+      "Ovid:Amores:3.13",
+      "Ovid:Amores:3.14",
+      "Ovid:Amores:3.15",
+      "Ovid:Heroides:1",
+      "Ovid:Heroides:2",
+      "Ovid:Heroides:3",
+      "Ovid:Heroides:4",
+      "Ovid:Heroides:5",
+      "Ovid:Heroides:6",
+      "Ovid:Heroides:7",
+      "Ovid:Heroides:8",
+      "Ovid:Heroides:9",
+      "Ovid:Heroides:10",
+      "Ovid:Heroides:11",
+      "Ovid:Heroides:12",
+      "Ovid:Heroides:13",
+      "Ovid:Heroides:14",
+      "Ovid:Medicamina:1",
+      "Ovid:Ars Amatoria:1",
+      "Ovid:Ars Amatoria:2",
+      "Ovid:Ars Amatoria:3",
+      "Ovid:Remedia Amoris:",
+      "Ovid:Ibis:"
+    ]
+  },
+  "counts": {
+    "Sulpicia": {
+      "poems": 6,
+      "couplets": 20,
+      "lines": 40
+    },
+    "Garland": {
+      "poems": 5,
+      "couplets": 57,
+      "lines": 114
+    },
+    "Tibullus": {
+      "poems": 16,
+      "couplets": 615
+    },
+    "Propertius": {
+      "poems": 92,
+      "couplets": 1966
+    },
+    "Ovid": {
+      "poems": 69,
+      "couplets": 4195
+    }
+  },
+  "labels": [
+    "Sulpicia",
+    "Garland",
+    "Tibullus",
+    "Propertius",
+    "Ovid"
+  ],
+  "cosine": [
+    [
+      0.999999999999999,
+      0.9792861294284174,
+      0.9784536292435355,
+      0.9816208003866005,
+      0.9823236612891598
+    ],
+    [
+      0.9792861294284174,
+      1.0000000000000002,
+      0.9944440206423906,
+      0.9920468612657668,
+      0.9919369246797713
+    ],
+    [
+      0.9784536292435355,
+      0.9944440206423906,
+      0.9999999999999999,
+      0.9970428235293779,
+      0.9961290655508707
+    ],
+    [
+      0.9816208003866005,
+      0.9920468612657668,
+      0.9970428235293779,
+      1.0000000000000002,
+      0.9976439000017545
+    ],
+    [
+      0.9823236612891598,
+      0.9919369246797713,
+      0.9961290655508707,
+      0.9976439000017545,
+      1.0000000000000002
+    ]
+  ],
+  "leave_one_out": [
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XIII",
+      "similarity": {
+        "Garland": 0.9752062186891299,
+        "Tibullus": 0.9739180657817846,
+        "Propertius": 0.977892779520908,
+        "Ovid": 0.9782382520722137
+      }
+    },
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XIV",
+      "similarity": {
+        "Garland": 0.9767800247324812,
+        "Tibullus": 0.9756417909842855,
+        "Propertius": 0.9789918634174337,
+        "Ovid": 0.9797851537539131
+      }
+    },
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XV",
+      "similarity": {
+        "Garland": 0.9787678296505951,
+        "Tibullus": 0.9782547022128044,
+        "Propertius": 0.98136583396461,
+        "Ovid": 0.9823170667263427
+      }
+    },
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XVI",
+      "similarity": {
+        "Garland": 0.9782037173181697,
+        "Tibullus": 0.9779724775301021,
+        "Propertius": 0.9807782227147471,
+        "Ovid": 0.9813508582551714
+      }
+    },
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XVII",
+      "similarity": {
+        "Garland": 0.9779759443940435,
+        "Tibullus": 0.9774427500495053,
+        "Propertius": 0.9806573884636243,
+        "Ovid": 0.9814612392915004
+      }
+    },
+    {
+      "group": "Sulpicia",
+      "removed": "Target:XVIII",
+      "similarity": {
+        "Garland": 0.9807251887566388,
+        "Tibullus": 0.9793529204842283,
+        "Propertius": 0.9819796232143768,
+        "Ovid": 0.9826741547937029
+      }
+    },
+    {
+      "group": "Garland",
+      "removed": "Target:VIII",
+      "similarity": {
+        "Sulpicia": 0.9811719874803302,
+        "Tibullus": 0.9934340045586433,
+        "Propertius": 0.9908404921058458,
+        "Ovid": 0.9912039086841127
+      }
+    },
+    {
+      "group": "Garland",
+      "removed": "Target:IX",
+      "similarity": {
+        "Sulpicia": 0.9784813330140214,
+        "Tibullus": 0.9920551619309089,
+        "Propertius": 0.9901192457334613,
+        "Ovid": 0.9904146409989205
+      }
+    },
+    {
+      "group": "Garland",
+      "removed": "Target:X",
+      "similarity": {
+        "Sulpicia": 0.9778696711728506,
+        "Tibullus": 0.9937173796563035,
+        "Propertius": 0.9908543269977673,
+        "Ovid": 0.9904384916524065
+      }
+    },
+    {
+      "group": "Garland",
+      "removed": "Target:XI",
+      "similarity": {
+        "Sulpicia": 0.9766426139905798,
+        "Tibullus": 0.9942311835264671,
+        "Propertius": 0.9915279359903693,
+        "Ovid": 0.991206203879883
+      }
+    },
+    {
+      "group": "Garland",
+      "removed": "Target:XII",
+      "similarity": {
+        "Sulpicia": 0.9784105494497318,
+        "Tibullus": 0.9947242062017586,
+        "Propertius": 0.9928269007714107,
+        "Ovid": 0.9923749047851371
+      }
+    }
+  ],
+  "equal_poem_weighted_cosine": [
+    [
+      1.0000000000000002,
+      0.9783547581621921,
+      0.9769005679216005,
+      0.9816958612979796,
+      0.98163354115961
+    ],
+    [
+      0.9783547581621921,
+      0.9999999999999998,
+      0.9945066643039263,
+      0.9918597002945881,
+      0.9913781871761798
+    ],
+    [
+      0.9769005679216005,
+      0.9945066643039263,
+      1.0,
+      0.9965147043204168,
+      0.9958672407536083
+    ],
+    [
+      0.9816958612979796,
+      0.9918597002945881,
+      0.9965147043204168,
+      0.9999999999999999,
+      0.99767599261212
+    ],
+    [
+      0.98163354115961,
+      0.9913781871761798,
+      0.9958672407536083,
+      0.99767599261212,
+      1.0000000000000004
+    ]
+  ],
+  "ovid_sensitivity": {
+    "work_counts": {
+      "Amores": {
+        "sections": 49,
+        "couplets": 1203
+      },
+      "Heroides": {
+        "sections": 14,
+        "couplets": 1072
+      },
+      "Medicamina": {
+        "sections": 1,
+        "couplets": 50
+      },
+      "Ars Amatoria": {
+        "sections": 3,
+        "couplets": 1156
+      },
+      "Remedia Amoris": {
+        "sections": 1,
+        "couplets": 406
+      },
+      "Ibis": {
+        "sections": 1,
+        "couplets": 308
+      }
+    },
+    "similarities_by_work": {
+      "Amores": {
+        "Sulpicia": 0.9828279550792756,
+        "Garland": 0.9919500622478581
+      },
+      "Heroides": {
+        "Sulpicia": 0.9814098275346675,
+        "Garland": 0.9873903526312826
+      },
+      "Medicamina": {
+        "Sulpicia": 0.960451743461834,
+        "Garland": 0.9798185905791129
+      },
+      "Ars Amatoria": {
+        "Sulpicia": 0.9796152849087513,
+        "Garland": 0.992554841489972
+      },
+      "Remedia Amoris": {
+        "Sulpicia": 0.98228260306144,
+        "Garland": 0.9906679746853068
+      },
+      "Ibis": {
+        "Sulpicia": 0.9718595792865607,
+        "Garland": 0.98333119320583
+      }
+    },
+    "equal_work_centroid": {
+      "Sulpicia": 0.9805784875834256,
+      "Garland": 0.9918373781580085
+    }
+  },
+  "matched_context": {
+    "observed_sulpicia_garland": 0.9792861294284174,
+    "same_author_quantiles_025_50_975": [
+      0.9831518616243252,
+      0.9884065268987314,
+      0.9917087356960891
+    ],
+    "different_author_quantiles_025_50_975": [
+      0.9793729966625375,
+      0.985887536287567,
+      0.9897716208782751
+    ],
+    "fraction_same_author_at_or_below_observed": 0.002,
+    "fraction_different_author_at_or_below_observed": 0.023333333333333334,
+    "descriptive_same_vs_different_auc": 0.784405
+  },
+  "matched_profiles_couplets": {
+    "Sulpicia": [
+      5,
+      4,
+      2,
+      3,
+      3,
+      3
+    ],
+    "Garland": [
+      12,
+      12,
+      13,
+      10,
+      10
+    ]
+  },
+  "matched_pair_quantiles": {
+    "Tibullus | Tibullus": [
+      0.9834788052809222,
+      0.9886708676913307,
+      0.9919671226374261
+    ],
+    "Tibullus | Propertius": [
+      0.9803150127840825,
+      0.9862914957704657,
+      0.9899252257775442
+    ],
+    "Tibullus | Ovid": [
+      0.978462222091423,
+      0.9851199017891021,
+      0.9890443125112844
+    ],
+    "Propertius | Tibullus": [
+      0.979497673187548,
+      0.9858403455879066,
+      0.9897656769157102
+    ],
+    "Propertius | Propertius": [
+      0.9823895661009489,
+      0.9885347320920325,
+      0.9916996627792547
+    ],
+    "Propertius | Ovid": [
+      0.9815616603433571,
+      0.9864774952996447,
+      0.9899936160186257
+    ],
+    "Ovid | Tibullus": [
+      0.9779239315207572,
+      0.9852230406274245,
+      0.9891879502213448
+    ],
+    "Ovid | Propertius": [
+      0.9805808326636632,
+      0.9864162656686761,
+      0.9899667756036566
+    ],
+    "Ovid | Ovid": [
+      0.9832924249540618,
+      0.9880763136536355,
+      0.9912754319314463
+    ]
+  },
+  "poems": [
+    {
+      "id": "Tibullus:Elegies:1.1",
+      "couplets": 39,
+      "documents": [
+        "Tibullus:Elegies:1.1"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.2",
+      "couplets": 49,
+      "documents": [
+        "Tibullus:Elegies:1.2"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.3",
+      "couplets": 47,
+      "documents": [
+        "Tibullus:Elegies:1.3"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.4",
+      "couplets": 42,
+      "documents": [
+        "Tibullus:Elegies:1.4"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.5",
+      "couplets": 38,
+      "documents": [
+        "Tibullus:Elegies:1.5"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.6",
+      "couplets": 43,
+      "documents": [
+        "Tibullus:Elegies:1.6"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.7",
+      "couplets": 32,
+      "documents": [
+        "Tibullus:Elegies:1.7"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.8",
+      "couplets": 39,
+      "documents": [
+        "Tibullus:Elegies:1.8"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.9",
+      "couplets": 42,
+      "documents": [
+        "Tibullus:Elegies:1.9"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:1.10",
+      "couplets": 33,
+      "documents": [
+        "Tibullus:Elegies:1.10"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.1",
+      "couplets": 45,
+      "documents": [
+        "Tibullus:Elegies:2.1"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.2",
+      "couplets": 11,
+      "documents": [
+        "Tibullus:Elegies:2.2"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.3",
+      "couplets": 38,
+      "documents": [
+        "Tibullus:Elegies:2.3"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.4",
+      "couplets": 30,
+      "documents": [
+        "Tibullus:Elegies:2.4"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.5",
+      "couplets": 60,
+      "documents": [
+        "Tibullus:Elegies:2.5"
+      ]
+    },
+    {
+      "id": "Tibullus:Elegies:2.6",
+      "couplets": 27,
+      "documents": [
+        "Tibullus:Elegies:2.6"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.1",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:1.1"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.2",
+      "couplets": 14,
+      "documents": [
+        "Propertius:Elegies:1.2"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.3",
+      "couplets": 23,
+      "documents": [
+        "Propertius:Elegies:1.3"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.4",
+      "couplets": 14,
+      "documents": [
+        "Propertius:Elegies:1.4"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.5",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:1.5"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.6",
+      "couplets": 18,
+      "documents": [
+        "Propertius:Elegies:1.6"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.7",
+      "couplets": 12,
+      "documents": [
+        "Propertius:Elegies:1.7"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.8",
+      "couplets": 20,
+      "documents": [
+        "Propertius:Elegies:1.8a",
+        "Propertius:Elegies:1.8b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.9",
+      "couplets": 17,
+      "documents": [
+        "Propertius:Elegies:1.9"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.10",
+      "couplets": 15,
+      "documents": [
+        "Propertius:Elegies:1.10"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.11",
+      "couplets": 13,
+      "documents": [
+        "Propertius:Elegies:1.11"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.12",
+      "couplets": 10,
+      "documents": [
+        "Propertius:Elegies:1.12"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.13",
+      "couplets": 18,
+      "documents": [
+        "Propertius:Elegies:1.13"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.14",
+      "couplets": 12,
+      "documents": [
+        "Propertius:Elegies:1.14"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.15",
+      "couplets": 17,
+      "documents": [
+        "Propertius:Elegies:1.15"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.16",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:1.16"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.17",
+      "couplets": 14,
+      "documents": [
+        "Propertius:Elegies:1.17"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.18",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:1.18"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.19",
+      "couplets": 13,
+      "documents": [
+        "Propertius:Elegies:1.19"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.20",
+      "couplets": 26,
+      "documents": [
+        "Propertius:Elegies:1.20"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.21",
+      "couplets": 5,
+      "documents": [
+        "Propertius:Elegies:1.21"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:1.22",
+      "couplets": 5,
+      "documents": [
+        "Propertius:Elegies:1.22"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.1",
+      "couplets": 38,
+      "documents": [
+        "Propertius:Elegies:2.1"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.2",
+      "couplets": 8,
+      "documents": [
+        "Propertius:Elegies:2.2"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.3",
+      "couplets": 27,
+      "documents": [
+        "Propertius:Elegies:2.3"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.4",
+      "couplets": 11,
+      "documents": [
+        "Propertius:Elegies:2.4"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.5",
+      "couplets": 15,
+      "documents": [
+        "Propertius:Elegies:2.5"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.6",
+      "couplets": 21,
+      "documents": [
+        "Propertius:Elegies:2.6"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.7",
+      "couplets": 10,
+      "documents": [
+        "Propertius:Elegies:2.7"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.8",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:2.8"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.9",
+      "couplets": 25,
+      "documents": [
+        "Propertius:Elegies:2.9"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.10",
+      "couplets": 13,
+      "documents": [
+        "Propertius:Elegies:2.10"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.11",
+      "couplets": 3,
+      "documents": [
+        "Propertius:Elegies:2.11"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.12",
+      "couplets": 11,
+      "documents": [
+        "Propertius:Elegies:2.12"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.13",
+      "couplets": 28,
+      "documents": [
+        "Propertius:Elegies:2.13",
+        "Propertius:Elegies:2.13b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.14",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:2.14"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.15",
+      "couplets": 27,
+      "documents": [
+        "Propertius:Elegies:2.15"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.16",
+      "couplets": 28,
+      "documents": [
+        "Propertius:Elegies:2.16"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.17",
+      "couplets": 9,
+      "documents": [
+        "Propertius:Elegies:2.17"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.18",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:2.18a",
+        "Propertius:Elegies:2.18b",
+        "Propertius:Elegies:2.18c"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.19",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:2.19"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.20",
+      "couplets": 18,
+      "documents": [
+        "Propertius:Elegies:2.20"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.21",
+      "couplets": 10,
+      "documents": [
+        "Propertius:Elegies:2.21"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.22",
+      "couplets": 25,
+      "documents": [
+        "Propertius:Elegies:2.22a",
+        "Propertius:Elegies:2.22b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.23",
+      "couplets": 12,
+      "documents": [
+        "Propertius:Elegies:2.23"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.24",
+      "couplets": 25,
+      "documents": [
+        "Propertius:Elegies:2.24a",
+        "Propertius:Elegies:2.24b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.25",
+      "couplets": 24,
+      "documents": [
+        "Propertius:Elegies:2.25"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.26",
+      "couplets": 28,
+      "documents": [
+        "Propertius:Elegies:2.26a",
+        "Propertius:Elegies:2.26b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.27",
+      "couplets": 7,
+      "documents": [
+        "Propertius:Elegies:2.27"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.28",
+      "couplets": 30,
+      "documents": [
+        "Propertius:Elegies:2.28a",
+        "Propertius:Elegies:2.28b",
+        "Propertius:Elegies:2.28c"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.29",
+      "couplets": 20,
+      "documents": [
+        "Propertius:Elegies:2.29a",
+        "Propertius:Elegies:2.29b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.30",
+      "couplets": 20,
+      "documents": [
+        "Propertius:Elegies:2.30a",
+        "Propertius:Elegies:2.30b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.31",
+      "couplets": 8,
+      "documents": [
+        "Propertius:Elegies:2.31"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.32",
+      "couplets": 31,
+      "documents": [
+        "Propertius:Elegies:2.32"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.33",
+      "couplets": 22,
+      "documents": [
+        "Propertius:Elegies:2.33a",
+        "Propertius:Elegies:2.33b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:2.34",
+      "couplets": 47,
+      "documents": [
+        "Propertius:Elegies:2.34",
+        "Propertius:Elegies:2.34b"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.1",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:3.1"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.2",
+      "couplets": 13,
+      "documents": [
+        "Propertius:Elegies:3.2"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.3",
+      "couplets": 26,
+      "documents": [
+        "Propertius:Elegies:3.3"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.4",
+      "couplets": 11,
+      "documents": [
+        "Propertius:Elegies:3.4"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.5",
+      "couplets": 24,
+      "documents": [
+        "Propertius:Elegies:3.5"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.6",
+      "couplets": 21,
+      "documents": [
+        "Propertius:Elegies:3.6"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.7",
+      "couplets": 35,
+      "documents": [
+        "Propertius:Elegies:3.7"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.8",
+      "couplets": 20,
+      "documents": [
+        "Propertius:Elegies:3.8"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.9",
+      "couplets": 29,
+      "documents": [
+        "Propertius:Elegies:3.9"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.10",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:3.10"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.11",
+      "couplets": 36,
+      "documents": [
+        "Propertius:Elegies:3.11"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.12",
+      "couplets": 19,
+      "documents": [
+        "Propertius:Elegies:3.12"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.13",
+      "couplets": 33,
+      "documents": [
+        "Propertius:Elegies:3.13"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.14",
+      "couplets": 17,
+      "documents": [
+        "Propertius:Elegies:3.14"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.15",
+      "couplets": 23,
+      "documents": [
+        "Propertius:Elegies:3.15"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.16",
+      "couplets": 15,
+      "documents": [
+        "Propertius:Elegies:3.16"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.17",
+      "couplets": 21,
+      "documents": [
+        "Propertius:Elegies:3.17"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.18",
+      "couplets": 16,
+      "documents": [
+        "Propertius:Elegies:3.18"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.19",
+      "couplets": 14,
+      "documents": [
+        "Propertius:Elegies:3.19"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.20",
+      "couplets": 15,
+      "documents": [
+        "Propertius:Elegies:3.20"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.21",
+      "couplets": 17,
+      "documents": [
+        "Propertius:Elegies:3.21"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.22",
+      "couplets": 20,
+      "documents": [
+        "Propertius:Elegies:3.22"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.23",
+      "couplets": 11,
+      "documents": [
+        "Propertius:Elegies:3.23"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.24",
+      "couplets": 10,
+      "documents": [
+        "Propertius:Elegies:3.24"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:3.25",
+      "couplets": 9,
+      "documents": [
+        "Propertius:Elegies:3.25"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.1",
+      "couplets": 74,
+      "documents": [
+        "Propertius:Elegies:4.1"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.2",
+      "couplets": 30,
+      "documents": [
+        "Propertius:Elegies:4.2"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.3",
+      "couplets": 36,
+      "documents": [
+        "Propertius:Elegies:4.3"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.4",
+      "couplets": 47,
+      "documents": [
+        "Propertius:Elegies:4.4"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.5",
+      "couplets": 37,
+      "documents": [
+        "Propertius:Elegies:4.5"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.6",
+      "couplets": 43,
+      "documents": [
+        "Propertius:Elegies:4.6"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.7",
+      "couplets": 48,
+      "documents": [
+        "Propertius:Elegies:4.7"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.8",
+      "couplets": 43,
+      "documents": [
+        "Propertius:Elegies:4.8"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.9",
+      "couplets": 36,
+      "documents": [
+        "Propertius:Elegies:4.9"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.10",
+      "couplets": 24,
+      "documents": [
+        "Propertius:Elegies:4.10"
+      ]
+    },
+    {
+      "id": "Propertius:Elegies:4.11",
+      "couplets": 51,
+      "documents": [
+        "Propertius:Elegies:4.11"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.",
+      "couplets": 2,
+      "documents": [
+        "Ovid:Amores:1.ep"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.1",
+      "couplets": 15,
+      "documents": [
+        "Ovid:Amores:1.1"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.2",
+      "couplets": 26,
+      "documents": [
+        "Ovid:Amores:1.2"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.3",
+      "couplets": 13,
+      "documents": [
+        "Ovid:Amores:1.3"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.4",
+      "couplets": 35,
+      "documents": [
+        "Ovid:Amores:1.4"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.5",
+      "couplets": 13,
+      "documents": [
+        "Ovid:Amores:1.5"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.6",
+      "couplets": 37,
+      "documents": [
+        "Ovid:Amores:1.6"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.7",
+      "couplets": 34,
+      "documents": [
+        "Ovid:Amores:1.7"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.8",
+      "couplets": 57,
+      "documents": [
+        "Ovid:Amores:1.8"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.9",
+      "couplets": 23,
+      "documents": [
+        "Ovid:Amores:1.9"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.10",
+      "couplets": 32,
+      "documents": [
+        "Ovid:Amores:1.10"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.11",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:1.11"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.12",
+      "couplets": 15,
+      "documents": [
+        "Ovid:Amores:1.12"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.13",
+      "couplets": 23,
+      "documents": [
+        "Ovid:Amores:1.13"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.14",
+      "couplets": 28,
+      "documents": [
+        "Ovid:Amores:1.14"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:1.15",
+      "couplets": 21,
+      "documents": [
+        "Ovid:Amores:1.15"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.1",
+      "couplets": 19,
+      "documents": [
+        "Ovid:Amores:2.1"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.2",
+      "couplets": 33,
+      "documents": [
+        "Ovid:Amores:2.2"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.3",
+      "couplets": 9,
+      "documents": [
+        "Ovid:Amores:2.3"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.4",
+      "couplets": 24,
+      "documents": [
+        "Ovid:Amores:2.4"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.5",
+      "couplets": 31,
+      "documents": [
+        "Ovid:Amores:2.5"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.6",
+      "couplets": 31,
+      "documents": [
+        "Ovid:Amores:2.6"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.7",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:2.7"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.8",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:2.8"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.9",
+      "couplets": 27,
+      "documents": [
+        "Ovid:Amores:2.9a",
+        "Ovid:Amores:2.9b"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.10",
+      "couplets": 19,
+      "documents": [
+        "Ovid:Amores:2.10"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.11",
+      "couplets": 27,
+      "documents": [
+        "Ovid:Amores:2.11"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.12",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:2.12"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.13",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:2.13"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.14",
+      "couplets": 22,
+      "documents": [
+        "Ovid:Amores:2.14"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.15",
+      "couplets": 14,
+      "documents": [
+        "Ovid:Amores:2.15"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.16",
+      "couplets": 26,
+      "documents": [
+        "Ovid:Amores:2.16"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.17",
+      "couplets": 17,
+      "documents": [
+        "Ovid:Amores:2.17"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.18",
+      "couplets": 20,
+      "documents": [
+        "Ovid:Amores:2.18"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:2.19",
+      "couplets": 30,
+      "documents": [
+        "Ovid:Amores:2.19"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.1",
+      "couplets": 35,
+      "documents": [
+        "Ovid:Amores:3.1"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.2",
+      "couplets": 42,
+      "documents": [
+        "Ovid:Amores:3.2"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.3",
+      "couplets": 24,
+      "documents": [
+        "Ovid:Amores:3.3"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.4",
+      "couplets": 24,
+      "documents": [
+        "Ovid:Amores:3.4"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.6",
+      "couplets": 53,
+      "documents": [
+        "Ovid:Amores:3.6"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.7",
+      "couplets": 42,
+      "documents": [
+        "Ovid:Amores:3.7"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.8",
+      "couplets": 33,
+      "documents": [
+        "Ovid:Amores:3.8"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.9",
+      "couplets": 34,
+      "documents": [
+        "Ovid:Amores:3.9"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.10",
+      "couplets": 23,
+      "documents": [
+        "Ovid:Amores:3.10"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.11",
+      "couplets": 26,
+      "documents": [
+        "Ovid:Amores:3.11a",
+        "Ovid:Amores:3.11b"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.12",
+      "couplets": 21,
+      "documents": [
+        "Ovid:Amores:3.12"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.13",
+      "couplets": 18,
+      "documents": [
+        "Ovid:Amores:3.13"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.14",
+      "couplets": 25,
+      "documents": [
+        "Ovid:Amores:3.14"
+      ]
+    },
+    {
+      "id": "Ovid:Amores:3.15",
+      "couplets": 10,
+      "documents": [
+        "Ovid:Amores:3.15"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:1",
+      "couplets": 58,
+      "documents": [
+        "Ovid:Heroides:1"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:2",
+      "couplets": 74,
+      "documents": [
+        "Ovid:Heroides:2"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:3",
+      "couplets": 76,
+      "documents": [
+        "Ovid:Heroides:3"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:4",
+      "couplets": 88,
+      "documents": [
+        "Ovid:Heroides:4"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:5",
+      "couplets": 71,
+      "documents": [
+        "Ovid:Heroides:5"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:6",
+      "couplets": 82,
+      "documents": [
+        "Ovid:Heroides:6"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:7",
+      "couplets": 96,
+      "documents": [
+        "Ovid:Heroides:7"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:8",
+      "couplets": 58,
+      "documents": [
+        "Ovid:Heroides:8"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:9",
+      "couplets": 81,
+      "documents": [
+        "Ovid:Heroides:9"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:10",
+      "couplets": 75,
+      "documents": [
+        "Ovid:Heroides:10"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:11",
+      "couplets": 64,
+      "documents": [
+        "Ovid:Heroides:11"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:12",
+      "couplets": 105,
+      "documents": [
+        "Ovid:Heroides:12"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:13",
+      "couplets": 79,
+      "documents": [
+        "Ovid:Heroides:13"
+      ]
+    },
+    {
+      "id": "Ovid:Heroides:14",
+      "couplets": 65,
+      "documents": [
+        "Ovid:Heroides:14"
+      ]
+    },
+    {
+      "id": "Ovid:Medicamina:1",
+      "couplets": 50,
+      "documents": [
+        "Ovid:Medicamina:1"
+      ]
+    },
+    {
+      "id": "Ovid:Ars Amatoria:1",
+      "couplets": 382,
+      "documents": [
+        "Ovid:Ars Amatoria:1"
+      ]
+    },
+    {
+      "id": "Ovid:Ars Amatoria:2",
+      "couplets": 369,
+      "documents": [
+        "Ovid:Ars Amatoria:2"
+      ]
+    },
+    {
+      "id": "Ovid:Ars Amatoria:3",
+      "couplets": 405,
+      "documents": [
+        "Ovid:Ars Amatoria:3"
+      ]
+    },
+    {
+      "id": "Ovid:Remedia Amoris:",
+      "couplets": 406,
+      "documents": [
+        "Ovid:Remedia Amoris:whole"
+      ]
+    },
+    {
+      "id": "Ovid:Ibis:",
+      "couplets": 308,
+      "documents": [
+        "Ovid:Ibis:whole"
+      ]
+    },
+    {
+      "id": "Target:VIII",
+      "couplets": 12,
+      "documents": [
+        "Target:VIII"
+      ]
+    },
+    {
+      "id": "Target:IX",
+      "couplets": 12,
+      "documents": [
+        "Target:IX"
+      ]
+    },
+    {
+      "id": "Target:X",
+      "couplets": 13,
+      "documents": [
+        "Target:X"
+      ]
+    },
+    {
+      "id": "Target:XI",
+      "couplets": 10,
+      "documents": [
+        "Target:XI"
+      ]
+    },
+    {
+      "id": "Target:XII",
+      "couplets": 10,
+      "documents": [
+        "Target:XII"
+      ]
+    },
+    {
+      "id": "Target:XIII",
+      "couplets": 5,
+      "documents": [
+        "Target:XIII"
+      ]
+    },
+    {
+      "id": "Target:XIV",
+      "couplets": 4,
+      "documents": [
+        "Target:XIV"
+      ]
+    },
+    {
+      "id": "Target:XV",
+      "couplets": 2,
+      "documents": [
+        "Target:XV"
+      ]
+    },
+    {
+      "id": "Target:XVI",
+      "couplets": 3,
+      "documents": [
+        "Target:XVI"
+      ]
+    },
+    {
+      "id": "Target:XVII",
+      "couplets": 3,
+      "documents": [
+        "Target:XVII"
+      ]
+    },
+    {
+      "id": "Target:XVIII",
+      "couplets": 3,
+      "documents": [
+        "Target:XVIII"
+      ]
+    }
+  ]
+}

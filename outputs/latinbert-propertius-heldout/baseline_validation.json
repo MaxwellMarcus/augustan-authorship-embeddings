@@ -1,0 +1,11 @@
+{
+  "macro_auc": 0.5177737762728294,
+  "stratum_auc": {
+    "hexameter:Horace": 0.5935570987654322,
+    "elegiac:Ovid": 0.6563360881542699,
+    "hexameter:Ovid": 0.3697916666666667,
+    "elegiac:Tibullus": 0.3993055555555556,
+    "hexameter:Virgil": 0.5698784722222222
+  },
+  "comparisons": 600
+}

@@ -1,0 +1,9 @@
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 100, "loss": 3.051913261413574, "seconds": 20.07937491708435, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 200, "loss": 2.9956908226013184, "seconds": 37.960940666962415, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 300, "loss": 3.047756552696228, "seconds": 56.017556792125106, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 400, "loss": 2.967712163925171, "seconds": 75.09789616707712, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 500, "loss": 3.010793089866638, "seconds": 93.31823683297262, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 600, "loss": 3.0866549015045166, "seconds": 111.52938345796429, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 700, "loss": 2.9524919986724854, "seconds": 131.04703579214402, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 800, "loss": 2.869115948677063, "seconds": 149.08331154217012, "mps_driver_GB": 1.264943104}
+{"status": "training", "run": "tibullus_topic_controlled_20261120", "step": 900, "loss": 3.0965068340301514, "seconds": 167.22708308300935, "mps_driver_GB": 1.264943104}

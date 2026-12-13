@@ -1,0 +1,9 @@
+{"status": "training", "run": "ovid_control_20261122", "step": 100, "loss": 2.9797723293304443, "seconds": 18.65966424997896, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 200, "loss": 2.9070606231689453, "seconds": 36.08211045805365, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 300, "loss": 2.9266915321350098, "seconds": 53.06565454113297, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 400, "loss": 2.805076479911804, "seconds": 71.16772675001994, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 500, "loss": 2.8045090436935425, "seconds": 88.29285312490538, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 600, "loss": 2.765297293663025, "seconds": 105.45172079093754, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 700, "loss": 2.6752060651779175, "seconds": 123.40234625013545, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 800, "loss": 2.7836073637008667, "seconds": 140.61963433306664, "mps_driver_GB": 1.269153792}
+{"status": "training", "run": "ovid_control_20261122", "step": 900, "loss": 2.787595748901367, "seconds": 157.72719720797613, "mps_driver_GB": 1.269153792}

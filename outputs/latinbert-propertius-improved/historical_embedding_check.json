@@ -1,0 +1,5 @@
+{
+  "base_max_abs_difference": 0.00036782026290893555,
+  "original_adapter_max_abs_difference": 0.0003878474235534668,
+  "interpretation": "Same original passages and encoders reproduced within fp16 batch-size variation."
+}

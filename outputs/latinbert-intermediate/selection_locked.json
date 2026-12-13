@@ -1,0 +1,9 @@
+{
+  "selected_step": 900,
+  "selected_validation_auc": 0.77003989851045,
+  "highest_validation_auc": 0.7745312900041421,
+  "selection_rule": "Earliest evaluated checkpoint within 0.005 AUC of the highest validation love-elegy AUC; baseline eligible",
+  "adapter_sha256": "375602d1b61ebaff5125d92281a2b62869ae12209545e3edbedf73868e191a1b",
+  "new_test_evaluated": false,
+  "propertius_used_for_selection": false
+}

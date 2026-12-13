@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LatinBERT: diagnosing and improving transfer</title><style>body{font:17px/1.65 system-ui,sans-serif;color:#1b2a35;background:#f5f6f3;margin:0}main{max-width:1120px;margin:40px auto;padding:36px 48px;background:white;border:1px solid #dde3df;border-radius:12px}h1{font-size:36px;line-height:1.2;max-width:850px}h2{font-size:24px;margin-top:42px;color:#184c50}a{color:#096b72}table{border-collapse:collapse;font-size:14px;display:block;overflow:auto;margin:24px 0;width:100%}td,th{padding:10px 12px;border-bottom:1px solid #dde3df;text-align:left}th{background:#eef4f1}img{width:100%;height:auto}pre{white-space:pre-wrap;background:#edf2f1;padding:20px;font-size:13px}code{font-size:.85em}li{margin:8px 0}@media(max-width:700px){main{padding:22px;margin:12px}h1{font-size:29px}}</style><main><h1>A larger, longer LatinBERT authorship experiment</h1>
+<p>The new training improves development performance, but does not consistently improve Propertius verification over unadapted LatinBERT. The revised training still fails the unseen-author test.</p>
+<p><strong>Selected model:</strong> Larger adapter, update 2,500, chosen using love-elegy validation AUC alone. Propertius was excluded from all supervised training and checkpoint/configuration selection. Because its results were inspected in the earlier pilot, this is an <strong>exploratory test</strong>, not a fresh blind validation.</p>
+<h2>What went wrong in the first attempt</h2>
+<ol>
+<li><strong>The training budget was very small.</strong> Only 98,304 parameters (0.088% of the model) were trainable, in the top four layers, for 600 optimizer updates. The learning rate decayed to zero within that short run. Low memory use itself is not evidence of failure; the limited adaptation and training budget were testable concerns.</li>
+<li><strong>The selection score rewarded the wrong successes.</strong> Three of five validation strata were hexameter. Their improvements dominated the headline score. Elegiac validation AUC only rose from about .528 to .541, while the original Propertius AUC fell from .533 to .496.</li>
+<li><strong>The learned representation did not separate the unseen elegist.</strong> In the original adapted test embeddings, Propertius cross-poem similarity averaged .863 within author and .864 to other elegists. This is a lack of author separation; it does not by itself prove which training choice caused it.</li>
+<li><strong>The supervision is narrow.</strong> Only Tibullus and Ovid supply elegiac training labels. Horace and Virgil expand hexameter supervision, but can also offer easier work/genre distinctions. More updates cannot create more independent author styles.</li>
+<li><strong>Two lines are a noisy sample.</strong> A couplet can primarily express a particular topic or rhetorical move. We retain the requested two-line unit rather than silently improving scores by giving the model whole poems.</li>
+</ol>
+<h2>What changed</h2>
+<p>We ran a longer small-adapter control, then two larger alternatives. The larger adapter trains 2,654,208 parameters—27 times the original count—using rank-16 LoRA on query, key, value, attention output, and both feed-forward transformations in all 12 layers. The frozen base remains fp16; adapters and optimizer states use fp32. There is no additional quantization.</p>
+<p>The larger trials process 24 couplets per microbatch, with two microbatches per update. The control uses eight. Every positive comparison crosses poem groups, and negative comparisons use the same meter. Three examples from each of four poems per author increase the larger batches without treating passages within one poem as independent author evidence. Non-function words are randomly masked with probability .25 during training; evaluation uses intact text. This masks approximately 17–19% of all words under the current function-word list (see <code>masking_audit.json</code>). Most content words remain visible. This is a topic-reduction heuristic, not a guarantee that content has disappeared.</p>
+<p>The margin trial asks each positive to exceed a negative by .10 cosine units; satisfied comparisons stop contributing to the loss. It also spends 50% of exposures on Tibullus versus Ovid's <em>Amores</em>, 25% on broader elegy, and 25% on hexameter. This tests a plausible alternative to continually compressing each author into a tight cluster. It changes loss and sampling together, so its outcome cannot isolate their individual effects.</p>
+<p>All trials had a 6,000-update budget. The larger trials could stop after at least 2,500 updates and four development checkpoints without improvement. Each keeps its best validation checkpoint, including the unadapted starting point if necessary. The original and longer controls differ in their learning-rate horizon; this is a test of a longer training regimen, not merely adding identical updates after a zero learning rate.</p>
+<table>
+<thead>
+<tr>
+<th>Trial</th>
+<th style="text-align: right;">Trainable parameters</th>
+<th style="text-align: right;">Microbatch</th>
+<th style="text-align: right;">Updates run</th>
+<th style="text-align: right;">Selected update</th>
+<th style="text-align: right;">Validation AUC</th>
+<th style="text-align: right;">Peak MPS GB</th>
+<th style="text-align: right;">Elapsed minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Longer control</td>
+<td style="text-align: right;">98,304</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">6,000</td>
+<td style="text-align: right;">4,500</td>
+<td style="text-align: right;">0.733</td>
+<td style="text-align: right;">1.18</td>
+<td style="text-align: right;">7.0</td>
+</tr>
+<tr>
+<td>Larger adapter</td>
+<td style="text-align: right;">2,654,208</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">4,398</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">0.778</td>
+<td style="text-align: right;">1.92</td>
+<td style="text-align: right;">45.7</td>
+</tr>
+<tr>
+<td>Margin + elegy focus</td>
+<td style="text-align: right;">2,654,208</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">1,502</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">0.759</td>
+<td style="text-align: right;">1.92</td>
+<td style="text-align: right;">46.1</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Training and memory curves" src="training_curves.png" /></p>
+<p>Run endings: <strong>longer control — step_limit</strong>; <strong>larger adapter — time_limit</strong>; <strong>margin trial — time_limit</strong>. Each trial also had a 45-minute elapsed-time stopping check between updates and a 1 GB minimum-available-system-memory safeguard. The later part of the larger-adapter trial overlapped with the margin trial, so their durations are not additive. Stars mark selected checkpoints. Elapsed times include pauses or periods of slow progress and should not be interpreted as active GPU-compute time. Neither larger trial completed the full 6,000-update budget; the margin trial also ended before its 2,500-update early-stopping eligibility point.</p>
+<p>Memory figures are sampled, per-process MPS driver allocations. They overlap with process resident memory on this unified-memory Mac and must not be added to it. This machine has 18 GiB total; the first new run began with approximately 4.2 GB available. We raised the MPS allocation limit, monitored system availability, and did not allocate unused memory merely to reach a target. A 12 GB footprint is not intrinsically more capable than a smaller adapter.</p>
+<h2>How selection works</h2>
+<p>The primary development measure uses only <strong>Tibullus and Ovid's Amores</strong> from the existing validation split: two Tibullan poems and seven Ovidian poems, up to 24 couplets per poem (197 total). For each query couplet, same-author positives must come from another poem. Negatives share its meter and differ by no more than two words in length; positives meet that same length condition. Candidate poems receive equal total weight within each label. Query scores are averaged by poem and then equally by author.</p>
+<p>This is one embedding model with one cosine similarity, not an ensemble of unrelated tests. AUC measures ranking discrimination, with .5 representing chance; it is not the probability that two poems have the same author. The legacy measure is retained to compare against the first experiment, and the query measure checks a different weighting of the same cosine scores.</p>
+<p>The selection design and trial settings were written to <code>experiment_plan.json</code> before training. The global winner and adapter hash were written to <code>selection_locked.json</code> before any new test embeddings. An evaluation extension, recorded before test access, scores all fixed variants after locking the winner; it does not permit selecting a different model from the test results. This tests whether the objective changes unseen-author transfer differently from development performance. The original adapter scores 0.560 on the new development design; this retrospective reference did not reopen model selection. Only two Tibullus development poems make checkpoint selection uncertain, and trying three variants can overfit this small development set.</p>
+<h2>Test results</h2>
+<p>All entries below use the same 467 test couplets selected in the original experiment, including 367 Propertius couplets from 92 poem groups. Known-author test poems are separate from training and development. Propertius is absent from supervised adaptation; its absence from the base model's pretraining is not established.</p>
+<table>
+<thead>
+<tr>
+<th>Encoder</th>
+<th style="text-align: right;">Known love-elegy query AUC</th>
+<th style="text-align: right;">Propertius: original measure</th>
+<th style="text-align: right;">Propertius: query measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unadapted LatinBERT</td>
+<td style="text-align: right;">0.548</td>
+<td style="text-align: right;">0.533</td>
+<td style="text-align: right;">0.570</td>
+</tr>
+<tr>
+<td>Original 600-update adapter</td>
+<td style="text-align: right;">0.500</td>
+<td style="text-align: right;">0.496</td>
+<td style="text-align: right;">0.507</td>
+</tr>
+<tr>
+<td>Longer control (validation-selected)</td>
+<td style="text-align: right;">0.660</td>
+<td style="text-align: right;">0.525</td>
+<td style="text-align: right;">0.550</td>
+</tr>
+<tr>
+<td>Margin + elegy focus</td>
+<td style="text-align: right;">0.673</td>
+<td style="text-align: right;">0.508</td>
+<td style="text-align: right;">0.524</td>
+</tr>
+<tr>
+<td>Larger adapter <strong>(selected)</strong></td>
+<td style="text-align: right;">0.695</td>
+<td style="text-align: right;">0.471</td>
+<td style="text-align: right;">0.512</td>
+</tr>
+</tbody>
+</table>
+<p>The original measure reproduces the original fixed random comparison design: same-author cross-poem positives and same-meter negatives. The query measure uses all length-matched eligible comparisons in the selected sample, with equal poem weights. Its Propertius negatives are Tibullus and Ovid's <em>Amores</em>, a tighter genre comparison. These measures have different weighting and negative pools and should not be directly subtracted from each other.</p>
+<p>On the Propertius query measure, the selected model's mean change from unadapted LatinBERT is -0.058. A bootstrap resampling the 92 query poems gives a conditional 95% interval of [-0.067, -0.049]. <strong>This holds the reference bank fixed:</strong> passages serve as both queries and references, and reference, training-seed, and historical-label uncertainty are not captured. It is not a full independent-sample confidence interval.</p>
+<p>Propertius query AUC against each negative author separately: selected versus Ovid's <em>Amores</em> <strong>0.486</strong>, and versus Tibullus <strong>0.576</strong>. This reveals whether a combined result is driven by distinguishing just one author.</p>
+<p>Small differences from the previous published scores can occur because this comparison re-embeds all models with the same batch size under fp16. The original saved results remain unchanged in the earlier output directory.</p>
+<p>The selected model scores 1.000 on a fixed sample of training love-elegy passages and 0.778 on development passages, a gap of 0.222. Different poem samples contribute to this gap; it is descriptive evidence about generalization, not a causal estimate of memorization.</p>
+<h2>What these experiments diagnose</h2>
+<p>The larger model achieves <strong>1.000 training AUC</strong>, <strong>0.778 development AUC</strong>, and <strong>0.695 on new love-elegy poems by known authors</strong>, but only <strong>0.471 on the original Propertius measure</strong>. The unadapted baseline scores 0.533 on that same Propertius measure. This pattern supports over-specialization to the training authors. It does not establish how much comes from topic, vocabulary, or authentic but non-transferable style distinctions.</p>
+<p>The ranking of the training variants reverses across tasks: validation favors the larger adapter, then the margin variant, then the longer small adapter; the original Propertius test favors the longer small adapter, then the margin variant, then the larger adapter. Thus even the improved, genre-matched development measure is an inadequate proxy for unseen-author transfer: every development author was represented in training.</p>
+<p>The separate negative-author comparison is especially informative. The selected model is near chance against Ovid's <em>Amores</em> (0.486), while somewhat better against Tibullus (0.576). The margin variant is also at chance against Ovid (0.499). The proposed gentler objective has not solved the transfer problem in this run. Neither improved objective nor extra capacity should be described as a successful Propertius result.</p>
+<p>These outcomes justify changing the supervision and the validation task before further scaling. We need enough securely labeled elegiac authors to reserve a whole author for development while still training on multiple comparable writers, followed by a separate unseen-author test. With only two elegiac training authors, that design is currently impossible within the existing training pool. The margin trial was time-limited, so this result does not rule out every possible margin-based training regimen.</p>
+<h2>What the result permits</h2>
+<p>The new training improves development performance, but does not consistently improve Propertius verification over unadapted LatinBERT. The revised training still fails the unseen-author test. Even a useful improvement would support further validation rather than establish authorship of the disputed poems. The experiment does not establish that an arbitrary new writer will form a coherent cluster, nor that closeness to a named poet proves identity. It cannot infer the writer's sex or identify Sulpicia by name. We have not applied these new adapters to Book III.</p>
+<p>A stronger next validation would rotate the held-out author, using a fully specified training recipe and an untouched evaluation set. The elegiac bottleneck remains: removing another elegist leaves too few same-meter author labels. Additional securely attributed, comparable poetry or a deliberately broader-era training study would address that limitation more directly than memory alone. Replication across training seeds and poem splits is also needed before treating small gains as stable.</p>
+<h2>Relation to established methods</h2>
+<p><a href="https://arxiv.org/abs/2106.09685">LoRA</a> adapts low-rank weight updates while freezing the pretrained model. It allows substantial changes across the encoder without storing gradients and optimizer states for all base parameters. Our use of it is a resource choice, not a claim that it is optimal for Latin authorship.</p>
+<p><a href="https://aclanthology.org/2021.emnlp-main.70/">Learning Universal Authorship Representations</a> shows that authorship representations can transfer across domains, but transfer varies materially with the domains. <a href="https://aclanthology.org/2024.tacl-1.75/">Addressing Topic Leakage in Cross-Topic Evaluation for Authorship Verification</a> documents misleading evaluation caused by topic leakage. These motivate the poem-disjoint split, genre-matched development measure, and caution about transferring from familiar authors to Propertius. Our genre controls do not implement that paper's full topic-sampling method or prove topic invariance.</p>
+<h2>Files and reproduction</h2>
+<ul>
+<li><code>train.py</code>: training engine; <code>experiment_plan.json</code>: fixed comparison plan.</li>
+<li><code>long_control/</code>, <code>larger_adapter/</code>, <code>margin_elegy/</code>: manifests, logs, development histories, best and last adapters.</li>
+<li><code>best_adapter/</code>: single selected encoder adapter; <code>embed.py</code>: reusable two-line inference.</li>
+<li><code>evaluate.py</code>: selection lock, test scoring, conditional poem bootstrap, and verification.</li>
+<li><code>test_results.json</code>, <code>test_embeddings.npz</code>, <code>test_design.json</code>: full scores and reusable embeddings.</li>
+<li><code>verification.json</code>: finite unit vectors, frozen base checks, split separation, and independent inference-path reproduction.</li>
+</ul>
+<p>Use the existing local LatinBERT base model at <code>work/model</code>, revision <code>9059203ef18c6f284ef4524e15e325cfab567472</code>. The base model itself is not duplicated in this output bundle. Run with the existing <code>work/venv/bin/python</code>; <code>requirements.txt</code> records dependency versions. Training refuses to overwrite a completed trial. To retrain, copy the code and inputs into a fresh output directory preserving the workspace structure, or explicitly archive a trial directory first.</p>
+<pre><code class="language-sh">work/venv/bin/python outputs/latinbert-propertius-improved/train.py --trial long_control
+work/venv/bin/python outputs/latinbert-propertius-improved/train.py --trial larger_adapter
+work/venv/bin/python outputs/latinbert-propertius-improved/train.py --trial margin_elegy
+work/venv/bin/python outputs/latinbert-propertius-improved/evaluate.py
+</code></pre>
+<p>The input corpus and source licenses remain in the previously delivered Augustan corpus. No new historical text was downloaded for this experiment.</p></main></html>

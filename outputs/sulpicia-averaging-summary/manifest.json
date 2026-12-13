@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "sulpicia-group-averages/results.json": "7f0a4f28e9c496b0314c795d97a803358f8cd620ba650dd38bd79282d07244c3",
+    "anonymous-elegy-comparison/results.json": "04b411fabfb6f692e9e3afd143ef6ff0196f646f7f0af16332f8310a2e1457ba",
+    "sulpicia-masculine-speaker/results.json": "fdeb46b2c98635bd3c0f49e296cde4018d61566745a0f8131ecb1ad394935e1a",
+    "sulpicia-short-propertius/results.json": "0fc77a7efcf081991bf5fdcf78a3d9384c355c29a8db744b8b88532618dd08c7",
+    "sulpicia-synthetic-short-poems/results.json": "bbdac737ee15ebded9c980ce5d640ce117cdecac639d7cccca58c79b892f036a",
+    "sulpicia-group-averages/inputs.jsonl": "aab8cfb7ab0a64cbf457e56f804a3344e57f352269ff65d8b0d70401f554b134",
+    "sulpicia-group-averages/embeddings.npz": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+    "anonymous-elegy-comparison/centroids.npz": "3ea8f10d02ff9fbce007927ec110e4c3c30689c8325fb9fac397bd5fda21172f",
+    "sulpicia-synthetic-short-poems/inputs.jsonl": "827c1323641419004d2f9a1ef29f497681e380ec15585c85cd222b0af541144a",
+    "sulpicia-synthetic-short-poems/embeddings.npz": "ab727684a28808548e3023cd26503f12102e87cab5c360bbc3eb23134fc0ef32"
+  },
+  "method": "Existing frozen LatinBERT embeddings only; float64 means; no new encoding or training. Tiny archived precision differences < 2e-6 are checked.",
+  "script_sha256": "2d8ad3c708db475df07e96d4142c3200bfd97f9fa5db379ec8aeb41836731cd8"
+}

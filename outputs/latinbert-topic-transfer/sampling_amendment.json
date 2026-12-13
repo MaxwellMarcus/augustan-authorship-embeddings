@@ -1,0 +1,6 @@
+{
+  "reason": "Training-only sampler preflight found version 1 raised same-author content similarity as well as different-author similarity; it did not implement desired topic diversification.",
+  "changes": "Center frozen content vectors by each fold training mean and renormalize. Choose seed-author couplets dissimilar to preceding seed-poem samples; match other-author poems/couplets to each diverse seed. Audit matched negative slots separately.",
+  "timing": "One preliminary control run interrupted and excluded; no topic training or held-out-author scoring occurred. All 18 runs restart under this amendment.",
+  "train_code_sha256": "2949aa479675f7f37322bd6ed444fb1c1ab34b8a099ddde17bf966f2f54602ee"
+}

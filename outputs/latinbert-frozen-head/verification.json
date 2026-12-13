@@ -1,0 +1,54 @@
+{
+  "runs": {
+    "propertius_20261120": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "propertius_20261121": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "propertius_20261122": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "tibullus_20261120": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "tibullus_20261121": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "tibullus_20261122": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "ovid_20261120": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "ovid_20261121": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    },
+    "ovid_20261122": {
+      "independent_forward_max_abs_error": 0.0,
+      "checkpoint_hash_matches_lock": true,
+      "validation_reload_auc_error": 0.0
+    }
+  },
+  "base_scores_reproduce_previous": true,
+  "all_checkpoints_locked_before_test": true,
+  "base_not_loaded_in_any_training_run": true,
+  "finite_unit_vectors": true,
+  "book_III_used": false
+}

@@ -1,0 +1,9 @@
+{
+  "run": "propertius_20261120",
+  "passages": 2177,
+  "public_cli_max_abs_error": 0.0,
+  "tolerance": 1e-05,
+  "fresh_base_model_encoding": true,
+  "batching": "Same global ID order and batch size 24 as original base cache",
+  "note": "An initial 24-passage subset with different float16 padding/batch composition differed by 0.000192; this check controls batch composition."
+}

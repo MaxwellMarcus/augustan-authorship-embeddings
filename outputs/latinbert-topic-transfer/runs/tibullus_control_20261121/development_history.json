@@ -1,0 +1,2534 @@
+[
+  {
+    "step": 0,
+    "training": {
+      "auc": 0.5201647661524147,
+      "author_auc": {
+        "Ovid": 0.4673598703007171,
+        "Propertius": 0.5729696620041123
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.5102297935956792,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.46195998630661017,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.4813616717303243,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.4832304024402008,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.43020504083212396,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.4676724657600312,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.47775655729515937,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.4495412567515433,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.46849983121142,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.4014410325038582,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.4754766770351082,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.508108453538021,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.4775465977044755,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.4631061318479941,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.44631016107253113,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.47696337287808666,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.44385669849537057,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.41078366433060026,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.4324308252433974,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.5183828848379631,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.5191597644193675,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.507978274498457,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.4295669367283952,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.4817454179826457,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.43778633777006193,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.4593905225212193,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.46604569174301,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.4251892465721633,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.48687899909360166,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.4668622809277829,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.4850756016005084,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.5013727737685383,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.4935626748167441,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.4340940875771607,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.4941775475019292,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.4953409830729169,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.4232245551215281,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.1": {
+          "author": "Propertius",
+          "auc": 0.5437651192859524,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.11": {
+          "author": "Propertius",
+          "auc": 0.5920392118308783,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.12": {
+          "author": "Propertius",
+          "auc": 0.5722724212307544,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.13": {
+          "author": "Propertius",
+          "auc": 0.5933701558701557,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.14": {
+          "author": "Propertius",
+          "auc": 0.6220543460126791,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.15": {
+          "author": "Propertius",
+          "auc": 0.5994491515324847,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.16": {
+          "author": "Propertius",
+          "auc": 0.6076890966596847,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.17": {
+          "author": "Propertius",
+          "auc": 0.6249091353258017,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.19": {
+          "author": "Propertius",
+          "auc": 0.5955330330330328,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.20": {
+          "author": "Propertius",
+          "auc": 0.5530863080342245,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.21": {
+          "author": "Propertius",
+          "auc": 0.6207665999332663,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.3": {
+          "author": "Propertius",
+          "auc": 0.5608429113637444,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.6": {
+          "author": "Propertius",
+          "auc": 0.6015010546260544,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.8": {
+          "author": "Propertius",
+          "auc": 0.5453258317841648,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.9": {
+          "author": "Propertius",
+          "auc": 0.5362006351589683,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.1": {
+          "author": "Propertius",
+          "auc": 0.5887593690215814,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.15": {
+          "author": "Propertius",
+          "auc": 0.565727185518852,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.17": {
+          "author": "Propertius",
+          "auc": 0.5764478456101393,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.18": {
+          "author": "Propertius",
+          "auc": 0.5715723163639829,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.19": {
+          "author": "Propertius",
+          "auc": 0.5502220970970969,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.2": {
+          "author": "Propertius",
+          "auc": 0.5472451137596503,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.20": {
+          "author": "Propertius",
+          "auc": 0.5909539090995235,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.21": {
+          "author": "Propertius",
+          "auc": 0.5022008615758614,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.22": {
+          "author": "Propertius",
+          "auc": 0.5928949783116448,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.23": {
+          "author": "Propertius",
+          "auc": 0.5565840228196548,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.25": {
+          "author": "Propertius",
+          "auc": 0.5578346203346202,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.27": {
+          "author": "Propertius",
+          "auc": 0.5975585209054411,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.28": {
+          "author": "Propertius",
+          "auc": 0.54862600695934,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.3": {
+          "author": "Propertius",
+          "auc": 0.5982716347299679,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.30": {
+          "author": "Propertius",
+          "auc": 0.6461297607130938,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.31": {
+          "author": "Propertius",
+          "auc": 0.5782616913131619,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.32": {
+          "author": "Propertius",
+          "auc": 0.5427089954747999,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.33": {
+          "author": "Propertius",
+          "auc": 0.5374809333142664,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.34": {
+          "author": "Propertius",
+          "auc": 0.6080827851661184,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.4": {
+          "author": "Propertius",
+          "auc": 0.5511335712485135,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.5": {
+          "author": "Propertius",
+          "auc": 0.5631583964917297,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.6": {
+          "author": "Propertius",
+          "auc": 0.5692866138365718,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.7": {
+          "author": "Propertius",
+          "auc": 0.5956417727251058,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.8": {
+          "author": "Propertius",
+          "auc": 0.570232383450774,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.9": {
+          "author": "Propertius",
+          "auc": 0.5432843557843555,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.1": {
+          "author": "Propertius",
+          "auc": 0.5802834084084083,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.10": {
+          "author": "Propertius",
+          "auc": 0.5363130988130986,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.12": {
+          "author": "Propertius",
+          "auc": 0.5729836979836979,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.13": {
+          "author": "Propertius",
+          "auc": 0.5448402271318937,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.14": {
+          "author": "Propertius",
+          "auc": 0.5717220196386862,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.17": {
+          "author": "Propertius",
+          "auc": 0.6133877453920555,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.19": {
+          "author": "Propertius",
+          "auc": 0.5708066697650028,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.22": {
+          "author": "Propertius",
+          "auc": 0.5826887155012154,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.23": {
+          "author": "Propertius",
+          "auc": 0.5353100558395696,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.24": {
+          "author": "Propertius",
+          "auc": 0.5699293043043041,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.25": {
+          "author": "Propertius",
+          "auc": 0.5547280911864243,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.3": {
+          "author": "Propertius",
+          "auc": 0.5791200426617091,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.4": {
+          "author": "Propertius",
+          "auc": 0.5960551325134658,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.5": {
+          "author": "Propertius",
+          "auc": 0.5763449461366126,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.7": {
+          "author": "Propertius",
+          "auc": 0.5759978728728726,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.8": {
+          "author": "Propertius",
+          "auc": 0.5586672982506315,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.1": {
+          "author": "Propertius",
+          "auc": 0.5211409325992656,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.11": {
+          "author": "Propertius",
+          "auc": 0.5693811370894704,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.2": {
+          "author": "Propertius",
+          "auc": 0.552083223599028,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.3": {
+          "author": "Propertius",
+          "auc": 0.5658299668716332,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.4": {
+          "author": "Propertius",
+          "auc": 0.5912951642118307,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.6": {
+          "author": "Propertius",
+          "auc": 0.5663362674430381,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.7": {
+          "author": "Propertius",
+          "auc": 0.6017711473874666,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.8": {
+          "author": "Propertius",
+          "auc": 0.5639374493541158,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.5076825373700373,
+      "author_auc": {
+        "Ovid": 0.5001570767195769,
+        "Propertius": 0.5152079980204979
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.5760788690476192,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.45211226851851866,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.4763558201058202,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.5697172619047619,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.521763392857143,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.44099289021164034,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.46407903439153453,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.22": {
+          "author": "Propertius",
+          "auc": 0.5053939116439116,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.5": {
+          "author": "Propertius",
+          "auc": 0.557234432234432,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.11": {
+          "author": "Propertius",
+          "auc": 0.5568274318274317,
+          "queries": 3
+        },
+        "Propertius:Elegies:2.12": {
+          "author": "Propertius",
+          "auc": 0.5080306267806267,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.13": {
+          "author": "Propertius",
+          "auc": 0.5250686813186811,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.16": {
+          "author": "Propertius",
+          "auc": 0.4534493284493284,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.24": {
+          "author": "Propertius",
+          "auc": 0.48836233211233204,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.15": {
+          "author": "Propertius",
+          "auc": 0.5118856837606836,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.18": {
+          "author": "Propertius",
+          "auc": 0.5554601648351647,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.20": {
+          "author": "Propertius",
+          "auc": 0.4758089133089132,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.21": {
+          "author": "Propertius",
+          "auc": 0.5175900488400487,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.6": {
+          "author": "Propertius",
+          "auc": 0.5302388583638582,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.9": {
+          "author": "Propertius",
+          "auc": 0.5074722730972729,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.5": {
+          "author": "Propertius",
+          "auc": 0.5200892857142856,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 300,
+    "training": {
+      "auc": 0.5711842238004344,
+      "author_auc": {
+        "Ovid": 0.5735869751569344,
+        "Propertius": 0.5687814724439345
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.6565830560378088,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.5513539604808845,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.5827636718750002,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.541521990740741,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.47150481967004115,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.5044563199266978,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.6237702381427418,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.6436262719425155,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.5333033432195218,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.5446551287615743,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.5114052854938274,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.6894098662205093,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.5274801372010032,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.6124079198013119,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.5411595474054786,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.656343436535494,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.5453626844618057,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.49271329124244767,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.47415565941885823,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.675609447337963,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.6386741355613428,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.6372552565586421,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.5176203221450619,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.6443442747567486,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.5356015805844909,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.4462754991319446,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.5221118531882653,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.6571637686587898,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.5160928169052184,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.47742019861994317,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.6310798372028016,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.631665207646736,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.6173706054687501,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.5459029586226853,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.640854823736497,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.6210368592062117,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.5626620068962194,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.1": {
+          "author": "Propertius",
+          "auc": 0.5722322024405355,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.11": {
+          "author": "Propertius",
+          "auc": 0.669587742504409,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.12": {
+          "author": "Propertius",
+          "auc": 0.6179177689594355,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.13": {
+          "author": "Propertius",
+          "auc": 0.610137667429334,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.14": {
+          "author": "Propertius",
+          "auc": 0.719619917536584,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.15": {
+          "author": "Propertius",
+          "auc": 0.6051888942513941,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.16": {
+          "author": "Propertius",
+          "auc": 0.5862471803035527,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.17": {
+          "author": "Propertius",
+          "auc": 0.6710713689880352,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.19": {
+          "author": "Propertius",
+          "auc": 0.679158324991658,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.20": {
+          "author": "Propertius",
+          "auc": 0.5539252639296041,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.21": {
+          "author": "Propertius",
+          "auc": 0.6477191477191474,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.3": {
+          "author": "Propertius",
+          "auc": 0.5579785638813414,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.6": {
+          "author": "Propertius",
+          "auc": 0.7049065434482098,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.8": {
+          "author": "Propertius",
+          "auc": 0.5811019352686018,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.9": {
+          "author": "Propertius",
+          "auc": 0.4294979503312835,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.1": {
+          "author": "Propertius",
+          "auc": 0.6497093766310719,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.15": {
+          "author": "Propertius",
+          "auc": 0.6366880273130271,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.17": {
+          "author": "Propertius",
+          "auc": 0.5571979652673678,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.18": {
+          "author": "Propertius",
+          "auc": 0.5721897492730824,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.19": {
+          "author": "Propertius",
+          "auc": 0.5182801849468512,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.2": {
+          "author": "Propertius",
+          "auc": 0.4314813967979112,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.20": {
+          "author": "Propertius",
+          "auc": 0.6245546182530812,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.21": {
+          "author": "Propertius",
+          "auc": 0.5845890533390531,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.22": {
+          "author": "Propertius",
+          "auc": 0.5374777679465178,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.23": {
+          "author": "Propertius",
+          "auc": 0.5142018674705453,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.25": {
+          "author": "Propertius",
+          "auc": 0.6618106201439532,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.27": {
+          "author": "Propertius",
+          "auc": 0.5781716678455807,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.28": {
+          "author": "Propertius",
+          "auc": 0.4205038371705036,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.3": {
+          "author": "Propertius",
+          "auc": 0.6073007531340862,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.30": {
+          "author": "Propertius",
+          "auc": 0.7172127484627482,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.31": {
+          "author": "Propertius",
+          "auc": 0.5648909588860569,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.32": {
+          "author": "Propertius",
+          "auc": 0.596462239781205,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.33": {
+          "author": "Propertius",
+          "auc": 0.4458967896467893,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.34": {
+          "author": "Propertius",
+          "auc": 0.7075788586205252,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.4": {
+          "author": "Propertius",
+          "auc": 0.5320454733170248,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.5": {
+          "author": "Propertius",
+          "auc": 0.5639918192001523,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.6": {
+          "author": "Propertius",
+          "auc": 0.6053827324690588,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.7": {
+          "author": "Propertius",
+          "auc": 0.6526623349540014,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.8": {
+          "author": "Propertius",
+          "auc": 0.4729646028137405,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.9": {
+          "author": "Propertius",
+          "auc": 0.5573333750417082,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.1": {
+          "author": "Propertius",
+          "auc": 0.6018928154344819,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.10": {
+          "author": "Propertius",
+          "auc": 0.587330634205634,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.12": {
+          "author": "Propertius",
+          "auc": 0.5444804923971589,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.13": {
+          "author": "Propertius",
+          "auc": 0.5103339947089947,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.14": {
+          "author": "Propertius",
+          "auc": 0.6578460901377565,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.17": {
+          "author": "Propertius",
+          "auc": 0.6655275031711811,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.19": {
+          "author": "Propertius",
+          "auc": 0.5498869405119402,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.22": {
+          "author": "Propertius",
+          "auc": 0.5007179798846464,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.23": {
+          "author": "Propertius",
+          "auc": 0.4958707560487073,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.24": {
+          "author": "Propertius",
+          "auc": 0.5536630380380378,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.25": {
+          "author": "Propertius",
+          "auc": 0.4940647492730824,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.3": {
+          "author": "Propertius",
+          "auc": 0.5982679107679105,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.4": {
+          "author": "Propertius",
+          "auc": 0.4873616175699508,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.5": {
+          "author": "Propertius",
+          "auc": 0.64017589017589,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.7": {
+          "author": "Propertius",
+          "auc": 0.5013503086419752,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.8": {
+          "author": "Propertius",
+          "auc": 0.6083352697936029,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.1": {
+          "author": "Propertius",
+          "auc": 0.40062979646312963,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.11": {
+          "author": "Propertius",
+          "auc": 0.4950177111635443,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.2": {
+          "author": "Propertius",
+          "auc": 0.4584038014354104,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.3": {
+          "author": "Propertius",
+          "auc": 0.4304252168835499,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.4": {
+          "author": "Propertius",
+          "auc": 0.5610901079651077,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.6": {
+          "author": "Propertius",
+          "auc": 0.6147932499712012,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.7": {
+          "author": "Propertius",
+          "auc": 0.5622772108666205,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.8": {
+          "author": "Propertius",
+          "auc": 0.3654018601935267,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.5660238089181542,
+      "author_auc": {
+        "Ovid": 0.5961116622574957,
+        "Propertius": 0.5359359555788126
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.6782200727513228,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.4501488095238097,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.5924479166666667,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.6221726190476191,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.5611359126984128,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.6223751653439156,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.6462811397707232,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.22": {
+          "author": "Propertius",
+          "auc": 0.59898088023088,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.5": {
+          "author": "Propertius",
+          "auc": 0.5701312576312575,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.11": {
+          "author": "Propertius",
+          "auc": 0.7251729751729751,
+          "queries": 3
+        },
+        "Propertius:Elegies:2.12": {
+          "author": "Propertius",
+          "auc": 0.5809638278388277,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.13": {
+          "author": "Propertius",
+          "auc": 0.5672504578754577,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.16": {
+          "author": "Propertius",
+          "auc": 0.5024674399674399,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.24": {
+          "author": "Propertius",
+          "auc": 0.33467169404669395,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.15": {
+          "author": "Propertius",
+          "auc": 0.6011332417582417,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.18": {
+          "author": "Propertius",
+          "auc": 0.3814191595441594,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.20": {
+          "author": "Propertius",
+          "auc": 0.4750076312576312,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.21": {
+          "author": "Propertius",
+          "auc": 0.5163118131868131,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.6": {
+          "author": "Propertius",
+          "auc": 0.49343711843711835,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.9": {
+          "author": "Propertius",
+          "auc": 0.5402676027676027,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.5": {
+          "author": "Propertius",
+          "auc": 0.6158882783882783,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 600,
+    "training": {
+      "auc": 0.6147200054565142,
+      "author_auc": {
+        "Ovid": 0.6253227902827493,
+        "Propertius": 0.6041172206302791
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.7680196879822532,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.5770117485378811,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.673383547935957,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.6030454282407409,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.506355893888791,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.5725911458333335,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.6755264274970012,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.6252750349633489,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.5855388876832563,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.5611783251350311,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.5679268542631174,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.70848772879069,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.5712242597415125,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.6249645845389662,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.5747921790605712,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.7024671766493058,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.586215549045139,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.5713492802781377,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.5493247106375942,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.7354856891396605,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.7515560197241513,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.651230800298997,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.6161581910686729,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.7515068493220667,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.5992608717930171,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.46373758198302484,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.5346746099471648,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.7302230935106805,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.609589158981676,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.5122384733465384,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.6252903480314267,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.7269169738986649,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.6889030550733025,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.5681287977430557,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.7356175552179786,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.6010666835455248,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.6306800371334879,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.1": {
+          "author": "Propertius",
+          "auc": 0.5469427761094426,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.11": {
+          "author": "Propertius",
+          "auc": 0.7690048679632011,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.12": {
+          "author": "Propertius",
+          "auc": 0.7197986677153343,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.13": {
+          "author": "Propertius",
+          "auc": 0.731670658753992,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.14": {
+          "author": "Propertius",
+          "auc": 0.7890032890032888,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.15": {
+          "author": "Propertius",
+          "auc": 0.6761813897230562,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.16": {
+          "author": "Propertius",
+          "auc": 0.6751905091365875,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.17": {
+          "author": "Propertius",
+          "auc": 0.7596607023690354,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.19": {
+          "author": "Propertius",
+          "auc": 0.7636647063730395,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.20": {
+          "author": "Propertius",
+          "auc": 0.586135319967785,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.21": {
+          "author": "Propertius",
+          "auc": 0.7287078745412077,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.3": {
+          "author": "Propertius",
+          "auc": 0.5483878285527588,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.6": {
+          "author": "Propertius",
+          "auc": 0.7894844249010915,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.8": {
+          "author": "Propertius",
+          "auc": 0.6041026145192809,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.9": {
+          "author": "Propertius",
+          "auc": 0.4526617391200723,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.1": {
+          "author": "Propertius",
+          "auc": 0.6927309082481494,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.15": {
+          "author": "Propertius",
+          "auc": 0.6239386708136707,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.17": {
+          "author": "Propertius",
+          "auc": 0.6014535851336199,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.18": {
+          "author": "Propertius",
+          "auc": 0.6183318735402067,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.19": {
+          "author": "Propertius",
+          "auc": 0.5638100898517563,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.2": {
+          "author": "Propertius",
+          "auc": 0.4423591299330817,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.20": {
+          "author": "Propertius",
+          "auc": 0.7273758767386951,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.21": {
+          "author": "Propertius",
+          "auc": 0.6194542757042756,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.22": {
+          "author": "Propertius",
+          "auc": 0.46896692078983737,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.23": {
+          "author": "Propertius",
+          "auc": 0.5418763222283336,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.25": {
+          "author": "Propertius",
+          "auc": 0.7043993398160062,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.27": {
+          "author": "Propertius",
+          "auc": 0.6325680125498965,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.28": {
+          "author": "Propertius",
+          "auc": 0.3651836360169692,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.3": {
+          "author": "Propertius",
+          "auc": 0.716190148481815,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.30": {
+          "author": "Propertius",
+          "auc": 0.7715066256732921,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.31": {
+          "author": "Propertius",
+          "auc": 0.5868487973267383,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.32": {
+          "author": "Propertius",
+          "auc": 0.6770981007690775,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.33": {
+          "author": "Propertius",
+          "auc": 0.48959599480432786,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.34": {
+          "author": "Propertius",
+          "auc": 0.7640058212974878,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.4": {
+          "author": "Propertius",
+          "auc": 0.559293458539148,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.5": {
+          "author": "Propertius",
+          "auc": 0.5865687115687115,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.6": {
+          "author": "Propertius",
+          "auc": 0.6717963063972999,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.7": {
+          "author": "Propertius",
+          "auc": 0.7251716001716,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.8": {
+          "author": "Propertius",
+          "auc": 0.5057131858496798,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.9": {
+          "author": "Propertius",
+          "auc": 0.5023766325849658,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.1": {
+          "author": "Propertius",
+          "auc": 0.6808646444063109,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.10": {
+          "author": "Propertius",
+          "auc": 0.6899302576385908,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.12": {
+          "author": "Propertius",
+          "auc": 0.5829609371276037,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.13": {
+          "author": "Propertius",
+          "auc": 0.5114668239668239,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.14": {
+          "author": "Propertius",
+          "auc": 0.7486444778111443,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.17": {
+          "author": "Propertius",
+          "auc": 0.7070076635450195,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.19": {
+          "author": "Propertius",
+          "auc": 0.5509884884884882,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.22": {
+          "author": "Propertius",
+          "auc": 0.5074240907574239,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.23": {
+          "author": "Propertius",
+          "auc": 0.5287572232450704,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.24": {
+          "author": "Propertius",
+          "auc": 0.5887457397874063,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.25": {
+          "author": "Propertius",
+          "auc": 0.5065698138614804,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.3": {
+          "author": "Propertius",
+          "auc": 0.6897403355736685,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.4": {
+          "author": "Propertius",
+          "auc": 0.5164777873111205,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.5": {
+          "author": "Propertius",
+          "auc": 0.6730346417846416,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.7": {
+          "author": "Propertius",
+          "auc": 0.44773791648791633,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.8": {
+          "author": "Propertius",
+          "auc": 0.6466786727203391,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.1": {
+          "author": "Propertius",
+          "auc": 0.3272446553696552,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.11": {
+          "author": "Propertius",
+          "auc": 0.5004222972972971,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.2": {
+          "author": "Propertius",
+          "auc": 0.4207892374199843,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.3": {
+          "author": "Propertius",
+          "auc": 0.4149499201582532,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.4": {
+          "author": "Propertius",
+          "auc": 0.5610711157586156,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.6": {
+          "author": "Propertius",
+          "auc": 0.6115368872096301,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.7": {
+          "author": "Propertius",
+          "auc": 0.5699431760629676,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.8": {
+          "author": "Propertius",
+          "auc": 0.38130392297058946,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.5961598703600193,
+      "author_auc": {
+        "Ovid": 0.6326497149785842,
+        "Propertius": 0.5596700257414542
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.7095114087301588,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.49462632275132296,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.6732390873015874,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.7314856150793653,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.5870535714285716,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.6400669642857144,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.5925650352733687,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.22": {
+          "author": "Propertius",
+          "auc": 0.6055229492729491,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.5": {
+          "author": "Propertius",
+          "auc": 0.6271558302808302,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.11": {
+          "author": "Propertius",
+          "auc": 0.7294719169719168,
+          "queries": 3
+        },
+        "Propertius:Elegies:2.12": {
+          "author": "Propertius",
+          "auc": 0.5621629527879528,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.13": {
+          "author": "Propertius",
+          "auc": 0.6363324175824174,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.16": {
+          "author": "Propertius",
+          "auc": 0.5309129527879528,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.24": {
+          "author": "Propertius",
+          "auc": 0.4232601888851887,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.15": {
+          "author": "Propertius",
+          "auc": 0.5766941391941391,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.18": {
+          "author": "Propertius",
+          "auc": 0.3982333638583637,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.20": {
+          "author": "Propertius",
+          "auc": 0.5129286223036221,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.21": {
+          "author": "Propertius",
+          "auc": 0.563568376068376,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.6": {
+          "author": "Propertius",
+          "auc": 0.49816849816849806,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.9": {
+          "author": "Propertius",
+          "auc": 0.6012795075295074,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.5": {
+          "author": "Propertius",
+          "auc": 0.5696886446886447,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  },
+  {
+    "step": 900,
+    "training": {
+      "auc": 0.6390119319453831,
+      "author_auc": {
+        "Ovid": 0.6510689991155164,
+        "Propertius": 0.6269548647752496
+      },
+      "poems": {
+        "Ovid:Amores:1.": {
+          "author": "Ovid",
+          "auc": 0.790819709683642,
+          "queries": 2
+        },
+        "Ovid:Amores:1.1": {
+          "author": "Ovid",
+          "auc": 0.5983581244737006,
+          "queries": 4
+        },
+        "Ovid:Amores:1.11": {
+          "author": "Ovid",
+          "auc": 0.7485539942611884,
+          "queries": 4
+        },
+        "Ovid:Amores:1.12": {
+          "author": "Ovid",
+          "auc": 0.6173284083236885,
+          "queries": 4
+        },
+        "Ovid:Amores:1.15": {
+          "author": "Ovid",
+          "auc": 0.5495582735421247,
+          "queries": 4
+        },
+        "Ovid:Amores:1.3": {
+          "author": "Ovid",
+          "auc": 0.5734501591435188,
+          "queries": 4
+        },
+        "Ovid:Amores:1.4": {
+          "author": "Ovid",
+          "auc": 0.7029972458908917,
+          "queries": 4
+        },
+        "Ovid:Amores:1.5": {
+          "author": "Ovid",
+          "auc": 0.5877218364197533,
+          "queries": 4
+        },
+        "Ovid:Amores:1.6": {
+          "author": "Ovid",
+          "auc": 0.6109468436535496,
+          "queries": 4
+        },
+        "Ovid:Amores:1.7": {
+          "author": "Ovid",
+          "auc": 0.5703027042341823,
+          "queries": 4
+        },
+        "Ovid:Amores:1.8": {
+          "author": "Ovid",
+          "auc": 0.587009006076389,
+          "queries": 4
+        },
+        "Ovid:Amores:1.9": {
+          "author": "Ovid",
+          "auc": 0.7032543870489862,
+          "queries": 4
+        },
+        "Ovid:Amores:2.1": {
+          "author": "Ovid",
+          "auc": 0.6331131546585649,
+          "queries": 4
+        },
+        "Ovid:Amores:2.10": {
+          "author": "Ovid",
+          "auc": 0.6339088722511576,
+          "queries": 4
+        },
+        "Ovid:Amores:2.11": {
+          "author": "Ovid",
+          "auc": 0.6151635440779324,
+          "queries": 4
+        },
+        "Ovid:Amores:2.13": {
+          "author": "Ovid",
+          "auc": 0.7407445083429786,
+          "queries": 4
+        },
+        "Ovid:Amores:2.15": {
+          "author": "Ovid",
+          "auc": 0.6374865873360341,
+          "queries": 4
+        },
+        "Ovid:Amores:2.16": {
+          "author": "Ovid",
+          "auc": 0.6253710513485106,
+          "queries": 4
+        },
+        "Ovid:Amores:2.17": {
+          "author": "Ovid",
+          "auc": 0.6097883238955436,
+          "queries": 4
+        },
+        "Ovid:Amores:2.2": {
+          "author": "Ovid",
+          "auc": 0.756737979841821,
+          "queries": 4
+        },
+        "Ovid:Amores:2.3": {
+          "author": "Ovid",
+          "auc": 0.7882245852623457,
+          "queries": 4
+        },
+        "Ovid:Amores:2.4": {
+          "author": "Ovid",
+          "auc": 0.6617115162037037,
+          "queries": 4
+        },
+        "Ovid:Amores:2.6": {
+          "author": "Ovid",
+          "auc": 0.6639411832079476,
+          "queries": 4
+        },
+        "Ovid:Amores:2.7": {
+          "author": "Ovid",
+          "auc": 0.782416577368108,
+          "queries": 4
+        },
+        "Ovid:Amores:2.8": {
+          "author": "Ovid",
+          "auc": 0.6414900414737655,
+          "queries": 4
+        },
+        "Ovid:Amores:3.1": {
+          "author": "Ovid",
+          "auc": 0.4560185185185186,
+          "queries": 4
+        },
+        "Ovid:Amores:3.10": {
+          "author": "Ovid",
+          "auc": 0.5376602623048102,
+          "queries": 4
+        },
+        "Ovid:Amores:3.12": {
+          "author": "Ovid",
+          "auc": 0.7670458369205848,
+          "queries": 4
+        },
+        "Ovid:Amores:3.14": {
+          "author": "Ovid",
+          "auc": 0.6136023326508381,
+          "queries": 4
+        },
+        "Ovid:Amores:3.15": {
+          "author": "Ovid",
+          "auc": 0.5532617274322498,
+          "queries": 4
+        },
+        "Ovid:Amores:3.2": {
+          "author": "Ovid",
+          "auc": 0.6078110108392514,
+          "queries": 4
+        },
+        "Ovid:Amores:3.3": {
+          "author": "Ovid",
+          "auc": 0.750015300296545,
+          "queries": 4
+        },
+        "Ovid:Amores:3.4": {
+          "author": "Ovid",
+          "auc": 0.7193558304398149,
+          "queries": 4
+        },
+        "Ovid:Amores:3.6": {
+          "author": "Ovid",
+          "auc": 0.5928389937789353,
+          "queries": 4
+        },
+        "Ovid:Amores:3.7": {
+          "author": "Ovid",
+          "auc": 0.7839310257523149,
+          "queries": 4
+        },
+        "Ovid:Amores:3.8": {
+          "author": "Ovid",
+          "auc": 0.6108594352816359,
+          "queries": 4
+        },
+        "Ovid:Amores:3.9": {
+          "author": "Ovid",
+          "auc": 0.6667540750385803,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.1": {
+          "author": "Propertius",
+          "auc": 0.5576208649125315,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.11": {
+          "author": "Propertius",
+          "auc": 0.7877490585823916,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.12": {
+          "author": "Propertius",
+          "auc": 0.7506420110586778,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.13": {
+          "author": "Propertius",
+          "auc": 0.7749982124982123,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.14": {
+          "author": "Propertius",
+          "auc": 0.8127517398350731,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.15": {
+          "author": "Propertius",
+          "auc": 0.7178972126888792,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.16": {
+          "author": "Propertius",
+          "auc": 0.6990169003036649,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.17": {
+          "author": "Propertius",
+          "auc": 0.7924017767767766,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.19": {
+          "author": "Propertius",
+          "auc": 0.8072521926688592,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.20": {
+          "author": "Propertius",
+          "auc": 0.608510783228665,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.21": {
+          "author": "Propertius",
+          "auc": 0.750011916678583,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.3": {
+          "author": "Propertius",
+          "auc": 0.5655168840715714,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.6": {
+          "author": "Propertius",
+          "auc": 0.8228116509366508,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.8": {
+          "author": "Propertius",
+          "auc": 0.6373315279565278,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.9": {
+          "author": "Propertius",
+          "auc": 0.4537312610229276,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.1": {
+          "author": "Propertius",
+          "auc": 0.7497576366110847,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.15": {
+          "author": "Propertius",
+          "auc": 0.5829654058820724,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.17": {
+          "author": "Propertius",
+          "auc": 0.6584246798202319,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.18": {
+          "author": "Propertius",
+          "auc": 0.6488981541064871,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.19": {
+          "author": "Propertius",
+          "auc": 0.5961229086229084,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.2": {
+          "author": "Propertius",
+          "auc": 0.42937906825034927,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.20": {
+          "author": "Propertius",
+          "auc": 0.7804525588446127,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.21": {
+          "author": "Propertius",
+          "auc": 0.6101488393155057,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.22": {
+          "author": "Propertius",
+          "auc": 0.5005003143023976,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.23": {
+          "author": "Propertius",
+          "auc": 0.5912308902610625,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.25": {
+          "author": "Propertius",
+          "auc": 0.7226057903141234,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.27": {
+          "author": "Propertius",
+          "auc": 0.7410447306280639,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.28": {
+          "author": "Propertius",
+          "auc": 0.36302671719338375,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.3": {
+          "author": "Propertius",
+          "auc": 0.7048283402450067,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.30": {
+          "author": "Propertius",
+          "auc": 0.7977121466704798,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.31": {
+          "author": "Propertius",
+          "auc": 0.5888967135903409,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.32": {
+          "author": "Propertius",
+          "auc": 0.7142247883986387,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.33": {
+          "author": "Propertius",
+          "auc": 0.49114218385051694,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.34": {
+          "author": "Propertius",
+          "auc": 0.7923220839887505,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.4": {
+          "author": "Propertius",
+          "auc": 0.5822376759876758,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.5": {
+          "author": "Propertius",
+          "auc": 0.6395368582868581,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.6": {
+          "author": "Propertius",
+          "auc": 0.6986310275956468,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.7": {
+          "author": "Propertius",
+          "auc": 0.7537470506220504,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.8": {
+          "author": "Propertius",
+          "auc": 0.5356390406677762,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.9": {
+          "author": "Propertius",
+          "auc": 0.5114876781543447,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.1": {
+          "author": "Propertius",
+          "auc": 0.6963853734687067,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.10": {
+          "author": "Propertius",
+          "auc": 0.7075863065446398,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.12": {
+          "author": "Propertius",
+          "auc": 0.6172578828828827,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.13": {
+          "author": "Propertius",
+          "auc": 0.5029121383288049,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.14": {
+          "author": "Propertius",
+          "auc": 0.7595631345631344,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.17": {
+          "author": "Propertius",
+          "auc": 0.7242001807375369,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.19": {
+          "author": "Propertius",
+          "auc": 0.5602969040469038,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.22": {
+          "author": "Propertius",
+          "auc": 0.5046594213260879,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.23": {
+          "author": "Propertius",
+          "auc": 0.563979598398001,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.24": {
+          "author": "Propertius",
+          "auc": 0.6233219826969825,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.25": {
+          "author": "Propertius",
+          "auc": 0.5474291255541255,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.3": {
+          "author": "Propertius",
+          "auc": 0.7292951433576431,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.4": {
+          "author": "Propertius",
+          "auc": 0.4729752073502072,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.5": {
+          "author": "Propertius",
+          "auc": 0.7198530375613706,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.7": {
+          "author": "Propertius",
+          "auc": 0.5033240085323417,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.8": {
+          "author": "Propertius",
+          "auc": 0.6883580008580006,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.1": {
+          "author": "Propertius",
+          "auc": 0.3152505183755183,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.11": {
+          "author": "Propertius",
+          "auc": 0.49169891617808276,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.2": {
+          "author": "Propertius",
+          "auc": 0.40542816009770016,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.3": {
+          "author": "Propertius",
+          "auc": 0.4482242659325991,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.4": {
+          "author": "Propertius",
+          "auc": 0.592517368559035,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.6": {
+          "author": "Propertius",
+          "auc": 0.5917347096600567,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.7": {
+          "author": "Propertius",
+          "auc": 0.6140666646309005,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.8": {
+          "author": "Propertius",
+          "auc": 0.4215860205443538,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    },
+    "validation": {
+      "auc": 0.5951953249572297,
+      "author_auc": {
+        "Ovid": 0.6231981449987404,
+        "Propertius": 0.567192504915719
+      },
+      "poems": {
+        "Ovid:Amores:1.10": {
+          "author": "Ovid",
+          "auc": 0.6968212632275134,
+          "queries": 4
+        },
+        "Ovid:Amores:1.13": {
+          "author": "Ovid",
+          "auc": 0.5077711640211642,
+          "queries": 4
+        },
+        "Ovid:Amores:1.14": {
+          "author": "Ovid",
+          "auc": 0.6508763227513229,
+          "queries": 4
+        },
+        "Ovid:Amores:2.12": {
+          "author": "Ovid",
+          "auc": 0.6895957341269843,
+          "queries": 4
+        },
+        "Ovid:Amores:2.14": {
+          "author": "Ovid",
+          "auc": 0.609747023809524,
+          "queries": 4
+        },
+        "Ovid:Amores:3.11": {
+          "author": "Ovid",
+          "auc": 0.6377314814814816,
+          "queries": 4
+        },
+        "Ovid:Amores:3.13": {
+          "author": "Ovid",
+          "auc": 0.5698440255731924,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.22": {
+          "author": "Propertius",
+          "auc": 0.6477376789876789,
+          "queries": 4
+        },
+        "Propertius:Elegies:1.5": {
+          "author": "Propertius",
+          "auc": 0.6135340354090353,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.11": {
+          "author": "Propertius",
+          "auc": 0.7445818070818069,
+          "queries": 3
+        },
+        "Propertius:Elegies:2.12": {
+          "author": "Propertius",
+          "auc": 0.5788665038665037,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.13": {
+          "author": "Propertius",
+          "auc": 0.6431433150183149,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.16": {
+          "author": "Propertius",
+          "auc": 0.6013303825803825,
+          "queries": 4
+        },
+        "Propertius:Elegies:2.24": {
+          "author": "Propertius",
+          "auc": 0.4139789608539607,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.15": {
+          "author": "Propertius",
+          "auc": 0.5821314102564101,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.18": {
+          "author": "Propertius",
+          "auc": 0.40127696377696365,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.20": {
+          "author": "Propertius",
+          "auc": 0.5072687728937728,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.21": {
+          "author": "Propertius",
+          "auc": 0.5697115384615383,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.6": {
+          "author": "Propertius",
+          "auc": 0.44722985347985333,
+          "queries": 4
+        },
+        "Propertius:Elegies:3.9": {
+          "author": "Propertius",
+          "auc": 0.6317536630036629,
+          "queries": 4
+        },
+        "Propertius:Elegies:4.5": {
+          "author": "Propertius",
+          "auc": 0.5581501831501832,
+          "queries": 4
+        }
+      },
+      "skipped_queries": 0
+    }
+  }
+]

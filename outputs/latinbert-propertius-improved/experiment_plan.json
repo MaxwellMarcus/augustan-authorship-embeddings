@@ -1,0 +1,54 @@
+{
+  "purpose": "Diagnose duration/capacity and improve one LatinBERT author embedding model with Propertius excluded from training and selection.",
+  "status": "Fixed before new training",
+  "trials": [
+    {
+      "name": "long_control",
+      "max_steps": 6000,
+      "capacity": "Original rank-8 query/value LoRA in final four layers",
+      "loss": "Original SupCon",
+      "microbatch": 8,
+      "meter_mix": "50% elegy, 50% hexameter",
+      "lr": 0.0002
+    },
+    {
+      "name": "larger_adapter",
+      "max_steps": 6000,
+      "capacity": "Rank-16 LoRA on all six linear transformations in all 12 encoder layers",
+      "loss": "SupCon, same-poem comparisons excluded",
+      "microbatch": 24,
+      "meter_mix": "50% elegy, 50% hexameter",
+      "lr": 0.0001
+    },
+    {
+      "name": "margin_elegy",
+      "max_steps": 6000,
+      "capacity": "Same larger adapter",
+      "loss": "Mean cosine triplet hinge margin 0.10, positives always cross-poem",
+      "microbatch": 24,
+      "meter_mix": "50% Amores/Tibullus love elegy, 25% all elegy, 25% hexameter",
+      "lr": 0.0001
+    }
+  ],
+  "shared": {
+    "seed": 20261118,
+    "accumulation": 2,
+    "base": "Frozen fp16 LatinBERT; fp32 adapters and optimizer",
+    "input": "Two lines, word-balanced pooling, 768-dimensional L2-normalized embeddings",
+    "content_mask_probability": 0.25,
+    "optimizer": "AdamW, weight decay .01, gradient clip 1",
+    "schedule": "Linear warmup then cosine decay",
+    "early_stop": "Larger trials only: after >=2500 updates and four checkpoints without selection improvement",
+    "memory": "65% MPS recommended maximum cap, stop if OS available memory <1GB; record actual usage"
+  },
+  "selection": "Single primary metric: cross-poem, same-meter, length-matched query AUC for validation Tibullus and Ovid Amores. Candidate poems, anchor poems, authors weighted equally. Baseline eligible; select highest development AUC, earliest checkpoint wins exact ties. No test access before global selection lock.",
+  "test": "After selection: selected model and longer control evaluated with original fixed comparisons and additional query-balanced evaluation. Report Propertius only as exploratory after prior test inspection; no checkpoint/config changes based on those scores.",
+  "limits": [
+    "Only two elegiac training authors",
+    "Only two Tibullus validation poems; checkpoint selection noisy",
+    "No new unseen author or external corpus added",
+    "Base pretraining may contain Propertius",
+    "Capacity trial also changes batch size and learning rate, so it is not a pure rank ablation",
+    "Margin trial changes both loss and genre sampling; cannot attribute change to either alone"
+  ]
+}

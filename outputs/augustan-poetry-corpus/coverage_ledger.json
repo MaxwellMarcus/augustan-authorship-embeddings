@@ -1,0 +1,202 @@
+{
+  "scope": "Latin poetry of authors active approximately 43 BCE–14 CE, with explicitly tagged adjacent generations and Tiberian continuations. A roster, not a claim of exhaustive coverage.",
+  "roster_sources": [
+    "https://www.mqdq.it/indici/autori/tipo/chrono",
+    "https://www.cambridge.org/core/books/abs/cambridge-history-of-classical-literature/minor-figures/19140F63CE4149178FCD0ADEF78CFA31"
+  ],
+  "entries": [
+    {
+      "author": "Albinovanus Pedo",
+      "status": "partial fragment collection",
+      "verse_records": 22,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Cornelius Severus",
+      "status": "partial fragment collection",
+      "verse_records": 27,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Gallus",
+      "status": "surviving elegiac fragments collected",
+      "verse_records": 10,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Germanicus",
+      "status": "boundary-period supplement",
+      "verse_records": 725,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Grattius",
+      "status": "substantial works collected",
+      "verse_records": 541,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Horace",
+      "status": "substantial works collected",
+      "verse_records": 7819,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Maecenas",
+      "status": "partial fragment collection",
+      "verse_records": 5,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Manilius",
+      "status": "boundary-period supplement",
+      "verse_records": 4297,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Ovid",
+      "status": "substantial works collected",
+      "verse_records": 32102,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Propertius",
+      "status": "substantial works collected",
+      "verse_records": 4011,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Sextilius Ena",
+      "status": "partial fragment collection",
+      "verse_records": 1,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Tibullus",
+      "status": "substantial works collected",
+      "verse_records": 1245,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Virgil",
+      "status": "substantial works collected",
+      "verse_records": 12915,
+      "notes": "Source-level and lineation exclusions apply; see inventory and document notes."
+    },
+    {
+      "author": "Varius Rufus",
+      "status": "pending or deliberately reserved",
+      "notes": "Extant epic and tragic fragments; primary-witness collection pending."
+    },
+    {
+      "author": "Valgius Rufus",
+      "status": "pending or deliberately reserved",
+      "notes": "Extant fragments, including elegy; collection pending. Potential short exploratory cases, not yet a benchmark."
+    },
+    {
+      "author": "Domitius Marsus",
+      "status": "pending or deliberately reserved",
+      "notes": "Tibullus epitaph already present as user target; other epigrams/fragments pending. Do not duplicate epitaph in training."
+    },
+    {
+      "author": "Aemilius Macer",
+      "status": "pending or deliberately reserved",
+      "notes": "Extant small fragments; collection pending; distinguish from later Macer material."
+    },
+    {
+      "author": "Rabirius",
+      "status": "pending or deliberately reserved",
+      "notes": "Small secure quotations and contested papyrus attribution require separate handling."
+    },
+    {
+      "author": "Iulius Montanus",
+      "status": "pending or deliberately reserved",
+      "notes": "Small fragments, mostly known through later witnesses; collection pending."
+    },
+    {
+      "author": "Arbonius Silo",
+      "status": "pending or deliberately reserved",
+      "notes": "Fragmentary poet in MQDQ Augustan/Tiberian roster; collect and verify witness."
+    },
+    {
+      "author": "Gracchus (tragic poet)",
+      "status": "pending or deliberately reserved",
+      "notes": "Fragmentary drama; genre not directly comparable with elegy."
+    },
+    {
+      "author": "Asinius Pollio",
+      "status": "pending or deliberately reserved",
+      "notes": "Fragmentary poetic/dramatic material; distinguish poetry from plentiful prose testimonia."
+    },
+    {
+      "author": "Verrius Flaccus",
+      "status": "pending or deliberately reserved",
+      "notes": "Verse fragments in Augustan/Tiberian roster; identify and verify."
+    },
+    {
+      "author": "Dorcatius",
+      "status": "pending or deliberately reserved",
+      "notes": "Date uncertain, Augustan?; collection and chronological review pending."
+    },
+    {
+      "author": "Augustus",
+      "status": "pending or deliberately reserved",
+      "notes": "Verse quotations survive; collect primary witnesses and distinguish pseudo-Augustan poems."
+    },
+    {
+      "author": "Furius Bibaculus",
+      "status": "pending or deliberately reserved",
+      "notes": "Republican/Augustan boundary; chronology of individual fragments requires review."
+    },
+    {
+      "author": "Cornificius",
+      "status": "pending or deliberately reserved",
+      "notes": "Died 41 BCE; boundary author, fragment collection pending."
+    },
+    {
+      "author": "Varro Atacinus",
+      "status": "pending or deliberately reserved",
+      "notes": "Earlier literary generation, possible late-life overlap; optional adjacent-period supplement."
+    },
+    {
+      "author": "Varro Reatinus",
+      "status": "pending or deliberately reserved",
+      "notes": "Lived until 27 BCE; earlier-generation verse/satire not automatically contemporary-style evidence."
+    },
+    {
+      "author": "Publilius Syrus",
+      "status": "pending or deliberately reserved",
+      "notes": "Late Republican mime and transmitted sententiae; attribution and dating require separate review."
+    },
+    {
+      "author": "Valerius Cato",
+      "status": "pending or deliberately reserved",
+      "notes": "Late Republican boundary; avoid assigning Dirae/Lydia to him as secure labels."
+    },
+    {
+      "author": "Asinius Gallus",
+      "status": "pending or deliberately reserved",
+      "notes": "Augustan/Tiberian boundary; distinct from Cornelius Gallus."
+    },
+    {
+      "author": "Germanicus (remaining fragments)",
+      "status": "pending or deliberately reserved",
+      "notes": "Aratea main text collected; prognostic/other Latin fragments remain to collect."
+    },
+    {
+      "author": "Sulpicia (Augustan)",
+      "status": "pending or deliberately reserved",
+      "notes": "Already in Book III target collection; no training label. Distinct from later Sulpicia."
+    },
+    {
+      "author": "Lygdamus",
+      "status": "pending or deliberately reserved",
+      "notes": "Already in Book III target collection; authorship/date disputed, not independent validation."
+    },
+    {
+      "author": "Anonymous and disputed additional works",
+      "status": "pending or deliberately reserved",
+      "notes": "Aetna, Nux, Consolatio ad Liviam, Halieutica, further epigrams/inscriptions remain outside this release; date and attribution review needed."
+    }
+  ]
+}

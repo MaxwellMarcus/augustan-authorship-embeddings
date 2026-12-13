@@ -1,0 +1,491 @@
+[
+  {
+    "file": "sources/phi0660.phi001.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0660/phi001/phi0660.phi001.perseus-lat2.xml",
+    "sha256": "bcbec6571f86a3f34717cb88f039432af72495d1270ac39fcf239a1ed39b97b8",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Aliorumque carminum libri tres"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0620.phi001.perseus-lat3.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0620/phi001/phi0620.phi001.perseus-lat3.xml",
+    "sha256": "36db8975bad90a5ce73967b54025dad7fa2811f1dd71ad7a14c44e7121188a10",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Sex. Propertii Elegiae"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0690.phi001.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi001/phi0690.phi001.perseus-lat2.xml",
+    "sha256": "9ee345595bb859b452b421df0dd32eb4b9f99e3abaa383fafbb8ec9832299005",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "The Bucolics, Aeneid, and Georgics Of Virgil"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0690.phi002.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi002/phi0690.phi002.perseus-lat2.xml",
+    "sha256": "dfc41a5863b4979d78901bddc526b37452167eda949699f0d1c9ec1564f4729b",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "The Bucolics, Aeneid, and Georgics Of Virgil"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0690.phi003.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+    "sha256": "91a1882ad5c348c86120f5af374d38f2e35a18c044e077323ebb5aaa885dd09b",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "The Bucolics, Aeneid, and Georgics Of Virgil"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi001.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi001/phi0893.phi001.perseus-lat2.xml",
+    "sha256": "ddac1805d6120b78db476ac94c4d88b066b1fcd7676cd520e6abd927360655dc",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Horace, Odes and Epodes"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi002.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi002/phi0893.phi002.perseus-lat2.xml",
+    "sha256": "70f8e13e5ef8d51a49b2a3f087e6a8c85eb961e6d78e8cd4b5e42001214c832f",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Horace, Odes and Epodes"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi003.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi003/phi0893.phi003.perseus-lat2.xml",
+    "sha256": "e94d55384e838e8e0e5bf36a9636e155b924fb329f375d80edd53554a0193f4b",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Q. Horati Flacci Carmina"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi004.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi004/phi0893.phi004.perseus-lat2.xml",
+    "sha256": "7c5273536472bb9226caae8927ad873513cb75cbc6916721152e5b96528964dd",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "The Works of Horace"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi005.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi005/phi0893.phi005.perseus-lat2.xml",
+    "sha256": "803a3f31c2a9520583318e69f5baec603083f92fd5daa4ec076d90faf96fb2ed",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Horace, Satires, Epistles and Ars Poetica",
+      "Loeb Classical Library"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0893.phi006.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0893/phi006/phi0893.phi006.perseus-lat2.xml",
+    "sha256": "bb1648af0ec8a8a64dee8a26c74defee9226eeac62edfc1a3397f6fad2e447d5",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "The Works of Horace"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi001.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi001/phi0959.phi001.perseus-lat2.xml",
+    "sha256": "19c354ab8058ce3f3316ecdf5097db6c4d1801b95c9dfde385f4052b6f7b7add",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia\n\t\t\t\t\t                amoris"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi002.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi002/phi0959.phi002.perseus-lat2.xml",
+    "sha256": "a50d1ccf4a668633b7dc76540ace1ac4852c9b633b9ff8b2c9adaa03cccadb18",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia\n\t\t\t\t\t\t\tamoris"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi003.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi003/phi0959.phi003.perseus-lat2.xml",
+    "sha256": "ddad62be79937444bdb5046c3c2b657d03b6145afa0a7013e93049fc76aa26b9",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia\n\t\t\t\t                    amoris"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi004.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi004/phi0959.phi004.perseus-lat2.xml",
+    "sha256": "5df7213234bc78b78020614e47b956b5da57f9a493378e16e2a9c5b2f64149f3",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia\n\t\t\t\t                    amoris"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi005.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi005/phi0959.phi005.perseus-lat2.xml",
+    "sha256": "6145fb95cd2f6518184c0fefc71560afa587409bf7a3388a68b674212e567ae8",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia\n\t\t\t\t                 amoris"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi006.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+    "sha256": "8719b7d375018d4f519561287badb7bc55de57341c136e6ff4c3141bad45d407",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Die Metamorphosen des P. Ovidius Naso"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi007.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi007/phi0959.phi007.perseus-lat2.xml",
+    "sha256": "5e1de37b36682fde85fc99cd1005029611d083d61d3d62264a73e5791f0db567",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Ovid's Fasti",
+      "Loeb Classical Library"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi008.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi008/phi0959.phi008.perseus-lat2.xml",
+    "sha256": "fac018274ae76cd3d0528e10841d3ee600bb4f8c663007af66434d68be18669d",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Ovid",
+      "Tristia. Ponto",
+      "Loeb Classical Library"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi009.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi009/phi0959.phi009.perseus-lat2.xml",
+    "sha256": "2f32a463fc23d6262699969baf6e1d87dd0e0a863b2201128631ebfd7c4973f4",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Ovid",
+      "Tristia. Ponto",
+      "Loeb Classical Library"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0959.phi010.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0959/phi010/phi0959.phi010.perseus-lat2.xml",
+    "sha256": "b8dedb18d51044589c7e06743336c8a1e69188246e14ef05774da8327324b435",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "P. Ovidius Naso",
+      "Tristia, Ibis, Ex Ponto Libri, Fasti"
+    ],
+    "source_availability": []
+  },
+  {
+    "file": "sources/phi0692.phi001.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi001/phi0692.phi001.perseus-lat1.xml",
+    "sha256": "8778d4db478ed02c3d56f91a5cef0adcd54006505cda6a0191a26d132087d169",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi002.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi002/phi0692.phi002.perseus-lat1.xml",
+    "sha256": "9d840614091122f76d0f158d0434651e36388fd11198105b51ce284802037a66",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi003.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi003/phi0692.phi003.perseus-lat1.xml",
+    "sha256": "f2e5115e7f731b626f560825c8525e6147bba2a6f090744b3c2a5d65ff0ea1bd",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi005.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi005/phi0692.phi005.perseus-lat1.xml",
+    "sha256": "ab626da65cabaef9cbd6375a79b5e140022498c2a19d42dad345ce1c0fd65441",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi006.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi006/phi0692.phi006.perseus-lat1.xml",
+    "sha256": "2d85ba23fc4e5ffd97a676aaafabc2518806dfc1836970e7d26a395f2decff62",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi007.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi007/phi0692.phi007.perseus-lat1.xml",
+    "sha256": "43c433266f9d73736faebc58442768940e673285dcb75638e75339a5f4934cb8",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi008.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi008/phi0692.phi008.perseus-lat1.xml",
+    "sha256": "993072a7262b421b7665c51c3491b220a4bfa1abfe5716bf09968cf958983340",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive carmina minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi009.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi009/phi0692.phi009.perseus-lat1.xml",
+    "sha256": "50cc848eee639c647833dde37b05a90b3560072ee400d7b9b52fd4dcb594066c",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana, sive carmina minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi011.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi011/phi0692.phi011.perseus-lat1.xml",
+    "sha256": "3ab6a98279176c032ae0821f45fd8aa1590e0968bc37c546af3e135cc9786380",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana, sive carmina minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi012.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi012/phi0692.phi012.perseus-lat1.xml",
+    "sha256": "71ca46dbadafad5dfa7fa6da2bb09f0804d216aa8de9a68851d86af48f60371f",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/phi0692.phi013.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi0692/phi013/phi0692.phi013.perseus-lat1.xml",
+    "sha256": "02df1ed2beb1ea4363e31f4eec12789a2ed01541d5a82d1067d2d38daf88cf31",
+    "rights": "Perseus repository CC BY-SA 4.0; see sources/PerseusDL_license.md and README. Original edition and transcription attribution retained in TEI.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a",
+    "edition_titles": [
+      "Appendix Vergiliana",
+      "sive Carmina Minora Vergilio adtributa"
+    ],
+    "source_availability": [
+      "\n           Available under a Creative Commons Attribution-ShareAlike 4.0 International License \n        "
+    ]
+  },
+  {
+    "file": "sources/grattius.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/grattius.txt",
+    "sha256": "a043ff3da1ea977897ee135f076b1ed0921da96a901a08545771108166c789f9",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/germanicus.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/germanicus.txt",
+    "sha256": "55279ff8d03fd45a7a4814e8590c5fa3b2343f83ff2316ac6252a66a73e8bfc9",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/manilius1.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/manilius1.txt",
+    "sha256": "72aa16a7f26cfea51e52401ed0cb200961e3af4021ed5f6a188d87e518b462bf",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/manilius2.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/manilius2.txt",
+    "sha256": "19241bbe0fbf8404b5ce004bc34d020d7f811d79e864d307f30f702ebf8fba4a",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/manilius3.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/manilius3.txt",
+    "sha256": "85e84d11b0f59323d6e0c6bbee7af7b32f1b5a2fb46fab95aa738feb3b5c27b3",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/manilius4.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/manilius4.txt",
+    "sha256": "621a785d3468dc59217dff0da11f841519a3ef075438088e5edf625554b1f584",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/manilius5.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/manilius5.txt",
+    "sha256": "8afdcc5107ad9633865e6a91b4ff26aca847ec4c0a6d94887d1762d296de0463",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md. Source attribution retained.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/gal_fra1.html",
+    "url": "https://www2.hs-augsburg.de/~harsch/Chronologia/Lsante01/Gallus/gal_fra1.html",
+    "sha256": "4a8ff21aead7e6ecedb6e773706f41814766a2d5f6c2a6cf1f337f6ec8b262e7",
+    "rights": "Ancient verse; modern editorial reconstruction retained as source text, no blanket open license asserted."
+  },
+  {
+    "file": "sources/gal_fra2.html",
+    "url": "https://www2.hs-augsburg.de/~harsch/Chronologia/Lsante01/Gallus/gal_fra2.html",
+    "sha256": "a18d08febca589611323c046865d527673cdc22023338178cee7af283d8353f2",
+    "rights": "Ancient verse; modern editorial reconstruction retained as source text, no blanket open license asserted."
+  },
+  {
+    "file": "sources/gal_fra3.html",
+    "url": "https://www2.hs-augsburg.de/~harsch/Chronologia/Lsante01/Gallus/gal_fra3.html",
+    "sha256": "05f2510cdf55fd7579d13599c5efda69a0d498e44053fff4ab02fe13abbb2664",
+    "rights": "Ancient verse; modern editorial reconstruction retained as source text, no blanket open license asserted."
+  },
+  {
+    "file": "sources/phi1014.phi003.perseus-lat1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi1014/phi003/phi1014.phi003.perseus-lat1.xml",
+    "sha256": "3ad9087b958b9dad5d78ff29acba656e8c2f28b833f7f1a3e1a81fa01c47cf19",
+    "rights": "Perseus source availability retained in TEI; public-domain ancient quotation.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a"
+  },
+  {
+    "file": "sources/phi1017.phi015.perseus-lat2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/8cef51623130f2412da410858e32c322eb796c0a/data/phi1017/phi015/phi1017.phi015.perseus-lat2.xml",
+    "sha256": "079db8ee6c09bd08233441a06d7fc5a1c15331f28d868257dcc97910dd7fb74d",
+    "rights": "Perseus source availability retained in TEI; public-domain ancient quotation.",
+    "revision": "8cef51623130f2412da410858e32c322eb796c0a"
+  },
+  {
+    "file": "sources/seneca.suasoriae.txt",
+    "url": "https://raw.githubusercontent.com/cltk/latin_text_latin_library/76229acaf02efd1964ac32009408a90b6f279758/seneca.suasoriae.txt",
+    "sha256": "dabb36779f8f739779dfcc628b74e0bf117367e8b68e8b53e1a5d52dbe032f11",
+    "rights": "CLTK repository Public Domain Mark 1.0; sources/cltk_LICENSE.md.",
+    "revision": "76229acaf02efd1964ac32009408a90b6f279758"
+  },
+  {
+    "file": "sources/target_poems.json",
+    "url": "User-provided Tibullus Book III.pdf; previously extracted in this project",
+    "sha256": "28e9d4278558a10eaf5ead9bcfd76670ebbc914817a548a78d4e079b0ff5e594",
+    "rights": "User-provided research input, not asserted redistributable."
+  }
+]

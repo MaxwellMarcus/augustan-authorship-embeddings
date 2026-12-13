@@ -1,0 +1,74 @@
+[
+  {
+    "step": 100,
+    "macro_auc": 0.5415213530507091,
+    "stratum_auc": {
+      "hexameter:Horace": 0.6315586419753086,
+      "elegiac:Ovid": 0.620752984389348,
+      "hexameter:Ovid": 0.4375,
+      "elegiac:Tibullus": 0.42534722222222227,
+      "hexameter:Virgil": 0.5924479166666666
+    },
+    "comparisons": 600
+  },
+  {
+    "step": 200,
+    "macro_auc": 0.5953396815375982,
+    "stratum_auc": {
+      "hexameter:Horace": 0.6658950617283951,
+      "elegiac:Ovid": 0.5820707070707072,
+      "hexameter:Ovid": 0.5763888888888888,
+      "elegiac:Tibullus": 0.4340277777777778,
+      "hexameter:Virgil": 0.7183159722222222
+    },
+    "comparisons": 600
+  },
+  {
+    "step": 300,
+    "macro_auc": 0.6062751887562493,
+    "stratum_auc": {
+      "hexameter:Horace": 0.7177854938271605,
+      "elegiac:Ovid": 0.5844237832874196,
+      "hexameter:Ovid": 0.5885416666666667,
+      "elegiac:Tibullus": 0.421875,
+      "hexameter:Virgil": 0.71875
+    },
+    "comparisons": 600
+  },
+  {
+    "step": 400,
+    "macro_auc": 0.6211455623150699,
+    "stratum_auc": {
+      "hexameter:Horace": 0.7289737654320987,
+      "elegiac:Ovid": 0.5985422405876952,
+      "hexameter:Ovid": 0.5694444444444444,
+      "elegiac:Tibullus": 0.45833333333333337,
+      "hexameter:Virgil": 0.7504340277777778
+    },
+    "comparisons": 600
+  },
+  {
+    "step": 500,
+    "macro_auc": 0.6322253469033772,
+    "stratum_auc": {
+      "hexameter:Horace": 0.7295524691358024,
+      "elegiac:Ovid": 0.5999770431588614,
+      "hexameter:Ovid": 0.5833333333333333,
+      "elegiac:Tibullus": 0.4826388888888889,
+      "hexameter:Virgil": 0.765625
+    },
+    "comparisons": 600
+  },
+  {
+    "step": 600,
+    "macro_auc": 0.6342696217222732,
+    "stratum_auc": {
+      "hexameter:Horace": 0.7299382716049383,
+      "elegiac:Ovid": 0.6002640036730946,
+      "hexameter:Ovid": 0.5920138888888888,
+      "elegiac:Tibullus": 0.4826388888888889,
+      "hexameter:Virgil": 0.7664930555555556
+    },
+    "comparisons": 600
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "poem": "III.13",
+    "line": 10,
+    "before": "digna",
+    "after": "dignus",
+    "reason": "Nominative adjective referring to the speaker.",
+    "source": "https://dcc.dickinson.edu/sulpicia/13"
+  },
+  {
+    "poem": "III.14",
+    "line": 3,
+    "before": "puellae",
+    "after": "puero",
+    "reason": "Dative singular after apta: girl → boy/young man.",
+    "source": "https://dcc.dickinson.edu/sulpicia/14"
+  },
+  {
+    "poem": "III.14",
+    "line": 7,
+    "before": "abducta",
+    "after": "abductus",
+    "reason": "Nominative participle referring to the speaker.",
+    "source": "https://dcc.dickinson.edu/sulpicia/14"
+  },
+  {
+    "poem": "III.15",
+    "line": 1,
+    "before": "puellae",
+    "after": "pueri",
+    "reason": "Genitive singular with animo: the girl’s → the boy’s.",
+    "source": "https://dcc.dickinson.edu/sulpicia/15"
+  },
+  {
+    "poem": "III.16",
+    "line": 2,
+    "before": "inepta",
+    "after": "ineptus",
+    "reason": "Nominative adjective referring to the speaker.",
+    "source": "https://dcc.dickinson.edu/sulpicia/16"
+  },
+  {
+    "poem": "III.16",
+    "line": 4,
+    "before": "filia",
+    "after": "filius",
+    "reason": "Daughter → son; Servius remains the father.",
+    "source": "https://dcc.dickinson.edu/sulpicia/16"
+  },
+  {
+    "poem": "III.16",
+    "line": 4,
+    "before": "Sulpicia",
+    "after": "Sulpicius",
+    "reason": "Masculine form of the speaker’s name.",
+    "source": "https://dcc.dickinson.edu/sulpicia/16"
+  },
+  {
+    "poem": "III.17",
+    "line": 1,
+    "before": "tuae",
+    "after": "tui",
+    "reason": "Genitive masculine agreement with pueri.",
+    "source": "https://dcc.dickinson.edu/sulpicia/17"
+  },
+  {
+    "poem": "III.17",
+    "line": 1,
+    "before": "puellae",
+    "after": "pueri",
+    "reason": "Objective genitive with cura: your girl → your boy/young man.",
+    "source": "https://dcc.dickinson.edu/sulpicia/17"
+  },
+  {
+    "poem": "III.18",
+    "line": 3,
+    "before": "stulta",
+    "after": "stultus",
+    "reason": "Nominative adjective referring to the speaker; not agreement with iuventa.",
+    "source": "https://dcc.dickinson.edu/sulpicia/18"
+  },
+  {
+    "poem": "III.13",
+    "line": 3,
+    "before": "illum",
+    "after": "illam",
+    "reason": "Use the beloved-person reading of this ambiguous pronoun, now referring to a woman. The alternative reading refers to masculine amor and would retain illum.",
+    "source": "https://dcc.dickinson.edu/sulpicia/13"
+  },
+  {
+    "poem": "III.13",
+    "line": 8,
+    "before": "meus",
+    "after": "mea",
+    "reason": "Substantival possessive referring to the beloved: my man → my woman.",
+    "source": "https://dcc.dickinson.edu/sulpicia/13"
+  },
+  {
+    "poem": "III.13",
+    "line": 10,
+    "before": "digno",
+    "after": "digna",
+    "reason": "Ablative after cum, referring to the now female beloved.",
+    "source": "https://dcc.dickinson.edu/sulpicia/13"
+  },
+  {
+    "poem": "III.14",
+    "line": 2,
+    "before": "Cerintho",
+    "after": "Cerintha",
+    "reason": "Ablative of synthetic feminine name Cerintha, after sine.",
+    "source": "https://dcc.dickinson.edu/sulpicia/14"
+  },
+  {
+    "poem": "III.16",
+    "line": 1,
+    "before": "securus",
+    "after": "secura",
+    "reason": "Nominative adjective describing the female addressee.",
+    "source": "https://dcc.dickinson.edu/sulpicia/16"
+  },
+  {
+    "poem": "III.16",
+    "line": 5,
+    "before": "illa",
+    "after": "ille",
+    "reason": "Adopt the rival-person reading of this ambiguous pronoun and make the rival male; an alternative neuter-plural reading exists.",
+    "source": "https://dcc.dickinson.edu/sulpicia/16"
+  },
+  {
+    "poem": "III.17",
+    "line": 1,
+    "before": "Cerinthe",
+    "after": "Cerintha",
+    "reason": "Vocative of synthetic feminine name Cerintha.",
+    "source": "https://dcc.dickinson.edu/sulpicia/17"
+  },
+  {
+    "poem": "III.18",
+    "line": 5,
+    "before": "solum",
+    "after": "solam",
+    "reason": "Accusative adjective agreeing with te, the now female beloved.",
+    "source": "https://dcc.dickinson.edu/sulpicia/18"
+  }
+]

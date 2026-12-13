@@ -1,0 +1,1286 @@
+[
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.1",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.2",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.3",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.4",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.5",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.6",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.7",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.8",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.9",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.10",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.11",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.12",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.13",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.14",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.15",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.16",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.17",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.18",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.19",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.20",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "phi0660.phi001.perseus-lat2.xml",
+    "reference": "3.dm",
+    "action": "exclude alternate edition of target",
+    "reason": "Use user PDF target text only, including Marsus epitaph."
+  },
+  {
+    "source": "grattius.txt",
+    "raw_line": 466,
+    "action": "join source newline wrap",
+    "text": "est\""
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 156,
+    "action": "join source newline wrap",
+    "text": "creentur,"
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 492,
+    "action": "join source newline wrap",
+    "text": "summis"
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 583,
+    "action": "join source newline wrap",
+    "text": "rotundae"
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 625,
+    "action": "join source newline wrap",
+    "text": "aestu."
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 709,
+    "action": "join source newline wrap",
+    "text": "orbis,"
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 769,
+    "action": "join source newline wrap",
+    "text": "caeli"
+  },
+  {
+    "source": "manilius1.txt",
+    "raw_line": 889,
+    "action": "join source newline wrap",
+    "text": "barbae"
+  },
+  {
+    "source": "gal_fra3.html",
+    "action": "not a separate Gallus document",
+    "reason": "Four Virgil Eclogue 10 verses attributed by Servius to Gallus: contested quotation, duplicate of Virgil."
+  },
+  {
+    "document": "Propertius:Elegies:1.8a",
+    "action": "numbering discontinuity",
+    "from_line": "12",
+    "to_line": "15"
+  },
+  {
+    "document": "Propertius:Elegies:1.8a",
+    "action": "numbering discontinuity",
+    "from_line": "15",
+    "to_line": "14"
+  },
+  {
+    "document": "Propertius:Elegies:1.8a",
+    "action": "numbering discontinuity",
+    "from_line": "14",
+    "to_line": "16"
+  },
+  {
+    "document": "Propertius:Elegies:1.8a",
+    "action": "numbering discontinuity",
+    "from_line": "17",
+    "to_line": "13"
+  },
+  {
+    "document": "Propertius:Elegies:1.8a",
+    "action": "numbering discontinuity",
+    "from_line": "13",
+    "to_line": "18"
+  },
+  {
+    "document": "Propertius:Elegies:1.11",
+    "action": "numbering discontinuity",
+    "from_line": "8",
+    "to_line": "15"
+  },
+  {
+    "document": "Propertius:Elegies:1.11",
+    "action": "numbering discontinuity",
+    "from_line": "15",
+    "to_line": "10"
+  },
+  {
+    "document": "Propertius:Elegies:1.11",
+    "action": "numbering discontinuity",
+    "from_line": "10",
+    "to_line": "9"
+  },
+  {
+    "document": "Propertius:Elegies:1.11",
+    "action": "numbering discontinuity",
+    "from_line": "9",
+    "to_line": "11"
+  },
+  {
+    "document": "Propertius:Elegies:1.11",
+    "action": "numbering discontinuity",
+    "from_line": "14",
+    "to_line": "16"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "14",
+    "to_line": "17"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "17",
+    "to_line": "16"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "16",
+    "to_line": "18"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "18",
+    "to_line": "20"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "20",
+    "to_line": "19"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "19",
+    "to_line": "21"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "21",
+    "to_line": "15"
+  },
+  {
+    "document": "Propertius:Elegies:1.15",
+    "action": "numbering discontinuity",
+    "from_line": "15",
+    "to_line": "22"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "24",
+    "to_line": "27"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "27",
+    "to_line": "26"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "26",
+    "to_line": "28"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "28",
+    "to_line": "30"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "30",
+    "to_line": "29"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "29",
+    "to_line": "31"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "33",
+    "to_line": "35"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "35",
+    "to_line": "34"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "34",
+    "to_line": "25"
+  },
+  {
+    "document": "Propertius:Elegies:1.16",
+    "action": "numbering discontinuity",
+    "from_line": "25",
+    "to_line": "36"
+  },
+  {
+    "document": "Virgil:Aeneid:10",
+    "action": "numbering discontinuity",
+    "from_line": "713",
+    "to_line": "717"
+  },
+  {
+    "document": "Virgil:Aeneid:10",
+    "action": "numbering discontinuity",
+    "from_line": "718",
+    "to_line": "714"
+  },
+  {
+    "document": "Virgil:Aeneid:10",
+    "action": "numbering discontinuity",
+    "from_line": "716",
+    "to_line": "719"
+  },
+  {
+    "document": "Horace:Ars Poetica:whole",
+    "action": "numbering discontinuity",
+    "from_line": "44",
+    "to_line": "46"
+  },
+  {
+    "document": "Horace:Ars Poetica:whole",
+    "action": "numbering discontinuity",
+    "from_line": "46",
+    "to_line": "45"
+  },
+  {
+    "document": "Horace:Ars Poetica:whole",
+    "action": "numbering discontinuity",
+    "from_line": "45",
+    "to_line": "47"
+  },
+  {
+    "document": "Ovid:Amores:1.13",
+    "action": "numbering discontinuity",
+    "from_line": "32",
+    "to_line": "35"
+  },
+  {
+    "document": "Ovid:Amores:3.11b",
+    "action": "numbering discontinuity",
+    "from_line": "2",
+    "to_line": "35"
+  },
+  {
+    "document": "Ovid:Heroides:5",
+    "action": "numbering discontinuity",
+    "from_line": "47",
+    "to_line": "50"
+  },
+  {
+    "document": "Ovid:Heroides:5",
+    "action": "numbering discontinuity",
+    "from_line": "143",
+    "to_line": "150"
+  },
+  {
+    "document": "Ovid:Heroides:5",
+    "action": "numbering discontinuity",
+    "from_line": "152",
+    "to_line": "155"
+  },
+  {
+    "document": "Ovid:Heroides:8",
+    "action": "numbering discontinuity",
+    "from_line": "72",
+    "to_line": "75"
+  },
+  {
+    "document": "Ovid:Heroides:9",
+    "action": "numbering discontinuity",
+    "from_line": "82",
+    "to_line": "85"
+  },
+  {
+    "document": "Ovid:Heroides:13",
+    "action": "numbering discontinuity",
+    "from_line": "62",
+    "to_line": "65"
+  },
+  {
+    "document": "Ovid:Heroides:13",
+    "action": "numbering discontinuity",
+    "from_line": "77",
+    "to_line": "80"
+  },
+  {
+    "document": "Ovid:Heroides:13",
+    "action": "numbering discontinuity",
+    "from_line": "162",
+    "to_line": "165"
+  },
+  {
+    "document": "Ovid:Heroides:14",
+    "action": "numbering discontinuity",
+    "from_line": "112",
+    "to_line": "115"
+  },
+  {
+    "document": "Ovid:Heroides:21",
+    "action": "numbering discontinuity",
+    "from_line": "164",
+    "to_line": "167"
+  },
+  {
+    "document": "Ovid:Heroides:21",
+    "action": "numbering discontinuity",
+    "from_line": "168",
+    "to_line": "165"
+  },
+  {
+    "document": "Ovid:Heroides:21",
+    "action": "numbering discontinuity",
+    "from_line": "166",
+    "to_line": "169"
+  },
+  {
+    "document": "Ovid:Ars Amatoria:3",
+    "action": "numbering discontinuity",
+    "from_line": "486",
+    "to_line": "489"
+  },
+  {
+    "document": "Ovid:Ars Amatoria:3",
+    "action": "numbering discontinuity",
+    "from_line": "490",
+    "to_line": "487"
+  },
+  {
+    "document": "Ovid:Ars Amatoria:3",
+    "action": "numbering discontinuity",
+    "from_line": "488",
+    "to_line": "491"
+  },
+  {
+    "document": "Ovid:Metamorphoses:1",
+    "action": "numbering discontinuity",
+    "from_line": "545",
+    "to_line": "547"
+  },
+  {
+    "document": "Ovid:Metamorphoses:3",
+    "action": "numbering discontinuity",
+    "from_line": "250",
+    "to_line": "253"
+  },
+  {
+    "document": "Ovid:Metamorphoses:3",
+    "action": "numbering discontinuity",
+    "from_line": "399",
+    "to_line": "402"
+  },
+  {
+    "document": "Ovid:Metamorphoses:3",
+    "action": "numbering discontinuity",
+    "from_line": "414",
+    "to_line": "416"
+  },
+  {
+    "document": "Ovid:Metamorphoses:3",
+    "action": "numbering discontinuity",
+    "from_line": "416",
+    "to_line": "418"
+  },
+  {
+    "document": "Ovid:Metamorphoses:4",
+    "action": "numbering discontinuity",
+    "from_line": "435",
+    "to_line": "439"
+  },
+  {
+    "document": "Ovid:Metamorphoses:4",
+    "action": "numbering discontinuity",
+    "from_line": "445",
+    "to_line": "447"
+  },
+  {
+    "document": "Ovid:Metamorphoses:4",
+    "action": "numbering discontinuity",
+    "from_line": "767",
+    "to_line": "769"
+  },
+  {
+    "document": "Ovid:Metamorphoses:6",
+    "action": "numbering discontinuity",
+    "from_line": "281",
+    "to_line": "283"
+  },
+  {
+    "document": "Ovid:Metamorphoses:6",
+    "action": "numbering discontinuity",
+    "from_line": "293",
+    "to_line": "295"
+  },
+  {
+    "document": "Ovid:Metamorphoses:7",
+    "action": "numbering discontinuity",
+    "from_line": "144",
+    "to_line": "146"
+  },
+  {
+    "document": "Ovid:Metamorphoses:7",
+    "action": "numbering discontinuity",
+    "from_line": "761",
+    "to_line": "763"
+  },
+  {
+    "document": "Ovid:Metamorphoses:8",
+    "action": "numbering discontinuity",
+    "from_line": "86",
+    "to_line": "88"
+  },
+  {
+    "document": "Ovid:Metamorphoses:8",
+    "action": "numbering discontinuity",
+    "from_line": "284",
+    "to_line": "287"
+  },
+  {
+    "document": "Ovid:Metamorphoses:8",
+    "action": "numbering discontinuity",
+    "from_line": "596",
+    "to_line": "601"
+  },
+  {
+    "document": "Ovid:Metamorphoses:8",
+    "action": "numbering discontinuity",
+    "from_line": "602",
+    "to_line": "609"
+  },
+  {
+    "document": "Ovid:Metamorphoses:8",
+    "action": "numbering discontinuity",
+    "from_line": "651",
+    "to_line": "655"
+  },
+  {
+    "document": "Ovid:Metamorphoses:9",
+    "action": "numbering discontinuity",
+    "from_line": "728",
+    "to_line": "730"
+  },
+  {
+    "document": "Ovid:Metamorphoses:10",
+    "action": "numbering discontinuity",
+    "from_line": "304",
+    "to_line": "306"
+  },
+  {
+    "document": "Ovid:Metamorphoses:11",
+    "action": "numbering discontinuity",
+    "from_line": "70",
+    "to_line": "73"
+  },
+  {
+    "document": "Ovid:Metamorphoses:11",
+    "action": "numbering discontinuity",
+    "from_line": "292",
+    "to_line": "294"
+  },
+  {
+    "document": "Ovid:Metamorphoses:11",
+    "action": "numbering discontinuity",
+    "from_line": "713",
+    "to_line": "715"
+  },
+  {
+    "document": "Ovid:Metamorphoses:12",
+    "action": "numbering discontinuity",
+    "from_line": "229",
+    "to_line": "232"
+  },
+  {
+    "document": "Ovid:Metamorphoses:12",
+    "action": "numbering discontinuity",
+    "from_line": "433",
+    "to_line": "439"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "229",
+    "to_line": "231"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "294",
+    "to_line": "296"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "331",
+    "to_line": "333"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "378",
+    "to_line": "380"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "403",
+    "to_line": "408"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "459",
+    "to_line": "462"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "796",
+    "to_line": "798"
+  },
+  {
+    "document": "Ovid:Metamorphoses:13",
+    "action": "numbering discontinuity",
+    "from_line": "848",
+    "to_line": "850"
+  },
+  {
+    "document": "Ovid:Metamorphoses:14",
+    "action": "numbering discontinuity",
+    "from_line": "384",
+    "to_line": "386"
+  },
+  {
+    "document": "Ovid:Metamorphoses:14",
+    "action": "numbering discontinuity",
+    "from_line": "722",
+    "to_line": "724"
+  },
+  {
+    "document": "Ovid:Metamorphoses:14",
+    "action": "numbering discontinuity",
+    "from_line": "739",
+    "to_line": "741"
+  },
+  {
+    "document": "Ovid:Metamorphoses:15",
+    "action": "numbering discontinuity",
+    "from_line": "51",
+    "to_line": "53"
+  },
+  {
+    "document": "Ovid:Metamorphoses:15",
+    "action": "numbering discontinuity",
+    "from_line": "425",
+    "to_line": "431"
+  },
+  {
+    "document": "Ovid:Fasti:5",
+    "action": "numbering discontinuity",
+    "from_line": "622",
+    "to_line": "625"
+  },
+  {
+    "document": "Ovid:Fasti:5",
+    "action": "numbering discontinuity",
+    "from_line": "625",
+    "to_line": "627"
+  },
+  {
+    "document": "Ovid:Fasti:5",
+    "action": "numbering discontinuity",
+    "from_line": "634",
+    "to_line": "623"
+  },
+  {
+    "document": "Ovid:Fasti:5",
+    "action": "numbering discontinuity",
+    "from_line": "624",
+    "to_line": "635"
+  },
+  {
+    "document": "Ovid:Ibis:whole",
+    "action": "numbering discontinuity",
+    "from_line": "40",
+    "to_line": "43"
+  },
+  {
+    "document": "Unknown:Culex:whole",
+    "action": "numbering discontinuity",
+    "from_line": "380",
+    "to_line": "383"
+  },
+  {
+    "document": "Unknown:Culex:whole",
+    "action": "numbering discontinuity",
+    "from_line": "383",
+    "to_line": "381"
+  },
+  {
+    "document": "Unknown:Culex:whole",
+    "action": "numbering discontinuity",
+    "from_line": "382",
+    "to_line": "384"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "duplicate source line labels",
+    "labels": [
+      "255",
+      "722",
+      "723",
+      "724"
+    ]
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "223",
+    "to_line": "225"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "255",
+    "to_line": "255"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "694",
+    "to_line": "698"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "724",
+    "to_line": "722"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "839",
+    "to_line": "845"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "845",
+    "to_line": "840"
+  },
+  {
+    "document": "Manilius:Astronomica:1",
+    "action": "numbering discontinuity",
+    "from_line": "844",
+    "to_line": "846"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "duplicate source line labels",
+    "labels": [
+      "15",
+      "374",
+      "533",
+      "534",
+      "535",
+      "575",
+      "587",
+      "588",
+      "589",
+      "619",
+      "622",
+      "642",
+      "649",
+      "651",
+      "670",
+      "763"
+    ]
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "15",
+    "to_line": "21"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "23",
+    "to_line": "19"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "19",
+    "to_line": "15"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "18",
+    "to_line": "24"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "125",
+    "to_line": "127"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "230",
+    "to_line": "232"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "270",
+    "to_line": "126"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "126",
+    "to_line": "271"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "340",
+    "to_line": "343"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "370",
+    "to_line": "374"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "374",
+    "to_line": "371"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "371",
+    "to_line": "373"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "535",
+    "to_line": "570"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "575",
+    "to_line": "533"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "565",
+    "to_line": "575"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "579",
+    "to_line": "586"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "589",
+    "to_line": "581"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "583",
+    "to_line": "587"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "615",
+    "to_line": "619"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "622",
+    "to_line": "618"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "630",
+    "to_line": "632"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "640",
+    "to_line": "642"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "643",
+    "to_line": "646"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "651",
+    "to_line": "649"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "649",
+    "to_line": "651"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "670",
+    "to_line": "681"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "680",
+    "to_line": "685"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "705",
+    "to_line": "641"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "642",
+    "to_line": "707"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "760",
+    "to_line": "762"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "764",
+    "to_line": "763"
+  },
+  {
+    "document": "Manilius:Astronomica:2",
+    "action": "numbering discontinuity",
+    "from_line": "763",
+    "to_line": "765"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "duplicate source line labels",
+    "labels": [
+      "268",
+      "411",
+      "471",
+      "472",
+      "473"
+    ]
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "260",
+    "to_line": "265"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "268",
+    "to_line": "262"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "264",
+    "to_line": "268"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "405",
+    "to_line": "409"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "411",
+    "to_line": "407"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "408",
+    "to_line": "411"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "465",
+    "to_line": "471"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "473",
+    "to_line": "467"
+  },
+  {
+    "document": "Manilius:Astronomica:3",
+    "action": "numbering discontinuity",
+    "from_line": "468",
+    "to_line": "471"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "duplicate source line labels",
+    "labels": [
+      "189",
+      "190",
+      "805"
+    ]
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "185",
+    "to_line": "187"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "200",
+    "to_line": "189"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "190",
+    "to_line": "202"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "800",
+    "to_line": "805"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "806",
+    "to_line": "802"
+  },
+  {
+    "document": "Manilius:Astronomica:4",
+    "action": "numbering discontinuity",
+    "from_line": "805",
+    "to_line": "807"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "duplicate source line labels",
+    "labels": [
+      "30",
+      "31",
+      "259",
+      "260",
+      "528",
+      "529",
+      "530",
+      "443",
+      "452",
+      "453",
+      "454",
+      "493",
+      "508",
+      "509",
+      "510"
+    ]
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "25",
+    "to_line": "28"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "255",
+    "to_line": "259"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "260",
+    "to_line": "257"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "257",
+    "to_line": "259"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "395",
+    "to_line": "528"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "531",
+    "to_line": "398"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "440",
+    "to_line": "442"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "444",
+    "to_line": "443"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "443",
+    "to_line": "445"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "450",
+    "to_line": "452"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "455",
+    "to_line": "452"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "454",
+    "to_line": "458"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "490",
+    "to_line": "492"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "494",
+    "to_line": "493"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "493",
+    "to_line": "495"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "505",
+    "to_line": "507"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "511",
+    "to_line": "508"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "510",
+    "to_line": "515"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "530",
+    "to_line": "533"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "540",
+    "to_line": "512"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "514",
+    "to_line": "543"
+  },
+  {
+    "document": "Manilius:Astronomica:5",
+    "action": "numbering discontinuity",
+    "from_line": "725",
+    "to_line": "727"
+  }
+]

@@ -1,0 +1,1538 @@
+[
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.807947263091226,
+    "ci_low": 0.7733331925427515,
+    "ci_high": 0.8409263536042559,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.807947263091226
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.7951815177426631,
+    "ci_low": 0.7610429817430593,
+    "ci_high": 0.8277345484494866,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.7951815177426631
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.6836980071871711,
+    "ci_low": 0.6387559987140483,
+    "ci_high": 0.7243154332423682,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.6836980071871711
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.4811275190238038,
+    "ci_low": 0.4375758345563105,
+    "ci_high": 0.5272192112582978,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.4811275190238038
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.8058103757267845,
+    "ci_low": 0.7743075972359255,
+    "ci_high": 0.8357963685609195,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.8058103757267845
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.008714646464646463,
+    "ci_low": 0.0028291666666666665,
+    "ci_high": 0.015167108585858586,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.008714646464646463
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.3571329046770223,
+    "ci_low": 0.3188856686334821,
+    "ci_high": 0.3916468495341947,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.3571329046770223
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.43748126383420505,
+    "ci_low": 0.4006500588571216,
+    "ci_high": 0.47225808905147143,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.43748126383420505
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.6200707246829538,
+    "ci_low": 0.5738022510255483,
+    "ci_high": 0.6650588217810741,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.6200707246829538
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.4869268699996254,
+    "ci_low": 0.4459891261129651,
+    "ci_high": 0.5303798822135896,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.4869268699996254
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.4206691841010727,
+    "ci_low": 0.38048616271928953,
+    "ci_high": 0.45864302902549803,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.4206691841010727
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 4,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.6509962698120593,
+    "ci_low": 0.6067817615992539,
+    "ci_high": 0.6937332227971548,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.6509962698120593
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.8409003871085915,
+    "ci_low": 0.8074395355289703,
+    "ci_high": 0.8738491622154936,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.8409003871085915
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.840662089458529,
+    "ci_low": 0.8088389686122271,
+    "ci_high": 0.8719573766919355,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.840662089458529
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.7560075525609581,
+    "ci_low": 0.7173809483881272,
+    "ci_high": 0.795933233699565,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.7560075525609581
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.5556826819551278,
+    "ci_low": 0.5105559118813762,
+    "ci_high": 0.6013437448172743,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.5556826819551278
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.7812067950968882,
+    "ci_low": 0.7446864525803574,
+    "ci_high": 0.8154459526133481,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.7812067950968882
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.6358878038885779,
+    "ci_low": 0.5960044591974932,
+    "ci_high": 0.672049977550829,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.6358878038885779
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.549233644408567,
+    "ci_low": 0.5015300682118019,
+    "ci_high": 0.5940039631206426,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.549233644408567
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.4938828682497413,
+    "ci_low": 0.45427587796620306,
+    "ci_high": 0.5329394144404787,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.4938828682497413
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.5552191265047303,
+    "ci_low": 0.5120653691681556,
+    "ci_high": 0.5992094861386464,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.5552191265047303
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.5292347654925055,
+    "ci_low": 0.4918329455632087,
+    "ci_high": 0.5690587119128722,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.5292347654925055
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5242009291877713,
+    "ci_low": 0.48378541107370443,
+    "ci_high": 0.5649850537233664,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.5242009291877713
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 4,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.7503363197689823,
+    "ci_low": 0.7128573829249526,
+    "ci_high": 0.7865891442149182,
+    "groups": 50,
+    "passages": 725,
+    "author_accuracy": {
+      "Ovid": 0.7503363197689823
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9007352092352093,
+    "ci_low": 0.8649057359307357,
+    "ci_high": 0.9342857142857142,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.9007352092352093
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.8970685425685425,
+    "ci_low": 0.8662206709956708,
+    "ci_high": 0.9287828282828282,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.8970685425685425
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.8306695526695528,
+    "ci_low": 0.7889213924963925,
+    "ci_high": 0.8712452200577199,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.8306695526695528
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.534538961038961,
+    "ci_low": 0.4703610930735931,
+    "ci_high": 0.5974570346320346,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.534538961038961
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9310064935064934,
+    "ci_low": 0.9038390692640692,
+    "ci_high": 0.9562926226551226,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.9310064935064934
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.05478787878787879,
+    "ci_low": 0.028814393939393942,
+    "ci_high": 0.08375909090909091,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.05478787878787879
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.43710750360750367,
+    "ci_low": 0.3864257215007214,
+    "ci_high": 0.48835315656565653,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.43710750360750367
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5234675324675324,
+    "ci_low": 0.4683792027417027,
+    "ci_high": 0.5756896284271285,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.5234675324675324
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.7202510822510824,
+    "ci_low": 0.6596248556998557,
+    "ci_high": 0.7766265692640693,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.7202510822510824
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6409617604617606,
+    "ci_low": 0.5840731240981241,
+    "ci_high": 0.6906093614718614,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.6409617604617606
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5379848484848485,
+    "ci_low": 0.4784204004329004,
+    "ci_high": 0.6019762626262626,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.5379848484848485
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 8,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.7862330447330447,
+    "ci_low": 0.7442076298701298,
+    "ci_high": 0.8283381493506491,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.7862330447330447
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9210533910533911,
+    "ci_low": 0.8836084415584415,
+    "ci_high": 0.9550545815295817,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.9210533910533911
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9190064935064934,
+    "ci_low": 0.8791084776334777,
+    "ci_high": 0.9523409271284271,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.9190064935064934
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.8750685425685425,
+    "ci_low": 0.8316674242424243,
+    "ci_high": 0.9144449494949495,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.8750685425685425
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.6553896103896103,
+    "ci_low": 0.579764971139971,
+    "ci_high": 0.7204438852813854,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.6553896103896103
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9232200577200578,
+    "ci_low": 0.8975344516594516,
+    "ci_high": 0.9479454004329004,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.9232200577200578
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.5007676767676768,
+    "ci_low": 0.44252734487734485,
+    "ci_high": 0.5571570887445888,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.5007676767676768
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6152395382395383,
+    "ci_low": 0.553133658008658,
+    "ci_high": 0.676982287157287,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.6152395382395383
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.4700151515151515,
+    "ci_low": 0.4186898268398268,
+    "ci_high": 0.5219858946608946,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.4700151515151515
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.6316601731601732,
+    "ci_low": 0.5787395743145743,
+    "ci_high": 0.6838016594516595,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.6316601731601732
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6256031746031746,
+    "ci_low": 0.5730426587301588,
+    "ci_high": 0.6757923881673882,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.6256031746031746
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.609406204906205,
+    "ci_low": 0.556216829004329,
+    "ci_high": 0.6666554112554112,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.609406204906205
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 8,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.841465367965368,
+    "ci_low": 0.7823041486291488,
+    "ci_high": 0.8910212842712841,
+    "groups": 50,
+    "passages": 351,
+    "author_accuracy": {
+      "Ovid": 0.841465367965368
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9553333333333334,
+    "ci_low": 0.9139833333333333,
+    "ci_high": 0.9833416666666667,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9553333333333334
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9696666666666667,
+    "ci_low": 0.9403333333333334,
+    "ci_high": 0.9933333333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9696666666666667
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.955,
+    "ci_low": 0.91765,
+    "ci_high": 0.985,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.955
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.6913333333333332,
+    "ci_low": 0.6156583333333333,
+    "ci_high": 0.7636749999999999,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.6913333333333332
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9843333333333334,
+    "ci_low": 0.9656416666666666,
+    "ci_high": 1.0,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9843333333333334
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.09533333333333333,
+    "ci_low": 0.03866666666666666,
+    "ci_high": 0.16335,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.09533333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.5093333333333333,
+    "ci_low": 0.42164166666666664,
+    "ci_high": 0.5923333333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.5093333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.6223333333333333,
+    "ci_low": 0.5379916666666666,
+    "ci_high": 0.6940249999999999,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.6223333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.873,
+    "ci_low": 0.816,
+    "ci_high": 0.9236833333333334,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.873
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7503333333333333,
+    "ci_low": 0.6773333333333333,
+    "ci_high": 0.8200083333333332,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.7503333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5483333333333333,
+    "ci_low": 0.4619916666666667,
+    "ci_high": 0.6397,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.5483333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 16,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.938,
+    "ci_low": 0.8979916666666666,
+    "ci_high": 0.9753333333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.938
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.971,
+    "ci_low": 0.9443333333333334,
+    "ci_high": 0.9933333333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.971
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9766666666666666,
+    "ci_low": 0.9533333333333335,
+    "ci_high": 0.995,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9766666666666666
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.938,
+    "ci_low": 0.8959999999999999,
+    "ci_high": 0.9750083333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.938
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.785,
+    "ci_low": 0.7082999999999999,
+    "ci_high": 0.8593416666666667,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.785
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 0.9843333333333334,
+    "ci_low": 0.9656416666666666,
+    "ci_high": 1.0,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9843333333333334
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.754,
+    "ci_low": 0.6916583333333334,
+    "ci_high": 0.8180166666666667,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.754
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6666666666666665,
+    "ci_low": 0.5926416666666666,
+    "ci_high": 0.7429999999999999,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.6666666666666665
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5883333333333333,
+    "ci_low": 0.5086083333333333,
+    "ci_high": 0.6693416666666666,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.5883333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.6926666666666667,
+    "ci_low": 0.6106416666666666,
+    "ci_high": 0.7740083333333333,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.6926666666666667
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.7006666666666667,
+    "ci_low": 0.6236166666666667,
+    "ci_high": 0.7740166666666666,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.7006666666666667
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.5426666666666666,
+    "ci_low": 0.44965,
+    "ci_high": 0.636675,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.5426666666666666
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 16,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.9203333333333333,
+    "ci_low": 0.8636416666666666,
+    "ci_high": 0.971,
+    "groups": 50,
+    "passages": 166,
+    "author_accuracy": {
+      "Ovid": 0.9203333333333333
+    },
+    "author_groups": {
+      "Ovid": 50
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9888888888888889,
+    "ci_low": 0.9555555555555556,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9888888888888889
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 0.9777777777777777,
+    "ci_low": 0.9444444444444444,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9777777777777777
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.9777777777777777,
+    "ci_low": 0.9444444444444444,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9777777777777777
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.8888888888888888,
+    "ci_low": 0.8111111111111111,
+    "ci_high": 0.9555555555555556,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.8888888888888888
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 1.0
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.3851851851851852,
+    "ci_low": 0.25925925925925924,
+    "ci_high": 0.5074074074074074,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.3851851851851852
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.6703703703703703,
+    "ci_low": 0.548148148148148,
+    "ci_high": 0.7777777777777778,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.6703703703703703
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.6814814814814815,
+    "ci_low": 0.5592592592592592,
+    "ci_high": 0.7999999999999998,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.6814814814814815
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.9666666666666667,
+    "ci_low": 0.9111111111111111,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9666666666666667
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.8259259259259258,
+    "ci_low": 0.7111111111111111,
+    "ci_high": 0.9185185185185184,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.8259259259259258
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.7777777777777778,
+    "ci_low": 0.6702777777777778,
+    "ci_high": 0.8925925925925925,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.7777777777777778
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "all_five",
+    "length": 32,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 1.0
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_raw_centroid",
+    "balanced_group_accuracy": 0.9888888888888889,
+    "ci_low": 0.9555555555555556,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9888888888888889
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_function_centroid",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 1.0
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_mask50_centroid",
+    "balanced_group_accuracy": 0.9888888888888889,
+    "ci_low": 0.9555555555555556,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9888888888888889
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_mask100_centroid",
+    "balanced_group_accuracy": 0.9037037037037037,
+    "ci_low": 0.8296296296296295,
+    "ci_high": 0.9666666666666667,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9037037037037037
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "bert_function_svm",
+    "balanced_group_accuracy": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 1.0
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "burrows_delta_100",
+    "balanced_group_accuracy": 0.7185185185185184,
+    "ci_low": 0.5925925925925927,
+    "ci_high": 0.8259259259259258,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.7185185185185184
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "cosine_delta_100",
+    "balanced_group_accuracy": 0.7629629629629628,
+    "ci_low": 0.6407407407407408,
+    "ci_high": 0.8666666666666667,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.7629629629629628
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "function_svm",
+    "balanced_group_accuracy": 0.5259259259259259,
+    "ci_low": 0.4000000000000001,
+    "ci_high": 0.6481481481481481,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.5259259259259259
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "char_3_5_svm",
+    "balanced_group_accuracy": 0.7333333333333333,
+    "ci_low": 0.6147222222222223,
+    "ci_high": 0.8481481481481481,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.7333333333333333
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "masked_char_3_5_svm",
+    "balanced_group_accuracy": 0.6407407407407407,
+    "ci_low": 0.5185185185185185,
+    "ci_high": 0.7518518518518518,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.6407407407407407
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "grammar_svm",
+    "balanced_group_accuracy": 0.674074074074074,
+    "ci_low": 0.5554629629629629,
+    "ci_high": 0.7888888888888889,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.674074074074074
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  },
+  {
+    "scenario": "elegiac_three",
+    "length": 32,
+    "method": "old_rank_consensus",
+    "balanced_group_accuracy": 0.9777777777777777,
+    "ci_low": 0.9333333333333333,
+    "ci_high": 1.0,
+    "groups": 45,
+    "passages": 72,
+    "author_accuracy": {
+      "Ovid": 0.9777777777777777
+    },
+    "author_groups": {
+      "Ovid": 45
+    }
+  }
+]

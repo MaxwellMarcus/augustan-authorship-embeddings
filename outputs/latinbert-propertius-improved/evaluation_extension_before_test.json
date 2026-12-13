@@ -1,0 +1,8 @@
+{
+  "decision": "After global validation-only selection lock, evaluate all three fixed trial winners on the original Propertius test, rather than only the global winner and longer control.",
+  "reason": "Determine whether transfer to an unseen elegist differs from development performance on familiar authors.",
+  "timing": "Recorded after training configuration was fixed and before any new test embeddings or scores.",
+  "constraint": "Do not change the global winner, checkpoints, configurations, or training based on these exploratory results.",
+  "original_decision_file_mtime_utc": "2026-11-18T16:40:32.917987+00:00",
+  "timing_clarification": "Filesystem timestamps show the final trial had already completed when this extension was recorded. The earlier description that it was recorded during that trial was inaccurate; the evaluation decision itself is unchanged."
+}

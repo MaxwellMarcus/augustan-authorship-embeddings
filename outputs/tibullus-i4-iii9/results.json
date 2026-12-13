@@ -1,0 +1,134 @@
+{
+  "pair": {
+    "poem_a": "Tibullus:Elegies:1.4",
+    "poem_b": "Target:IX",
+    "cosine": 0.9781463614247768,
+    "couplets_a": 42,
+    "couplets_b": 12
+  },
+  "III9_vs_Tibullus_I_II": [
+    {
+      "poem": "Tibullus:Elegies:1.2",
+      "cosine": 0.9804560519726297,
+      "couplets": 49
+    },
+    {
+      "poem": "Tibullus:Elegies:1.5",
+      "cosine": 0.9783470510061097,
+      "couplets": 38
+    },
+    {
+      "poem": "Tibullus:Elegies:1.4",
+      "cosine": 0.9781463614247768,
+      "couplets": 42
+    },
+    {
+      "poem": "Tibullus:Elegies:1.1",
+      "cosine": 0.9780010649762038,
+      "couplets": 39
+    },
+    {
+      "poem": "Tibullus:Elegies:1.9",
+      "cosine": 0.9775660956394412,
+      "couplets": 42
+    },
+    {
+      "poem": "Tibullus:Elegies:2.4",
+      "cosine": 0.9770731126907463,
+      "couplets": 30
+    },
+    {
+      "poem": "Tibullus:Elegies:1.3",
+      "cosine": 0.9767166233069431,
+      "couplets": 47
+    },
+    {
+      "poem": "Tibullus:Elegies:2.3",
+      "cosine": 0.9764396611548232,
+      "couplets": 38
+    },
+    {
+      "poem": "Tibullus:Elegies:1.6",
+      "cosine": 0.9754790170349528,
+      "couplets": 43
+    },
+    {
+      "poem": "Tibullus:Elegies:2.6",
+      "cosine": 0.9745432044252325,
+      "couplets": 27
+    },
+    {
+      "poem": "Tibullus:Elegies:1.10",
+      "cosine": 0.9744757704720749,
+      "couplets": 33
+    },
+    {
+      "poem": "Tibullus:Elegies:1.8",
+      "cosine": 0.9732555312859942,
+      "couplets": 39
+    },
+    {
+      "poem": "Tibullus:Elegies:2.5",
+      "cosine": 0.9722723386600046,
+      "couplets": 60
+    },
+    {
+      "poem": "Tibullus:Elegies:2.1",
+      "cosine": 0.9718416531890006,
+      "couplets": 45
+    },
+    {
+      "poem": "Tibullus:Elegies:1.7",
+      "cosine": 0.9668154191712284,
+      "couplets": 32
+    },
+    {
+      "poem": "Tibullus:Elegies:2.2",
+      "cosine": 0.9599410310537169,
+      "couplets": 11
+    }
+  ],
+  "I4_vs_Garland": [
+    {
+      "poem": "Target:X",
+      "cosine": 0.9846169694542103,
+      "couplets": 13
+    },
+    {
+      "poem": "Target:XI",
+      "cosine": 0.9797565718690499,
+      "couplets": 10
+    },
+    {
+      "poem": "Target:IX",
+      "cosine": 0.9781463614247768,
+      "couplets": 12
+    },
+    {
+      "poem": "Target:VIII",
+      "cosine": 0.9779568291012216,
+      "couplets": 12
+    },
+    {
+      "poem": "Target:XII",
+      "cosine": 0.9756377657077685,
+      "couplets": 10
+    }
+  ],
+  "Tibullus_I_II_pair_context": {
+    "pairs": 120,
+    "quantiles_025_50_975": [
+      0.97068188601741,
+      0.9867854888137126,
+      0.9917601162646001
+    ],
+    "caveat": "Descriptive context only: unequal poem lengths, shared poems across pairs, no significance test."
+  },
+  "method": "Existing frozen LatinBERT unit vectors for each couplet; float64 equal-couplet mean, then unit normalization. No new encoding or training. For a single poem, the equal-poem and equal-couplet collection formulas coincide.",
+  "limitations": [
+    "Cosine similarity is not an authorship probability.",
+    "Topic and author traits are not separated by this averaging method.",
+    "I.4 has 84 usable lines and III.9 has 24; lengths are not matched.",
+    "Ranking differences are descriptive; no calibrated uncertainty or significance claim."
+  ]
+}

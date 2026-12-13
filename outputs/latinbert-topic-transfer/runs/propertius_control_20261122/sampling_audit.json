@@ -1,0 +1,16 @@
+{
+  "means": {
+    "elegiac:positive_content_cosine": 0.06038528887761964,
+    "elegiac:negative_content_cosine": 0.0435945990236683,
+    "elegiac:matched_negative_content_cosine": 0.04321943494077358,
+    "elegiac:positive_cross_work_fraction": 0.225,
+    "elegiac:negative_wordcount_difference": 1.0709876543209877,
+    "hexameter:positive_content_cosine": 0.046701525539133905,
+    "hexameter:negative_content_cosine": -0.0034108921012375505,
+    "hexameter:matched_negative_content_cosine": -0.0022956864075644665,
+    "hexameter:positive_cross_work_fraction": 0.40925925925925927,
+    "hexameter:negative_wordcount_difference": 1.0612654320987653
+  },
+  "audit_batches_per_meter": 90,
+  "length_pool_fallbacks": 82
+}

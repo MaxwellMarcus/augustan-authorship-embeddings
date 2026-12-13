@@ -1,0 +1,23 @@
+{
+  "poems_sha256": "94beb47711364edc1a5a7da56da3341369f7dab437310bd2fc4b7c9e92c4f576",
+  "inputs_sha256": "827c1323641419004d2f9a1ef29f497681e380ec15585c85cd222b0af541144a",
+  "reference_vectors_sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+  "encoder_script_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+  "script_sha256": "3b66ea7ed4f6a78d5671cd3b0a394829dadc130a1622dc4216aef768b1142170",
+  "topic_selection": "random.Random(20261119).sample from a 30-topic everyday-topic list; all poems drafted before embedding; no score-based text revision",
+  "prior_model_manifest": {
+    "corpus_sha256": "cd524f14896e69ad8fea0d00b3edbaa5479bbab5595ba64ca099a988d34739d4",
+    "base_model_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+    "script_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+    "tokenizer_sha256": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+    "seed": 20261119,
+    "trials_per_author_pair": 1000,
+    "input_sha256": "67c25b12356d27c044241264484f642eaf2a318acd771f7c44b41d97eb2a80a9",
+    "runtime": {
+      "device": "mps",
+      "dtype": "torch.float16",
+      "torch": "2.7.1",
+      "batch_size": 24
+    }
+  }
+}

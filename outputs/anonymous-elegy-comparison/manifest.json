@@ -1,0 +1,29 @@
+{
+  "inputs_sha256": "f4237b5e9306cb1553f7f3fef0c55e17b07e52bfa0049f7b3e9ec23291ecbc6e",
+  "encoder_sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d",
+  "model_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+  "tokenizer_sha256": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+  "base_embeddings_sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3",
+  "base_inputs_sha256": "aab8cfb7ab0a64cbf457e56f804a3344e57f352269ff65d8b0d70401f554b134",
+  "script_sha256": "2e193025b31cbadc2c170f48615070f972c2799ba605e1a62591fabc29b6f4c9",
+  "source_files": {
+    "sources/mappola1739.html": "f83b2b04983d5ebce7cf583917d21b63a038b939773c64dfb3fc44750ea10c7b",
+    "sources/graffiti.pdf": "2306a30ffa7678f4aa67ff9c9f7d46aa24bb39391ebeaf8414e458620bf61f3f",
+    "sources/graffiti.txt": "ab355d98b92368c605dbfc72707130b65519f71ad5d9cd5a2fc831ec200a8f88",
+    "sources/mappola4091.txt": "1c45bf48c2f06c23e434becdc938c172a503322515d646c59c7aad2e863744b1",
+    "sources/priapea.html": "eeaaf089405a02a3f482ee31f6560f086642097c0edcb634ae0a143c1fd46b3c",
+    "sources/mappola4091.html": "2a163047732c2e3459886e53dd205fdaf6f7948906621fc80f48b558f782bc51",
+    "sources/mappola1746.html": "b5d352e4d26db4e15538b8fb2a212924450c8d3c23b6bca1495978e80b60359c",
+    "sources/mappola1956.html": "b914f29b430e3bd1a0dacc8e6a4776950965b3760f5d0cdef24efeed4e4a7bbe",
+    "sources/mappola1891.html": "f6ad4512ff1dfbf7bc1d62b016aacefc6769c3e31213776a033a84709c0b5006"
+  },
+  "base_corpus_documents_sha256": "804136e2bde087fead936deee2172a5b86dd3a3743da48b97ea71dfc44b926dd",
+  "date": "2026-11-19",
+  "runtime": {
+    "device": "mps",
+    "dtype": "torch.float16",
+    "torch": "2.7.1",
+    "batch_size": 24
+  },
+  "gender_swap_embeddings_sha256": "1754806fc91e377a2b2028aef2ad05f2e64fb262a882c7a9822e8b90004e59aa"
+}

@@ -1,0 +1,15 @@
+{
+  "runs": {
+    "propertius_20261120": "918d95edb9228c89438533a7295f910140d055add11a8376faaffecca4b29a0d",
+    "propertius_20261121": "41ac0502088e77b35301289bdedd909315355d7153758667b562bd7f66f177f6",
+    "propertius_20261122": "d8baa76a4761ee8e2130567abcef57b8a48b40e4c3619322fef0a095d42ae44a",
+    "tibullus_20261120": "2ead7b6d88718c1febb1d40c0b82b9b0ecf06cb6bd1b0580bf6fe48c54ad84fb",
+    "tibullus_20261121": "fab9dff13a81360c14bce64f698cc0a90c87fd8e987ebe604981278e4c85cf2e",
+    "tibullus_20261122": "6d94f2c7880ddf00063af48fcd42d95b66ca88ca38fc95d539d9e6ebb5d95294",
+    "ovid_20261120": "da708977a080bc927efa5380dfbef081e6c4dfe0d0fc8d04e01e0354cf8c5fe6",
+    "ovid_20261121": "1ebfc0998781b5742f3a66ec77e2725231233a7f5235999c91a1411a81790e2b",
+    "ovid_20261122": "50902abae04b018d965b765b48debdf28517ef07c4c834bcc69bfa7033b8cc65"
+  },
+  "locked_at_utc": "2026-11-19T15:13:10Z",
+  "checkpoint_rule": "Start with identity (step 0); replace on known-author validation macro AUC improvement > .002; stop after 5 consecutive nonimproving checks; maximum 3000. No outer-author scores used."
+}

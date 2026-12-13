@@ -1,0 +1,158 @@
+{
+  "comparisons": [
+    {
+      "reference": "Garland",
+      "original": 0.9792860805993056,
+      "masculine": 0.9771183889974508,
+      "change": -0.0021676916018540503,
+      "archived_original": 0.9792861273182902,
+      "original_rerun_shift": -4.671898440425087e-08
+    },
+    {
+      "reference": "Tibullus",
+      "original": 0.9784534827256055,
+      "masculine": 0.9771198611233249,
+      "change": -0.0013336216022801794,
+      "archived_original": 0.9784536279286024,
+      "original_rerun_shift": -1.4520299667687056e-07
+    },
+    {
+      "reference": "Propertius",
+      "original": 0.9816206005435214,
+      "masculine": 0.9801261520605716,
+      "change": -0.001494448482950047,
+      "archived_original": 0.9816207920515182,
+      "original_rerun_shift": -1.915079969704435e-07
+    },
+    {
+      "reference": "Ovid",
+      "original": 0.9823230130751006,
+      "masculine": 0.9807536479789232,
+      "change": -0.0015693650961773895,
+      "archived_original": 0.98232366921106,
+      "original_rerun_shift": -6.561359587526512e-07
+    },
+    {
+      "reference": "Short Propertius",
+      "original": 0.9722781648517883,
+      "masculine": 0.971624885094958,
+      "change": -0.0006532797568297229,
+      "archived_original": 0.9722796406754667,
+      "original_rerun_shift": -1.4758236785547842e-06
+    }
+  ],
+  "per_poem": {
+    "Target:XIII": {
+      "couplets": 5,
+      "original_vs_masculine": 0.9977580775004401
+    },
+    "Target:XIV": {
+      "couplets": 4,
+      "original_vs_masculine": 0.9986370389447299
+    },
+    "Target:XV": {
+      "couplets": 2,
+      "original_vs_masculine": 0.9945693688838285
+    },
+    "Target:XVI": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9922276729761411
+    },
+    "Target:XVII": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9979757510242822
+    },
+    "Target:XVIII": {
+      "couplets": 3,
+      "original_vs_masculine": 0.9981673096279121
+    }
+  },
+  "metrics": {
+    "equal_couplet": {
+      "original_vs_masculine": 0.9990817437333929,
+      "comparisons": {
+        "Garland": {
+          "original": 0.9792860805993056,
+          "masculine": 0.9771183889974508,
+          "change": -0.0021676916018540503,
+          "archived_original": 0.9792861273182902,
+          "original_rerun_shift": -4.671898440425087e-08
+        },
+        "Tibullus": {
+          "original": 0.9784534827256055,
+          "masculine": 0.9771198611233249,
+          "change": -0.0013336216022801794,
+          "archived_original": 0.9784536279286024,
+          "original_rerun_shift": -1.4520299667687056e-07
+        },
+        "Propertius": {
+          "original": 0.9816206005435214,
+          "masculine": 0.9801261520605716,
+          "change": -0.001494448482950047,
+          "archived_original": 0.9816207920515182,
+          "original_rerun_shift": -1.915079969704435e-07
+        },
+        "Ovid": {
+          "original": 0.9823230130751006,
+          "masculine": 0.9807536479789232,
+          "change": -0.0015693650961773895,
+          "archived_original": 0.98232366921106,
+          "original_rerun_shift": -6.561359587526512e-07
+        },
+        "Short Propertius": {
+          "original": 0.9722781648517883,
+          "masculine": 0.971624885094958,
+          "change": -0.0006532797568297229,
+          "archived_original": 0.9722796406754667,
+          "original_rerun_shift": -1.4758236785547842e-06
+        }
+      },
+      "original_rerun_vs_archived_cosine": 0.9999999893297893,
+      "change_vector_norm": 0.04285455090435644,
+      "angular_change_degrees": 2.4555728279592177
+    },
+    "equal_poem": {
+      "original_vs_masculine": 0.9989252707248227,
+      "comparisons": {
+        "Garland": {
+          "original": 0.9783537632574887,
+          "masculine": 0.9758924508273756,
+          "change": -0.0024613124301140345,
+          "archived_original": 0.9783547590423691,
+          "original_rerun_shift": -9.95784879270259e-07
+        },
+        "Tibullus": {
+          "original": 0.9768997571790647,
+          "masculine": 0.975419755985083,
+          "change": -0.001480001193981742,
+          "archived_original": 0.9769005679093664,
+          "original_rerun_shift": -8.107303016375391e-07
+        },
+        "Propertius": {
+          "original": 0.9816951461059713,
+          "masculine": 0.9800148168430466,
+          "change": -0.0016803292629245033,
+          "archived_original": 0.9816958618797655,
+          "original_rerun_shift": -7.157737938549088e-07
+        },
+        "Ovid": {
+          "original": 0.9816329543984907,
+          "masculine": 0.9798215616314162,
+          "change": -0.001811392767074588,
+          "archived_original": 0.981633541692288,
+          "original_rerun_shift": -5.87293797938915e-07
+        },
+        "Short Propertius": {
+          "original": 0.9727275358645355,
+          "masculine": 0.9720870097507288,
+          "change": -0.0006405261138056943,
+          "archived_original": 0.9727285856304927,
+          "original_rerun_shift": -1.0497659583295213e-06
+        }
+      },
+      "original_rerun_vs_archived_cosine": 0.9999999889686678,
+      "change_vector_norm": 0.04636225350816044,
+      "angular_change_degrees": 2.6565994180653885
+    }
+  }
+}

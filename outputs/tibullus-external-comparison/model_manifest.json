@@ -1,0 +1,28 @@
+{
+  "versions": {
+    "torch": "2.7.1",
+    "transformers": "4.54.1",
+    "tokenizers": "0.21.4",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "matplotlib": "3.9.4",
+    "stanza": "1.15.1",
+    "pypdf": "6.14.0"
+  },
+  "model_files_sha256": {
+    "model.safetensors": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+    "LICENSE": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8",
+    "tokenizer_config.json": "65b151e2a3433e826388affc3e9e723121db67cf017ad93bf4fb5b2ff3b22b0f",
+    "config.json": "0a8ff8fc4abcfbfc688b1162a996190b341f3e6ff9430ef904c891abc2f0acd2",
+    "tokenizer.json": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+    "README.md": "c067271d453a9f0bbcf3892da4e491fea53907c59b88f5671ba8ddc113f1e702",
+    "tokenization_latin_bert.py": "605fc558f0c0898c607e2b9117b10de22352f32e16ec86aa204d45fdd6cb29b9",
+    "latin.subword.encoder": "cbb5ec9e2157e79c6b023a429382ad38003f5887d6a4ae56c4f78fb47341aedd"
+  },
+  "stanza_files_sha256": {
+    "resources.json": "a09dd4834c631e10dd5a91d68c8c7d3112a7cd5d43a7b656a557545feb07801b",
+    "la/pos/perseus_nocharlm.pt": "87f9333c7d22220373443832a1c7563f90b33bb3527b125d14652990ed5dcd6e",
+    "la/pretrain/conll17.pt": "48a807cee8e697232f9104aeddfa2a68b557863c9b8d0d72d9370a22d136b22a"
+  }
+}

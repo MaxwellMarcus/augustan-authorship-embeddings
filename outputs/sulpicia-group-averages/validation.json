@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    "6853 unique input IDs",
+    "all five centroids independently recomputed in float64 (allow float32 summation rounding)",
+    "cosine matrix independently recomputed",
+    "final script hash matches manifest",
+    "all local report links and images exist",
+    "all 11 target poems and 77 target couplets retained"
+  ],
+  "centroid_max_absolute_errors": {
+    "Sulpicia": 1.8737223550502335e-08,
+    "Garland": 3.921435864917555e-08,
+    "Tibullus": 9.895324315500886e-08,
+    "Propertius": 7.349601557904428e-08,
+    "Ovid": 2.982408968676964e-07
+  },
+  "reference_couplets": {
+    "Tibullus": 615,
+    "Propertius": 1966,
+    "Ovid": 4195
+  }
+}

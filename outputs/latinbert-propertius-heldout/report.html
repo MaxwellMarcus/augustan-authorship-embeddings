@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LatinBERT authorship fine-tuning · Propertius held out</title><style>body{font:17px/1.65 Georgia,serif;color:#203438;background:#f8f6ef;margin:0}main{max-width:960px;margin:auto;padding:40px 28px 80px}h1,h2{font-family:system-ui;line-height:1.25}h1{color:#135c62}h2{margin-top:40px}a{color:#056875}table{border-collapse:collapse;width:100%;font:15px/1.6 system-ui}td,th{padding:10px;border-bottom:1px solid #c8d1cc;text-align:left}th{background:#dfebe5}code{font-size:13px;overflow-wrap:anywhere}pre{overflow:auto;background:#e9ede7;padding:16px}</style><main><h1>LatinBERT authorship adapter · Propertius held out</h1>
+<p><strong>The first fine-tuning run completed successfully on the laptop, but did not demonstrate transfer to the unseen author.</strong> It trained a small adapter, selected update 600 using validation poems only, and then evaluated Propertius. Propertius same-author verification AUC changed from <strong>0.533 to 0.496</strong>—approximately chance. This checkpoint is an experimental artifact, not a validated authorship detector for Book III.</p>
+<p><a href="best_adapter/adapter_model.safetensors">Adapter weights</a> · <a href="best_adapter/adapter_config.json">Adapter configuration</a> · <a href="run_manifest.json">Training manifest</a> · <a href="test_results.json">Full test results</a> · <a href="verification.json">Verification</a></p>
+<h2>Laptop resources and model changes</h2>
+<p>The machine is an Apple M3 Pro with 18 GiB unified memory. The run used PyTorch MPS. The frozen LatinBERT weights were stored in <strong>16-bit floating point</strong>, with <strong>32-bit LoRA adapters and optimizer state</strong>. Observed MPS driver allocation peaked at <strong>1.17 GB</strong> at the logged intervals. This is GPU allocation, not the whole computer's memory use; GPU allocation and process RSS overlap on unified-memory hardware and should not be added together.</p>
+<p>Only <strong>98,304 parameters (0.088%)</strong> were trainable. Rank-8 adapters with scale 16 were attached to attention query and value projections in transformer layers <strong>9–12</strong> (zero-based indices 8–11). Embeddings, the lower eight layers, layer norms, feed-forward weights, and every original base-model parameter remained frozen. A hash over all frozen parameters before and after training matched.</p>
+<p>LoRA and quantization solve different problems: LoRA limits what is trained; quantization compresses stored weights. Here the base weights require roughly 223 MB at 16 bits, and the adapter weights occupy about 0.4 MB. Aggressive 4-bit quantization was unnecessary for this measured memory footprint. The installed bitsandbytes 0.42 build reports no GPU support on this machine; the run used ordinary AdamW and did not upgrade the system stack or offload training to a remote GPU. This is a local compatibility decision, not a claim that newer Apple quantization software cannot work. <a href="https://arxiv.org/abs/2106.09685">LoRA paper</a>; <a href="https://huggingface.co/docs/peft/v0.15.0/package_reference/lora">PEFT versioned configuration reference</a>.</p>
+<h2>Training design</h2>
+<p>One encoder produces a normalized 768-dimensional vector for each pair of lines. It uses the final layer, averages subtokens so each word contributes equal total weight, and excludes special tokens. There is no ensemble and no forced-choice author classifier.</p>
+<p>The objective is supervised contrastive learning: bring together passages from the same author and push apart passages from different authors. Each microbatch contains four different poem/book groups from each of two authors. Positive pairs therefore never come from two nearby passages of the same poem. All negative examples within a microbatch share the same meter. The sampler approximately matches word counts, samples poem groups uniformly, and balances authors within each meter. <a href="https://arxiv.org/abs/2004.11362">Supervised contrastive learning paper</a>.</p>
+<p>Every optimizer update combines one eight-example elegiac microbatch and one eight-example hexameter microbatch. This gives equal weight to the two meters; it does not mean the four authors have equal overall exposure. Ovid participates in both meters. The training authors were Tibullus, Ovid, Virgil, and Horace. Only Tibullus and Ovid supply elegiac training examples.</p>
+<p>During training, each word outside the saved function-word list has a 25% probability of being replaced by a mask token. This discourages dependence on particular names and subject words while preserving function words and their positions. It is a heuristic augmentation: it neither identifies every content word correctly nor guarantees topic-independent style. Evaluation uses unmasked inputs. Base dropout is disabled in the frozen lower eight layers; upper-layer dropout and 5% adapter dropout provide additional regularization during training.</p>
+<p>The inputs use <code>[CLS] line 1 [SEP] line 2 [SEP]</code>, with separate segment identifiers. The corpus's normalization and author-signature neutralization are retained. Author labels, titles, references, and filenames are never tokenized. Inputs are dynamically padded, capped at 96 tokens, and rejected rather than silently truncated if too long. The observed train/validation maximum was 32 tokens.</p>
+<p>The optimization schedule was AdamW, initial maximum learning rate 0.0002, 30 warm-up updates, cosine decay, weight decay 0.01, and gradient clipping at 1.0. Gradient accumulation combines two microbatches. The run completed <strong>600 updates / 9,600 passage exposures</strong>, visiting <strong>4,875 unique training pairs</strong> out of 13,017 candidates. Because sampling is balanced and uses replacement, this is not a full ordinary epoch. The measured training loop, including periodic validation, took about <strong>44 seconds</strong>; model loading, preparation, final testing, and artifact checks are additional.</p>
+<p>A conservative memory cap and a system-available-memory guard were set, with a 20-minute time cap and early stopping after three unimproved checks. Neither the memory nor time limit was reached. Every 100 updates, a validation score was measured and adapter checkpoints saved.</p>
+<h2>Selection and the held-out test</h2>
+<p>Propertius supplied <strong>zero training or validation examples</strong>. All 92 Propertius poem groups were reserved for final evaluation; at most four eligible pairs were sampled per group, giving 367 Propertius inputs. The original disputed Book III poems, Sulpicia targets, anonymous challenges, and Grattius were not used in this run.</p>
+<p>Poem/book groups remained intact across all splits. The selected checkpoint maximized the mean validation AUC over five author/meter categories. This criterion was fixed before testing and weights hexameter categories three-fifths overall. Validation improved from <strong>0.518 to 0.634</strong>. The selected checkpoint was update 600. Propertius test embeddings were computed only after writing <code>selection_locked.json</code>; no subsequent training or checkpoint change used these results.</p>
+<p>For verification, positives compare different poem groups by the same author; negatives compare other authors in the same meter, with approximately matched word counts. AUC measures how well cosine similarity separates these comparisons: <strong>0.5 is chance ranking, 1.0 is perfect ranking</strong>. It is not percent accuracy or the probability a disputed poem belongs to an author.</p>
+<table>
+<thead>
+<tr>
+<th>Final test category</th>
+<th style="text-align: right;">Original encoder AUC</th>
+<th style="text-align: right;">Adapted encoder AUC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hexameter · Horace</td>
+<td style="text-align: right;">0.570</td>
+<td style="text-align: right;">0.899</td>
+</tr>
+<tr>
+<td>elegiac · Ovid</td>
+<td style="text-align: right;">0.514</td>
+<td style="text-align: right;">0.565</td>
+</tr>
+<tr>
+<td>hexameter · Ovid</td>
+<td style="text-align: right;">0.658</td>
+<td style="text-align: right;">0.815</td>
+</tr>
+<tr>
+<td>elegiac · Propertius</td>
+<td style="text-align: right;">0.533</td>
+<td style="text-align: right;">0.496</td>
+</tr>
+<tr>
+<td>elegiac · Tibullus</td>
+<td style="text-align: right;">0.337</td>
+<td style="text-align: right;">0.391</td>
+</tr>
+<tr>
+<td>hexameter · Virgil</td>
+<td style="text-align: right;">0.595</td>
+<td style="text-align: right;">0.750</td>
+</tr>
+</tbody>
+</table>
+<p>The overall six-category mean improved from 0.535 to 0.653, but that aggregate masks the failed Propertius transfer. Gains are strongest in hexameter categories. They could include genre or topic distinctions; the experiment does not establish that all gains are author-specific style.</p>
+<p>Propertius has 2,202 sampled comparison records, repeatedly using the same 367 inputs and 92 poem groups. These are <strong>not 2,202 independent trials</strong>. The Tibullus known-author test has only two poem groups, so its result is especially unstable. No confidence interval, calibrated rejection threshold, or authorship probability is claimed. The baseline and adapted encoders use exactly the same preprocessing, pooling, precision, and test comparisons.</p>
+<p>This result establishes that the resource-efficient pipeline works; it does not establish that this objective and corpus produce useful embeddings for an unseen elegist. The main constraints are the two-author elegiac training set, very short inputs, a validation criterion dominated numerically by hexameter categories, and residual topic/work effects. These are plausible explanations, not isolated causal findings. There is no evidence here that quantization is the limiting factor—we did not use 4-bit quantization.</p>
+<p>For another experiment, I would predefine an elegy-focused validation criterion and a stronger cross-work or inner held-out-author test before changing training. Now that Propertius results have been inspected, further method choices informed by this result are exploratory; a fresh independent author test would be needed for a strong confirmation. No Book III attribution was attempted with this unsuccessful transfer checkpoint.</p>
+<h2>Saved artifacts and use</h2>
+<ul>
+<li><code>best_adapter/</code>: selected adapter weights and configuration; approximately 0.4 MB of weights.</li>
+<li><code>last_adapter/</code>: final checkpoint, also update 600 in this run.</li>
+<li><code>embed.py</code>: reloads the local base model plus adapter and produces embeddings from corpus-format <code>id</code> and <code>model_text</code> JSONL records.</li>
+<li><code>train.py</code>, <code>function_words.txt</code>, <code>requirements.txt</code>: training implementation, augmentation vocabulary, and recorded dependency versions.</li>
+<li><code>training_log.jsonl</code>, <code>validation_history.json</code>, <code>baseline_validation.json</code>: progress and selection evidence.</li>
+<li><code>validation_design.json</code>, <code>test_design.json</code>, <code>test_embeddings.npz</code>: exact sampled examples/comparisons and baseline/adapted test vectors.</li>
+<li><code>run_manifest.json</code>, <code>selection_locked.json</code>, <code>verification.json</code>: provenance, resource measurements, and checks.</li>
+</ul>
+<p>The base model is the existing local <code>latincy/latin-bert</code> snapshot at revision <code>9059203ef18c6f284ef4524e15e325cfab567472</code>. It is not duplicated in this package. The checkpoint is compatible with the recorded PyTorch/Transformers/PEFT versions. Frozen base parameters were unchanged, all saved embeddings are finite and unit normalized, and a fresh adapter reload reproduced the first test batch <strong>exactly</strong> (maximum absolute difference 0.0).</p>
+<p>Example from the project root:</p>
+<pre><code class="language-sh">work/venv/bin/python outputs/latinbert-propertius-heldout/embed.py \
+  --input your_normalized_two_line_inputs.jsonl \
+  --output work/your_embeddings.npz \
+  --base-model work/model
+</code></pre>
+<p>The training optimizer state is retained separately under the project's <code>work/</code> directory. The portable adapter is sufficient for inference; exact training resume is not exposed as a command-line feature in this first implementation. Re-running training would overwrite this experiment, so preserve the artifact directory first.</p>
+<p>“Held out” refers to this supervised experiment. LatinBERT may have seen Propertius during pretraining. Text-source licensing and provenance remain in the corpus manifest; the base model's MIT notice is included as <code>BASE_MODEL_LICENSE</code>.</p></main></html>

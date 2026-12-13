@@ -1,0 +1,10 @@
+{
+  "finite_unit_vectors": true,
+  "standalone_inference_max_abs_error": 0.0,
+  "reloaded_checkpoint_validation_auc_error": 0.0,
+  "selected_adapter_sha256": "173d448186e3a5a406bb4f8215e28b1fc79aef6f9d1b71be5109a7035cb99ea7",
+  "frozen_base_unchanged_all_trials": true,
+  "train_validation_poem_groups_disjoint": true,
+  "test_separate": true,
+  "propertius_excluded_from_training_and_selection": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "reloaded_adapter_embedding_max_abs_difference": 0.0,
+  "all_test_embeddings_finite_and_unit_normalized": true,
+  "base_parameters_unchanged": true,
+  "trainable_parameters": 98304,
+  "propertius_train_or_validation_examples": 0,
+  "test_evaluated_after_checkpoint_selection": true
+}

@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "macro_auc": 0.5346012389318783,
+    "stratum_auc": {
+      "hexameter:Horace": 0.5700231481481481,
+      "elegiac:Ovid": 0.5137803819444444,
+      "hexameter:Ovid": 0.6583333333333332,
+      "elegiac:Propertius": 0.5331789034986771,
+      "elegiac:Tibullus": 0.3368055555555555,
+      "hexameter:Virgil": 0.595486111111111
+    },
+    "comparisons": 2802
+  },
+  "adapted": {
+    "macro_auc": 0.6525708041666811,
+    "stratum_auc": {
+      "hexameter:Horace": 0.8991126543209876,
+      "elegiac:Ovid": 0.5648871527777777,
+      "hexameter:Ovid": 0.8147222222222222,
+      "elegiac:Propertius": 0.4960777956790994,
+      "elegiac:Tibullus": 0.390625,
+      "hexameter:Virgil": 0.75
+    },
+    "comparisons": 2802
+  },
+  "propertius_baseline": {
+    "macro_auc": 0.5331789034986771,
+    "stratum_auc": {
+      "elegiac:Propertius": 0.5331789034986771
+    },
+    "comparisons": 2202
+  },
+  "propertius_adapted": {
+    "macro_auc": 0.4960777956790994,
+    "stratum_auc": {
+      "elegiac:Propertius": 0.4960777956790994
+    },
+    "comparisons": 2202
+  },
+  "interpretation": "Same-author AUC uses different poem groups and same-meter negatives. Descriptive exploratory scores, not calibrated authorship probabilities. No Book III inference performed."
+}

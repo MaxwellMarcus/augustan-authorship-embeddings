@@ -1,0 +1,804 @@
+{
+  "core": [
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII"
+  ],
+  "extended": [
+    "IX",
+    "XI",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII"
+  ],
+  "whole_cycle": [
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII",
+    "XIII",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
+    "XVIII"
+  ],
+  "analysis_type": "Post-hoc descriptive summary of unchanged prior results; no independent authorship test",
+  "matrices": {
+    "c4_raw_last4_centered_cosine.csv": {
+      "mean_within_core": 0.07483346666666665,
+      "mean_core_to_other_elegiacs": -0.15026292307692307,
+      "difference": 0.22509638974358973,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XII",
+        "XIV": "XV",
+        "XV": "XIV",
+        "XVI": "XVIII",
+        "XVII": "XVIII",
+        "XVIII": "XVI"
+      },
+      "core_members_with_core_nearest_neighbor": 5,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.048179433333333334
+        },
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": -0.037415533333333334
+        },
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": -0.05266023333333334
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": -0.0931483
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": -0.13251183333333333
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": -0.13456241666666666
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": -0.17599528333333334
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": -0.19770275000000004
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": -0.2045963166666667
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": -0.2154756
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": -0.22488411666666666
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": -0.26613258333333334
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": -0.26651246666666667
+        }
+      ],
+      "input_sha256": "ddced354383bb49dfa836fc2aff33faa9d0d80fa81db4bd6f3602e8dffdc0cd2"
+    },
+    "c4_function_last4_centered_cosine.csv": {
+      "mean_within_core": 0.05379310666666667,
+      "mean_core_to_other_elegiacs": -0.1334634141025641,
+      "difference": 0.18725652076923077,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XVIII",
+        "XIV": "XV",
+        "XV": "XIV",
+        "XVI": "XVIII",
+        "XVII": "XVIII",
+        "XVIII": "XVI"
+      },
+      "core_members_with_core_nearest_neighbor": 6,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.016036250000000002
+        },
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": -0.029049900000000003
+        },
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": -0.05958338333333333
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": -0.07053256666666667
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": -0.0750833
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": -0.1053176
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": -0.1741999
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": -0.18507360000000003
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": -0.1885863666666667
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": -0.19115973333333333
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": -0.21459341666666668
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": -0.22598506666666665
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": -0.2318958
+        }
+      ],
+      "input_sha256": "c3670fb7747ce266887141246086ff703ede2eac80c7008f56c13f420a2b2f1a"
+    },
+    "c4_mask50_last4_centered_cosine.csv": {
+      "mean_within_core": 0.0513931,
+      "mean_core_to_other_elegiacs": -0.13703088974358973,
+      "difference": 0.18842398974358973,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XVIII",
+        "XIV": "XV",
+        "XV": "XIV",
+        "XVI": "XVIII",
+        "XVII": "XVIII",
+        "XVIII": "XVII"
+      },
+      "core_members_with_core_nearest_neighbor": 6,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.024498383333333335
+        },
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": -0.03750648333333334
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": -0.052423250000000005
+        },
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": -0.08261125000000001
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": -0.12097155
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": -0.12506085
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": -0.1688487
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": -0.17076256666666667
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": -0.1777
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": -0.18474178333333333
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": -0.22252755000000002
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": -0.23104196666666668
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": -0.231704
+        }
+      ],
+      "input_sha256": "05ea81c041e21a4883b63dc75e45bc42445964ceebd7bd6c4c44a0344426f579"
+    },
+    "c4_mask100_last4_centered_cosine.csv": {
+      "mean_within_core": 0.14264391999999998,
+      "mean_core_to_other_elegiacs": -0.18741621410256412,
+      "difference": 0.3300601341025641,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XVIII",
+        "XIV": "XV",
+        "XV": "XIX",
+        "XVI": "XVIII",
+        "XVII": "XVIII",
+        "XVIII": "XVI"
+      },
+      "core_members_with_core_nearest_neighbor": 5,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": 0.1232451
+        },
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": 0.08171731666666666
+        },
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.03547686666666667
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": -0.0904621
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": -0.2035981
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": -0.20859668333333334
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": -0.2560183833333334
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": -0.26681293333333334
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": -0.2689452333333333
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": -0.29203236666666665
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": -0.3248192833333334
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": -0.3797976166666667
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": -0.3857673666666666
+        }
+      ],
+      "input_sha256": "0cf9c228f8c2568170ef4bcd0148a2a5549f2b8d5ddd4851cb6d3f7546d42dd6"
+    },
+    "style_consensus.csv": {
+      "mean_within_core": 0.45119617333333334,
+      "mean_core_to_other_elegiacs": 0.35800310769230764,
+      "difference": 0.0931930656410257,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XVIII",
+        "XIV": "II",
+        "XV": "XIX",
+        "XVI": "XVIII",
+        "XVII": "XI",
+        "XVIII": "XIII"
+      },
+      "core_members_with_core_nearest_neighbor": 3,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": 0.5397395166666666
+        },
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": 0.4805954333333333
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": 0.44311535
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": 0.39752790000000005
+        },
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.38636365000000006
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": 0.3781233333333333
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": 0.34303561666666665
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": 0.32163743333333333
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": 0.3074162666666667
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": 0.30475810000000003
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": 0.2995747
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": 0.25252525
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": 0.19962784999999997
+        }
+      ],
+      "input_sha256": "e42700fb3063125fe9364d64cda8d19ecb2f832ddcd269b8608c859df88a5a1f"
+    },
+    "matched4verse_mean_affinity.csv": {
+      "mean_within_core": 0.5966645466666667,
+      "mean_core_to_other_elegiacs": 0.46144307435897447,
+      "difference": 0.13522147230769221,
+      "within_pair_count": 15,
+      "between_pair_count": 78,
+      "nearest_neighbor_all_21": {
+        "XIII": "XVIII",
+        "XIV": "XVI",
+        "XV": "XX",
+        "XVI": "XV",
+        "XVII": "XX",
+        "XVIII": "XIII"
+      },
+      "core_members_with_core_nearest_neighbor": 4,
+      "outsider_affinity_to_core": [
+        {
+          "poem": "XX",
+          "mean_affinity_to_core": 0.6948902166666667
+        },
+        {
+          "poem": "XI",
+          "mean_affinity_to_core": 0.5831855333333333
+        },
+        {
+          "poem": "XIX",
+          "mean_affinity_to_core": 0.5259596166666667
+        },
+        {
+          "poem": "XII",
+          "mean_affinity_to_core": 0.5188113
+        },
+        {
+          "poem": "X",
+          "mean_affinity_to_core": 0.4827251166666667
+        },
+        {
+          "poem": "I",
+          "mean_affinity_to_core": 0.4679407166666667
+        },
+        {
+          "poem": "IX",
+          "mean_affinity_to_core": 0.44048591666666664
+        },
+        {
+          "poem": "VI",
+          "mean_affinity_to_core": 0.41940271666666673
+        },
+        {
+          "poem": "III",
+          "mean_affinity_to_core": 0.41494895000000004
+        },
+        {
+          "poem": "II",
+          "mean_affinity_to_core": 0.39888968333333336
+        },
+        {
+          "poem": "IV",
+          "mean_affinity_to_core": 0.3831494
+        },
+        {
+          "poem": "VIII",
+          "mean_affinity_to_core": 0.33604758333333334
+        },
+        {
+          "poem": "V",
+          "mean_affinity_to_core": 0.33232321666666664
+        }
+      ],
+      "input_sha256": "568742d951b7567422bb2eac5f50a9e7a1304501f5b9ed4466af59ff018762d2"
+    }
+  },
+  "poems": [
+    {
+      "poem": "VIII",
+      "verses": 24,
+      "incipit": "Sulpicia est tibi culta tuis, Mars magne, kalendis;"
+    },
+    {
+      "poem": "IX",
+      "verses": 24,
+      "incipit": "Parce meo iuueni, seu quis bona pascua campi"
+    },
+    {
+      "poem": "X",
+      "verses": 26,
+      "incipit": "Huc ades et tenerae morbos expelle puellae,"
+    },
+    {
+      "poem": "XI",
+      "verses": 20,
+      "incipit": "Qui mihi te, Cerinthe, dies dedit, hic mihi sanctus"
+    },
+    {
+      "poem": "XII",
+      "verses": 20,
+      "incipit": "Natalis Iuno, sanctos cape turis aceruos,"
+    },
+    {
+      "poem": "XIII",
+      "verses": 10,
+      "incipit": "Tandem uenit amor, qualem texisse pudori"
+    },
+    {
+      "poem": "XIV",
+      "verses": 8,
+      "incipit": "Inuisus natalis adest, qui rure molesto"
+    },
+    {
+      "poem": "XV",
+      "verses": 4,
+      "incipit": "Scis iter ex animo sublatum triste puellae?"
+    },
+    {
+      "poem": "XVI",
+      "verses": 6,
+      "incipit": "Gratum est, securus multum quod iam tibi de me"
+    },
+    {
+      "poem": "XVII",
+      "verses": 6,
+      "incipit": "Estne tibi, Cerinthe, tuae pia cura puellae,"
+    },
+    {
+      "poem": "XVIII",
+      "verses": 6,
+      "incipit": "Ne tibi sim, mea lux, aeque iam feruida cura"
+    }
+  ],
+  "core_total_verses": 40,
+  "verification_context": [
+    {
+      "scenario": "elegiac_three",
+      "length": 4,
+      "method": "bert_function_centroid",
+      "auc": 0.5406021543302636,
+      "balanced_accuracy": 0.5267332683560755,
+      "false_positive_rate": 0.3447595841455491,
+      "true_positive_rate": 0.3982261208576998,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.5459469055111756,
+          "balanced_accuracy": 0.5389161220043573,
+          "true_positive_rate": 0.6398692810457517,
+          "false_positive_rate": 0.5620370370370371,
+          "threshold": -0.012248665602413581,
+          "pairs": 496
+        },
+        {
+          "fold": 1,
+          "auc": 0.5239498103768255,
+          "balanced_accuracy": 0.5257806826434277,
+          "true_positive_rate": 0.298474945533769,
+          "false_positive_rate": 0.24691358024691368,
+          "threshold": 0.07061777172867299,
+          "pairs": 465
+        },
+        {
+          "fold": 2,
+          "auc": 0.5740670808789907,
+          "balanced_accuracy": 0.5484204793028322,
+          "true_positive_rate": 0.3690631808278867,
+          "false_positive_rate": 0.27222222222222237,
+          "threshold": 0.05546435625190517,
+          "pairs": 465
+        },
+        {
+          "fold": 3,
+          "auc": 0.5995159004290013,
+          "balanced_accuracy": 0.5557992202729045,
+          "true_positive_rate": 0.40594541910331394,
+          "false_positive_rate": 0.2943469785575049,
+          "threshold": 0.04490515060093062,
+          "pairs": 465
+        },
+        {
+          "fold": 4,
+          "auc": 0.4595310744553247,
+          "balanced_accuracy": 0.46474983755685517,
+          "true_positive_rate": 0.27777777777777785,
+          "false_positive_rate": 0.34827810266406756,
+          "threshold": 0.04579109143421077,
+          "pairs": 465
+        }
+      ]
+    },
+    {
+      "scenario": "elegiac_three",
+      "length": 16,
+      "method": "bert_function_centroid",
+      "auc": 0.6457466983390898,
+      "balanced_accuracy": 0.5981965625756477,
+      "false_positive_rate": 0.45816025175502306,
+      "true_positive_rate": 0.6545533769063181,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.5896530299362542,
+          "balanced_accuracy": 0.566285403050109,
+          "true_positive_rate": 0.5529411764705883,
+          "false_positive_rate": 0.4203703703703704,
+          "threshold": -0.001282379433721871,
+          "pairs": 465
+        },
+        {
+          "fold": 1,
+          "auc": 0.6478294198337771,
+          "balanced_accuracy": 0.6434458968772694,
+          "true_positive_rate": 0.7381263616557733,
+          "false_positive_rate": 0.4512345679012346,
+          "threshold": 0.006143636987785308,
+          "pairs": 465
+        },
+        {
+          "fold": 2,
+          "auc": 0.6404896353966422,
+          "balanced_accuracy": 0.5684095860566449,
+          "true_positive_rate": 0.689760348583878,
+          "false_positive_rate": 0.5529411764705882,
+          "threshold": -0.003763356132510582,
+          "pairs": 465
+        },
+        {
+          "fold": 3,
+          "auc": 0.6899840411701944,
+          "balanced_accuracy": 0.6231239409343985,
+          "true_positive_rate": 0.5898692810457516,
+          "false_positive_rate": 0.3436213991769548,
+          "threshold": 0.014234410789975803,
+          "pairs": 435
+        },
+        {
+          "fold": 4,
+          "auc": 0.6607773653585809,
+          "balanced_accuracy": 0.5897179859598161,
+          "true_positive_rate": 0.7020697167755993,
+          "false_positive_rate": 0.5226337448559673,
+          "threshold": -0.0024632756659224726,
+          "pairs": 435
+        }
+      ]
+    }
+  ],
+  "four_line_reference_classifier_comparisons": [
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XIII",
+      "verses": 10,
+      "closest": "Ovid",
+      "runner_up": "Propertius",
+      "scores": {
+        "Ovid": 0.5943904497967365,
+        "Propertius": -0.6468742153368496,
+        "Tibullus": -1.2078260016174545
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XIV",
+      "verses": 8,
+      "closest": "Propertius",
+      "runner_up": "Ovid",
+      "scores": {
+        "Ovid": -0.7143795934437895,
+        "Propertius": 0.5569656163858001,
+        "Tibullus": -1.7145573985314981
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XV",
+      "verses": 4,
+      "closest": "Propertius",
+      "runner_up": "Tibullus",
+      "scores": {
+        "Ovid": -1.7876868844748948,
+        "Propertius": 0.8348096577223667,
+        "Tibullus": -0.5841251174902329
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XVI",
+      "verses": 6,
+      "closest": "Ovid",
+      "runner_up": "Tibullus",
+      "scores": {
+        "Ovid": -0.16655363369227077,
+        "Propertius": -0.8445801478834991,
+        "Tibullus": -0.4863491968002367
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XVII",
+      "verses": 6,
+      "closest": "Propertius",
+      "runner_up": "Tibullus",
+      "scores": {
+        "Ovid": -0.9822265140481765,
+        "Propertius": 0.43677303751929414,
+        "Tibullus": -0.8291336636194506
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "bert_function_svm",
+      "poem": "Disputed XVIII",
+      "verses": 6,
+      "closest": "Propertius",
+      "runner_up": "Ovid",
+      "scores": {
+        "Ovid": -0.31433099602562947,
+        "Propertius": -0.0711053265504003,
+        "Tibullus": -1.408317796782363
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XIII",
+      "verses": 10,
+      "closest": "Propertius",
+      "runner_up": "Ovid",
+      "scores": {
+        "Ovid": -0.3315798821594668,
+        "Propertius": -0.18886968772652019,
+        "Tibullus": -0.6315880119971046
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XIV",
+      "verses": 8,
+      "closest": "Tibullus",
+      "runner_up": "Ovid",
+      "scores": {
+        "Ovid": -0.5068815088232398,
+        "Propertius": -0.5149524443538296,
+        "Tibullus": -0.15738747311089774
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XV",
+      "verses": 4,
+      "closest": "Propertius",
+      "runner_up": "Tibullus",
+      "scores": {
+        "Ovid": -0.8449318240495787,
+        "Propertius": 0.5814822974577492,
+        "Tibullus": -0.8208516550753784
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XVI",
+      "verses": 6,
+      "closest": "Ovid",
+      "runner_up": "Propertius",
+      "scores": {
+        "Ovid": 0.17463671700686528,
+        "Propertius": -0.24640418600889397,
+        "Tibullus": -0.9891359900459209
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XVII",
+      "verses": 6,
+      "closest": "Ovid",
+      "runner_up": "Propertius",
+      "scores": {
+        "Ovid": -0.12145339995453008,
+        "Propertius": -0.32604158132354066,
+        "Tibullus": -0.6808316730059265
+      }
+    },
+    {
+      "scenario": "elegiac_three",
+      "reference_length": 4,
+      "method": "char_3_5_svm",
+      "poem": "Disputed XVIII",
+      "verses": 6,
+      "closest": "Ovid",
+      "runner_up": "Propertius",
+      "scores": {
+        "Ovid": -0.28872483898288404,
+        "Propertius": -0.353708305784009,
+        "Tibullus": -0.3861982645314668
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "rows": 17411,
+  "shape": [
+    17411,
+    768
+  ],
+  "seconds": 40.559889084193856,
+  "base_sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+  "cache_sha256": "b22a9f932ff622183c034ca18955492bed1eb01ca3a951a15b45c83c8c4234f0",
+  "base_all_parameters_frozen": true,
+  "base_in_eval_mode": true,
+  "extraction_device": "mps",
+  "peak_observed_mps_driver_GB": 1.126055936,
+  "note": "Union cache is label-independent; each run accesses only its own training/development IDs. Outer test embeddings are loaded separately after all checkpoints are locked."
+}

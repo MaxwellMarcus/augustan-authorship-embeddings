@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "held_author": "Propertius",
+  "method": "control",
+  "seed": 20261122,
+  "trainable_parameters": 393216,
+  "initial_adapter_sha256": "b4264526ff99e34ca9e82f1e317b2ec74b45af438c853575129e0f4f3c62e83c",
+  "held_out_author_in_training": false,
+  "book_III_used": false,
+  "plan_sha256": "3e84090ec2f127ff9731b791dd6e7a664ca62fb29a8658b9fc943ef396d888e8",
+  "sampling_amendment_sha256": "c0d44d2da79e686ea3fa5e39f6cd2b06b0080a275d174a637592174e28be7069",
+  "training_code_sha256": "2949aa479675f7f37322bd6ed444fb1c1ab34b8a099ddde17bf966f2f54602ee",
+  "completed_updates": 900,
+  "selected_step": 900,
+  "base_unchanged": true,
+  "training_seconds": 160.07949662511237,
+  "peak_observed_mps_driver_GB": 1.264959488,
+  "passage_exposures": 43200,
+  "unique_training_pairs_seen": 9882,
+  "maximum_pair_repetitions": 148,
+  "adapter_sha256": "6db996ec88876782cc498419f87eaeb278edc3eb736b825cdd749cf386a499dc"
+}

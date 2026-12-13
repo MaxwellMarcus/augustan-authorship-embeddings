@@ -1,0 +1,34 @@
+{
+  "folds": {
+    "Tibullus": {
+      "unknown_author_test": 615,
+      "train": 13936,
+      "known_author_test": 3507,
+      "validation": 2909
+    },
+    "Propertius": {
+      "train": 13017,
+      "validation": 2700,
+      "known_author_test": 3284,
+      "unknown_author_test": 1966
+    },
+    "Ovid": {
+      "train": 8221,
+      "validation": 1266,
+      "known_author_test": 1351,
+      "unknown_author_test": 10129
+    }
+  },
+  "status": "splits prepared; no fine-tuning or evaluation run",
+  "primary_metric": "same-author ranking/verification on elegiac pairs from different poems, compared with same-meter different-author pairs",
+  "primary_targets": [
+    "Tibullus",
+    "Propertius",
+    "Ovid"
+  ],
+  "permanent_unseen_control": "Grattius; evaluate only against hexameter references; one-work/topic confound remains",
+  "threshold_policy": "No rejection threshold yet. Do not calibrate on outer held-out author or anonymous/target outcomes. With only three substantial elegists, fully independent same-meter unknown-author threshold validation is limited.",
+  "training_sampling": "Uniform author sampling within meter; positives from different poem groups; negatives within same meter and similar token count. Group-balanced evaluation, not pair-weighted accuracy.",
+  "unknown_clustering": "Score whether different poems of the unseen author cluster together and apart from known authors; no forced known-author assignment.",
+  "pretraining_caveat": "Unseen means withheld from supervised fine-tuning, not proven absent from LatinBERT pretraining."
+}

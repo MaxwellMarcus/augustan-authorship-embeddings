@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "source_hashes_verified": 46,
+  "documents": 572,
+  "pairs": 33855,
+  "training_pairs": 20967,
+  "checks": [
+    "Unique document and pair identifiers",
+    "Source SHA-256 matches",
+    "Every pair reconstructs from adjacent source records",
+    "No gaps crossed in numeric pair labels",
+    "Odd/even phase for eligible pairs",
+    "No duplicate normalized training pairs",
+    "No target or disputed author labels in training",
+    "Entire held-out authors absent from training and validation",
+    "Whole poem groups remain in one split",
+    "21 original target texts preserved",
+    "Source files with demonstrated lineation defects withheld"
+  ],
+  "limits": [
+    "Not a complete philological collation",
+    "No model training/evaluation yet",
+    "Some archive-only lines and fragment attributions remain provisional"
+  ],
+  "deterministic_rebuild": "Core files rebuilt byte-identically from bundled sources"
+}

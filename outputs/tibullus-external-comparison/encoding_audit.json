@@ -1,0 +1,10 @@
+{
+  "blocks": 4496,
+  "inputs": 22480,
+  "unknown_subtokens": 0,
+  "max_subtokens": 54,
+  "function_free_blocks": 2,
+  "model_revision": "9059203ef18c6f284ef4524e15e325cfab567472",
+  "device": "mps",
+  "elapsed_seconds": 103.09114074707031
+}

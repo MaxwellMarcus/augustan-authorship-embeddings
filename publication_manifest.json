@@ -1,0 +1,3540 @@
+{
+  "included_files": [
+    {
+      "path": "outputs/anonymous-elegy-comparison/README.md",
+      "sha256": "2b9d9410638eaa2b88f919d8a4e75e56c707cfca5b92d61ddf17aab88ba8c42a"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/build_and_compare.py",
+      "sha256": "2e193025b31cbadc2c170f48615070f972c2799ba605e1a62591fabc29b6f4c9"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/centroids.npz",
+      "sha256": "3ea8f10d02ff9fbce007927ec110e4c3c30689c8325fb9fac397bd5fda21172f"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/documents.jsonl",
+      "sha256": "1d0cfa721ca559041be6d115bebfead4a0d5ea51f1cd920a2987ed9e8e9850fb"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/embeddings.npz",
+      "sha256": "4e46ee94d97e6460ef6f1f2ce2925c8340bd58923d9085433326ca6a09251f64"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/heatmap.png",
+      "sha256": "5081d0dc8a2695087e68886b4496c13d8cd02744dff9889d9e2f830b4f26b0f7"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/heatmap.svg",
+      "sha256": "5f1e5bfac05b005815444d71934f8b64121597ff18e6c2c4e8f2d2a5d7b199bb"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/inputs.jsonl",
+      "sha256": "f4237b5e9306cb1553f7f3fef0c55e17b07e52bfa0049f7b3e9ec23291ecbc6e"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/line_pairs.jsonl",
+      "sha256": "3414d98543559adeda83231695246f82ba6e6c081aebb745828ccaa4f543be2c"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/manifest.json",
+      "sha256": "ca73a5843c0aa913f22cc7d7684908c25bbc94b0ddca22991d6a37897665fde5"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/report.html",
+      "sha256": "6aa47ae1856a7f56144bd70f78f18ce3984aa992b721ad93100d716004e4277a"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/results.json",
+      "sha256": "04b411fabfb6f692e9e3afd143ef6ff0196f646f7f0af16332f8310a2e1457ba"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/selection.json",
+      "sha256": "4f088d2c85f1f5407c3ebbe47cca3ccf5b3a3302a74023ca79c93377239219c4"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/priapea.html",
+      "sha256": "eeaaf089405a02a3f482ee31f6560f086642097c0edcb634ae0a143c1fd46b3c"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sulpicia_comparison.png",
+      "sha256": "e6e1039248ebab8b6854f4c4377c595f6c2a56d5b63516d11668f6f28ed9d7c0"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sulpicia_comparison.svg",
+      "sha256": "2c42eaad20078be258b9fa69616f4c8794045191e7a5f94bfcea5020b0ff27f6"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/validation.json",
+      "sha256": "37016a260f1b27562e502ed6e1d51f4746b298b69a5df06c027fa67d0fd3d1a6"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/README.md",
+      "sha256": "23795b478fd8a19ae2650a56e5e70df827c54ca25d33bae37b1b9678d99ed725"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/build_corpus.py",
+      "sha256": "4086fc3ed0b76c356b318f82d2682d452bc992253092282c49b66cfb39c4d6ea"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/coverage_ledger.json",
+      "sha256": "8d992fdbd907bc61bc493ac14bc2c79f35f5040b7a4abccef6c61ff6c3f805d1"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/documents.jsonl",
+      "sha256": "804136e2bde087fead936deee2172a5b86dd3a3743da48b97ea71dfc44b926dd"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/evaluation_plan.json",
+      "sha256": "197e3aa9ffa3bbb6c1606d08da7af5c2afa322d1ca60872109ce38f637c9d740"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/fold_without_ovid.jsonl",
+      "sha256": "50da48dca2b264610da7e5f1bc024aa80cbf1513b09a9eee45fe45852e05c1fa"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/fold_without_propertius.jsonl",
+      "sha256": "41d19ce6933bf7db8f09ea5384fc669efe2e6ca3e2216db4f734424c23bf9e47"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/fold_without_tibullus.jsonl",
+      "sha256": "a021ad6bacd59c9fa37cdfa1afabee021e3e994fd80e476005ffe089eeaae8b5"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/inventory.json",
+      "sha256": "b14d7e21943fa8cb3f1d6690da55a06c52cb1970cf1a5215cf897f5c09201e3a"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/line_pairs.jsonl",
+      "sha256": "cd524f14896e69ad8fea0d00b3edbaa5479bbab5595ba64ca099a988d34739d4"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/prepare_evaluation.py",
+      "sha256": "0c0ae542d36af576b283816a504951d2f91ad2c67f55495bddd63f78a1d893f1"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/quality_audit.json",
+      "sha256": "6d04e8c1a91b3fd5f3e17fb9dc053e325e5aff1d6f587b3de7bf5f76301ac661"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/report.html",
+      "sha256": "1fdc09d8842e2a2f5eca53ebb28f9d93c6b344e210ab2d45e0e7938cc335d6b1"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/requirements.txt",
+      "sha256": "476d3c3b844c85e95d5cf625bee39635e47524ec2b83ce03a13ff147a8f0b371"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/source_manifest.json",
+      "sha256": "dea2363980d4132729e3147cdeda7afaef92f2b2a4e3fb7c2a2ca2ac58ef8504"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/PerseusDL_README.md",
+      "sha256": "7ea684aea5b084c38fc919da2adf0df8339490243a43bf744fb8e27384d82623"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/PerseusDL_license.md",
+      "sha256": "ccf0e8ce183761bf82700126cc45a4e907b2cede024e65e3fef5c2338b9b7063"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/cltk_LICENSE.md",
+      "sha256": "7596e2788cc501f5c8febae153936ecd83a23b1a3aa73de30081f9f6dcd88de6"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/cltk_README.md",
+      "sha256": "5ffe4a14902b387bfaa9446dd50161ef0a1db794c0545d7f99d56330f741fdc5"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/germanicus.txt",
+      "sha256": "55279ff8d03fd45a7a4814e8590c5fa3b2343f83ff2316ac6252a66a73e8bfc9"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/grattius.txt",
+      "sha256": "a043ff3da1ea977897ee135f076b1ed0921da96a901a08545771108166c789f9"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/manilius1.txt",
+      "sha256": "72aa16a7f26cfea51e52401ed0cb200961e3af4021ed5f6a188d87e518b462bf"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/manilius2.txt",
+      "sha256": "19241bbe0fbf8404b5ce004bc34d020d7f811d79e864d307f30f702ebf8fba4a"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/manilius3.txt",
+      "sha256": "85e84d11b0f59323d6e0c6bbee7af7b32f1b5a2fb46fab95aa738feb3b5c27b3"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/manilius4.txt",
+      "sha256": "621a785d3468dc59217dff0da11f841519a3ef075438088e5edf625554b1f584"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/manilius5.txt",
+      "sha256": "8afdcc5107ad9633865e6a91b4ff26aca847ec4c0a6d94887d1762d296de0463"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0620.phi001.perseus-lat3.xml",
+      "sha256": "36db8975bad90a5ce73967b54025dad7fa2811f1dd71ad7a14c44e7121188a10"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0660.phi001.perseus-lat2.xml",
+      "sha256": "bcbec6571f86a3f34717cb88f039432af72495d1270ac39fcf239a1ed39b97b8"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0690.phi001.perseus-lat2.xml",
+      "sha256": "9ee345595bb859b452b421df0dd32eb4b9f99e3abaa383fafbb8ec9832299005"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0690.phi002.perseus-lat2.xml",
+      "sha256": "dfc41a5863b4979d78901bddc526b37452167eda949699f0d1c9ec1564f4729b"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0690.phi003.perseus-lat2.xml",
+      "sha256": "91a1882ad5c348c86120f5af374d38f2e35a18c044e077323ebb5aaa885dd09b"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi001.perseus-lat1.xml",
+      "sha256": "8778d4db478ed02c3d56f91a5cef0adcd54006505cda6a0191a26d132087d169"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi002.perseus-lat1.xml",
+      "sha256": "9d840614091122f76d0f158d0434651e36388fd11198105b51ce284802037a66"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi003.perseus-lat1.xml",
+      "sha256": "f2e5115e7f731b626f560825c8525e6147bba2a6f090744b3c2a5d65ff0ea1bd"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi005.perseus-lat1.xml",
+      "sha256": "ab626da65cabaef9cbd6375a79b5e140022498c2a19d42dad345ce1c0fd65441"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi006.perseus-lat1.xml",
+      "sha256": "2d85ba23fc4e5ffd97a676aaafabc2518806dfc1836970e7d26a395f2decff62"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi007.perseus-lat1.xml",
+      "sha256": "43c433266f9d73736faebc58442768940e673285dcb75638e75339a5f4934cb8"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi008.perseus-lat1.xml",
+      "sha256": "993072a7262b421b7665c51c3491b220a4bfa1abfe5716bf09968cf958983340"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi009.perseus-lat1.xml",
+      "sha256": "50cc848eee639c647833dde37b05a90b3560072ee400d7b9b52fd4dcb594066c"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi011.perseus-lat1.xml",
+      "sha256": "3ab6a98279176c032ae0821f45fd8aa1590e0968bc37c546af3e135cc9786380"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi012.perseus-lat1.xml",
+      "sha256": "71ca46dbadafad5dfa7fa6da2bb09f0804d216aa8de9a68851d86af48f60371f"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0692.phi013.perseus-lat1.xml",
+      "sha256": "02df1ed2beb1ea4363e31f4eec12789a2ed01541d5a82d1067d2d38daf88cf31"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi001.perseus-lat2.xml",
+      "sha256": "ddac1805d6120b78db476ac94c4d88b066b1fcd7676cd520e6abd927360655dc"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi002.perseus-lat2.xml",
+      "sha256": "70f8e13e5ef8d51a49b2a3f087e6a8c85eb961e6d78e8cd4b5e42001214c832f"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi003.perseus-lat2.xml",
+      "sha256": "e94d55384e838e8e0e5bf36a9636e155b924fb329f375d80edd53554a0193f4b"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi004.perseus-lat2.xml",
+      "sha256": "7c5273536472bb9226caae8927ad873513cb75cbc6916721152e5b96528964dd"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi005.perseus-lat2.xml",
+      "sha256": "803a3f31c2a9520583318e69f5baec603083f92fd5daa4ec076d90faf96fb2ed"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0893.phi006.perseus-lat2.xml",
+      "sha256": "bb1648af0ec8a8a64dee8a26c74defee9226eeac62edfc1a3397f6fad2e447d5"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi001.perseus-lat2.xml",
+      "sha256": "19c354ab8058ce3f3316ecdf5097db6c4d1801b95c9dfde385f4052b6f7b7add"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi002.perseus-lat2.xml",
+      "sha256": "a50d1ccf4a668633b7dc76540ace1ac4852c9b633b9ff8b2c9adaa03cccadb18"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi003.perseus-lat2.xml",
+      "sha256": "ddad62be79937444bdb5046c3c2b657d03b6145afa0a7013e93049fc76aa26b9"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi004.perseus-lat2.xml",
+      "sha256": "5df7213234bc78b78020614e47b956b5da57f9a493378e16e2a9c5b2f64149f3"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi005.perseus-lat2.xml",
+      "sha256": "6145fb95cd2f6518184c0fefc71560afa587409bf7a3388a68b674212e567ae8"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi006.perseus-lat2.xml",
+      "sha256": "8719b7d375018d4f519561287badb7bc55de57341c136e6ff4c3141bad45d407"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi007.perseus-lat2.xml",
+      "sha256": "5e1de37b36682fde85fc99cd1005029611d083d61d3d62264a73e5791f0db567"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi008.perseus-lat2.xml",
+      "sha256": "fac018274ae76cd3d0528e10841d3ee600bb4f8c663007af66434d68be18669d"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi009.perseus-lat2.xml",
+      "sha256": "2f32a463fc23d6262699969baf6e1d87dd0e0a863b2201128631ebfd7c4973f4"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi0959.phi010.perseus-lat2.xml",
+      "sha256": "b8dedb18d51044589c7e06743336c8a1e69188246e14ef05774da8327324b435"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi1014.phi003.perseus-lat1.xml",
+      "sha256": "3ad9087b958b9dad5d78ff29acba656e8c2f28b833f7f1a3e1a81fa01c47cf19"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/phi1017.phi015.perseus-lat2.xml",
+      "sha256": "079db8ee6c09bd08233441a06d7fc5a1c15331f28d868257dcc97910dd7fb74d"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/seneca.suasoriae.txt",
+      "sha256": "dabb36779f8f739779dfcc628b74e0bf117367e8b68e8b53e1a5d52dbe032f11"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/target_poems.json",
+      "sha256": "28e9d4278558a10eaf5ead9bcfd76670ebbc914817a548a78d4e079b0ff5e594"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/training_pool.jsonl",
+      "sha256": "2dd8d35fd71e6d3584504757545e4228aa4550f047a84755281f8fa489dcfe99"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/validate_corpus.py",
+      "sha256": "39febcb75e71fa9f836ea75b81395e595869f218171f22c1bf1d9d48a1f7c575"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/validation.json",
+      "sha256": "b4212343b8ba80900612def112f26fbf74d750f6c6e0ee8fef0bc199422d5c5f"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/README.md",
+      "sha256": "0c7096dfb6f34f3fd512cf63bfa307937a37368e5f4255672060e2528d8d3cc5"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/check_inference.py",
+      "sha256": "7d22f538b6fdf0d4cce4972e182592b9847e03ae146dea40b69ae740bfaacd4a"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/checks.py",
+      "sha256": "f16ae692bf7290e0b2befe791078bb4e6fe22926890e218b589b6555262b4a86"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/classifier.py",
+      "sha256": "2092b5e1cfb15446e840a22c2fee66aab7b0157b75af0e77b1a0ccdf08e0a77c"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/design.json",
+      "sha256": "be3c4ad709844e0340d6201997cac2eba4f73b356e9e9e0481e567a3622d838d"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/experiment_plan.json",
+      "sha256": "3d7b6ca6b284ddc981cf2994da972d6550bf72d1dd3440e076f7623e2dca725a"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/infer.py",
+      "sha256": "d7c89ac4fce31fb22faa155e7fef30180e75dca433bed4c9a184fc84dd8eb1c8"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/inference_check.json",
+      "sha256": "46ae7d6bdaee647bcef8a4306c6650d46add9ce28578116515f9487d36b0bf03"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/performance.png",
+      "sha256": "07f217d87e52b3c0e148b8cd75ac9e45ced3c542e54b6421e10e8c560105ca87"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/preflight_checks.json",
+      "sha256": "88fae2f8966c7dcb158c524094d3a7ca0dd4d258b65759a29a31d85957e7a176"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/report.html",
+      "sha256": "b09c1eac99ebc7650aaed98dc0d53640ea060e469485ab0f95980b1d263941bb"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/run.py",
+      "sha256": "ec809d4025292a1b4101baf91a43b1991b2f8772bcaa3537d57c206f35f54711"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/classifier.json",
+      "sha256": "8e368ead4e89415a6aef89791f79d94e7eba8c70077363cf4452b14728ddd7c4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/exposures.json",
+      "sha256": "48892ed9676e211e95558aa11d0a55e550b056495040e5e1ef4721551f998063"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/history.json",
+      "sha256": "7cf299d13240cb8903ea4c6e74d7c1cf6133e8606b1c4f6c3bb7572bd593b944"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/manifest.json",
+      "sha256": "4371bfbce8829c51b2b8e7f23bf8ccf552d17da1a95c08696d42820f2ac168f0"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/unknown_poems.json",
+      "sha256": "84a4852c4470db1920b1970add7e05baf8110036fa88f9e801c5292201c68d1b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/classifier.json",
+      "sha256": "96d857291fb6bc9244085c3af93478b69d0a5026b3410cefa33c51bab198c962"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/exposures.json",
+      "sha256": "3d65f6cf8c17fc5838b08be2f366c63dbbb635691668cfde9f8d0f0a29bf4aea"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/history.json",
+      "sha256": "a1d9b8ff868e3ce13f8bf2f728ecce61db140c1009d6881c4e871c7dd5b66611"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/manifest.json",
+      "sha256": "6398892f08093b0db5d5acd305bd374608636c9f17942cea5d8c184e4e300b92"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/unknown_poems.json",
+      "sha256": "77a14ba2e2f7602e538610d5a635342e232f31a297fae030e774181541abd971"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/classifier.json",
+      "sha256": "cf62d17ad8084955d6255f2797da80e432b267552345fb86245043e52be25ed1"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/exposures.json",
+      "sha256": "c35d3cd014dff3ff7d6d4fb7986dc61ab8f979d5ebba5d31321f92e2ea22b0c0"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/history.json",
+      "sha256": "4f4662a7fba90b79a59f193d10760c8846a2e196d40c3d662e0cf4281f0bae85"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/manifest.json",
+      "sha256": "883c7eb19127504f94f88a2708f9fe0101233a3f9c9a776f5f012e4b9d838fae"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/unknown_poems.json",
+      "sha256": "10bc0b87a3016d7047cba927cd19128e0bf0f6fc931f0fef75d1b6e2c848bb9b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/classifier.json",
+      "sha256": "6f78e3a3cb92e6407e0b9d8d7956776a708a9fc299f8e62a28ea824ee9106159"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/exposures.json",
+      "sha256": "a7fe58b52c0305aff8cbc2f10e1319c592c9745745e37982f5f227f6dfee1cd7"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/history.json",
+      "sha256": "6b77a146d27b021ee118183cd0c124b55742c5c047d0f00ca5244c1f93f2ded4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/manifest.json",
+      "sha256": "82a232d8f9a76c55d649e0783e0a9ea27ba6148798cdf777a5303b113f03759b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/unknown_poems.json",
+      "sha256": "b2de99c0f9d89c91dc89522c01ca84dcd92f967517807897024222589b5e2787"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/classifier.json",
+      "sha256": "d237470939b1fef87d467f51c2ab202f10287497aeaa09cc8628011f794955ec"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/exposures.json",
+      "sha256": "dadc6fe78e9abcf4dd3a6c2f4205b1bc78647258430aa414828794d0f85bd62f"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/history.json",
+      "sha256": "24b60d1dea75592374d6afe43821559eaee4a58c20570d93109310ecd1c4b347"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/manifest.json",
+      "sha256": "b5fd6502822412dfdcf96e41859a1ca811432dfa094dace94d8d64cebc953848"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/unknown_poems.json",
+      "sha256": "e5d1cd5c6761a83251245d290cb84c70eecf94bf4d148a746536f47ec74c1dfa"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/classifier.json",
+      "sha256": "04a7e9eed197e6c1a9831a3f414496e2e62d8708d4268e3bf97f78e1f1c7ec4b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/exposures.json",
+      "sha256": "d7d78cf2180ca8fb40fd772fa4f156eba1cb239210feca2d8a94e05c0e4faeb3"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/history.json",
+      "sha256": "b04131426a98d3a1ba9675d24bccd7ac248b5788a7ed6294eac62a0c29c6a24b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/manifest.json",
+      "sha256": "e7744534164b29540bf6b9bf6d20087e76742b0b06b76f7824f402558ff4b2d4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/unknown_poems.json",
+      "sha256": "1a799983175619da73447f77401468d7d154ddf12ef7da404f11d40f5e47ccee"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/classifier.json",
+      "sha256": "4abc9b52777e7f66c16b741d8f757f93c17e66322b718d521fae7b603da8e61b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/exposures.json",
+      "sha256": "379b03e45f75ca1cd3d571554e7881f24df1eba7376141c0b82111c42d9a6add"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/history.json",
+      "sha256": "788aed3f8f81e8ad8d603c968c2ecbf667259775beb59c05ffa1137e41606dcb"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/manifest.json",
+      "sha256": "bc82e598919f1440baf3e337099d948943d905e03c3d9352580d2225e8c11ddc"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/unknown_poems.json",
+      "sha256": "72ff5f89cb41915b4a97e8837fe5171a7d6be542f125dbd5e693eafa0742088b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/classifier.json",
+      "sha256": "764c7812f076498890b7708ca43e06c4cca123b5c719922ab4e23721174094cc"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/exposures.json",
+      "sha256": "acb23dd128c11b4ee6579a2286b342cca172813c3794dce01c3829130c32a50f"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/history.json",
+      "sha256": "43afcb8d24d4adedd9267e72ac5bd3435d9775c91bdb02113a13dc0e0899dba1"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/manifest.json",
+      "sha256": "c87d16aa754d9bdd08d7343af29a37723b2a3f24df5d9cbbcdad59bab3a274a1"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/unknown_poems.json",
+      "sha256": "97639b9fdd19f9d76c51cd886c6e21c1bc370bb21d122248c05a44a0953cdec4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/classifier.json",
+      "sha256": "0896a5341bae71261abc339caec8beb31379553a51c7439d0f2cfc2bd3ac4a44"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/exposures.json",
+      "sha256": "0df2a355c3e74f0ace7a48d6aa1b2d4fcb53f0b06a89dc02528fa1df091a063a"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/history.json",
+      "sha256": "a9b83e4bb79127f4d9a9d1829ac87300d2134da7164b81c0d7d55b8faad842ab"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/manifest.json",
+      "sha256": "dc7ef5119131ff8b303e3ae89721131943f85e19ff01d8fe486dc81862f240f4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/unknown_poems.json",
+      "sha256": "612942ee52e2cc8e688e34208ce678ff9b599442ae67916c5cd4759fa2c1c6d9"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/selection_locked.json",
+      "sha256": "eaca9ba38b7610a5dd4454fb8b89f6186a67a4b27f663dbcec906f2350168e2d"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/status.json",
+      "sha256": "09f7b61e0e627a32b4bb3f83a502d7d5ea3d8ad6707d6fb44bfc5403d8361008"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/embed.py",
+      "sha256": "d98c06206c270831a15f54ca28ff4ab961f6c90918bcfe7cb311a252a2ff6669"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/evaluate.py",
+      "sha256": "74c7838f157d9db539dd80475e51049f2b7f0cf3c54736eec2714f8727b8fc1b"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/model_utils.py",
+      "sha256": "2008efaa21bbbfc181f1c76422427c55e98897fcaacdd4906b2bb90a5f0e4e80"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/prepare.py",
+      "sha256": "f8cfbfafe147fc81ec824ce9aae46b4712723ad5781a0c1a68b237ba90489be7"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/test_cache_manifest.json",
+      "sha256": "9268f3ac6dac19937a1c868b4c06800a127b70d525a16663e57246fa73da05d4"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/test_results.json",
+      "sha256": "38fb3b9d4a6bde2622f6fc459b2cd7b3cfba5c46589569442165266515c17ec2"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/uncertainty.png",
+      "sha256": "8280b86b96330049f5684bdd05e3d6fa70db73fc9670a3b9e2f193aa911a94d1"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/unknown_predictions.png",
+      "sha256": "3d73f8d8209b1f16ae58644fbb3b101526423afcd230a4388c82ead767caadab"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/verification.json",
+      "sha256": "0cd7e2a957dbff7c59cd5dbcf225a14136fdb350629d4dbba579e621ded0caa5"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/write_report.py",
+      "sha256": "70d7488d00274b3616f44a03487e65243c8bbf857f557c2f315a7f2b79390338"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/README.md",
+      "sha256": "25793deb4500aa54e3431f1d6be43e211f94f37e0424f6b8030e0026bad96757"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/author_transfer.png",
+      "sha256": "640f839abfdf3776986a6021e55aecc68a649e46a4dd5e668cb365cfdfc81d91"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/cache_manifest.json",
+      "sha256": "10d790c28dc88dbfe49fd4dc19ea5e69f3649878391808d66376c7cb2eb1db83"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/check_inference.py",
+      "sha256": "51009d818f0a22885873d7305d11f6d79db8b2de398ed3b47c80f2a5c5c23b2e"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/checks.py",
+      "sha256": "2a9e457c4cba56163f795717d421fd0b5d01fbde405e4fe31c2e297c7e0a66c0"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/development.png",
+      "sha256": "ee3e1ea282fc61d1fb6da2660ab34a0ba11b7f362f13d1dd2b18012f48a928b6"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/experiment.py",
+      "sha256": "d51b19c6bd2dda9c77baff7bbe86f36e4d48f8c40cbe799fc08d273e8831a22d"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/experiment_plan.json",
+      "sha256": "66bb9a2dc6154cd5373477d9a74569f83eaa9dd62ae732c8fbf3ff4e86f89081"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/head.py",
+      "sha256": "dde7d2afe81376ff8a244366b58822c3cede7aec95587f2beed82d75c353ba72"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/infer.py",
+      "sha256": "5c513d67c31e41fa22356e0645c8226ab1986fc572138d0f09f49e2fa6c8dd6c"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/inference_check.json",
+      "sha256": "d55118bd3a949386fb186a849faad1c825a1586687e9d6fa220df0eb62930ad2"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/passage_length.png",
+      "sha256": "13a16276c2ecfe9c5fd49db008578a09ce3be1cb849f5cdc81621fe71b818444"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/preflight_checks.json",
+      "sha256": "e2cd0f3efaa1fbe6ef52c1d8fcc824266169b2b2c3d4bb72634997570b341148"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/probe_designs.json",
+      "sha256": "833c19a15ddaaf07bc5ca9f66b0414f959af5c3f011b8cbf6262970d69d3430a"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/report.html",
+      "sha256": "a78e9ff21da9e680a0e8516be2af5a98da577bbfcfa0a79f9b525433e794e87f"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261120/development_history.json",
+      "sha256": "5d9728f65f6305aa3b5f60569fd991eb02132919e56b7c8b91f3a56d2b53df2c"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261120/manifest.json",
+      "sha256": "3d2bec44fecdb1f140fa387bece236795e005014b64639d6f2cfb784944cad67"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261120/training_exposures.json",
+      "sha256": "6ef23952c45e8b445016adb62c89d481183dbfb25cd3d1f59fd0abb49504dcc1"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261121/development_history.json",
+      "sha256": "fc597cb7eb3e7bca32819ef416a859766ffc80b40ae503c0428d5f234aae57e9"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261121/manifest.json",
+      "sha256": "290921b4c05e89d29c937895534e34fe03f818e99c4898147e55ff9c91776b79"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261121/training_exposures.json",
+      "sha256": "9109cd198c9f746e36bd5c5b65a7a436d6548eca8e7b92b706a2d0db042b5bac"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261122/development_history.json",
+      "sha256": "fa099b37e006ce3c3cd9847ff0cdbaf5e3c7253181f79612dd17dc02a7bc1461"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261122/manifest.json",
+      "sha256": "19a530d694a8d06039e8e64e5ea9ea0f418db98536b8b65a043a3d468c02b912"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261122/training_exposures.json",
+      "sha256": "cda44d47bf995a1c573a1632c98114d06287d8d85701d3cdb08f40e3bc98d085"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261120/development_history.json",
+      "sha256": "08d2d17adcbcb4cacddff3e553c6eac060223588e27724977c015d777ca4dc55"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261120/manifest.json",
+      "sha256": "f866ffe8d0e76dc510b84eea8e6edb98a48cbe040cd4aa47525949369a1b3478"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261120/training_exposures.json",
+      "sha256": "3a7efa7680fb668f90bbe632c40a22169cdec341fc78cc4d8b7b33ec11e3afdb"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261121/development_history.json",
+      "sha256": "384526819e3b2cc97b313bf5912105b3c529f8a83d53279758eaa7770fedc431"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261121/manifest.json",
+      "sha256": "e4d99365a4622a42dcf1daa109eb53510a90f117e870c61099eebe338d6506cc"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261121/training_exposures.json",
+      "sha256": "2b60a9b9b0ca407e02a3b57ff43cd2837615d17f2380b6dbfc724ef793247a15"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261122/development_history.json",
+      "sha256": "6e07f41b2d07fb2aea8f466db15c8aeef8e4d451bd61f26f0ba09682d39faf02"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261122/manifest.json",
+      "sha256": "91ffdf0ef82e31d3f39afac605de2efb57afebd7d491a643ac85d2ab75566f8d"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261122/training_exposures.json",
+      "sha256": "c1a25ab47be9a4a2f28dbab7901460215c4d0d970abd2e0d2a6fff0b82f3d586"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261120/development_history.json",
+      "sha256": "870e7d81f07ea5b2bfde17257deb4b2b67e943cafe3eb4ae4e2075766b538a91"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261120/manifest.json",
+      "sha256": "953e6c65e75ffdef0600ca6f931c05cb9cfc85ff851f0c1d09651aa9d0b60a33"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261120/training_exposures.json",
+      "sha256": "dd4af9ff2ead74c31d2b9d03769884e26ab631dc063b715e88229c124575b3a1"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261121/development_history.json",
+      "sha256": "29bb16b29aa7467a40c7d3a3353d4ac1963633a3fd612b1f9d32da4ce2f34e64"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261121/manifest.json",
+      "sha256": "ff47997114aa56282612274bfcb3e9f577cda9bc7dcbf5e69af8a2a1ad359ffd"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261121/training_exposures.json",
+      "sha256": "523907289c5d90d230696bb7f5f73b4e358517bedfca6ea84e4024b8289e46a7"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261122/development_history.json",
+      "sha256": "68487afcbd53d7a738cf54df22cf759622d201d0864016ac40f14a52cb948659"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261122/manifest.json",
+      "sha256": "d2983019b963e97f74d413e4c3419afedf1722335a008ff4c3b4fd3b1e955612"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261122/training_exposures.json",
+      "sha256": "10eae1cc8a32e9e50c687520d119702e290c3b918651ef48e31e0d07d3b80173"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/selection_locked.json",
+      "sha256": "00fe04b168fd4483845a881427b5a24cb8e658a792cdce87597f2209f39751e6"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/status.json",
+      "sha256": "09f7b61e0e627a32b4bb3f83a502d7d5ea3d8ad6707d6fb44bfc5403d8361008"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/embed.py",
+      "sha256": "d98c06206c270831a15f54ca28ff4ab961f6c90918bcfe7cb311a252a2ff6669"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/evaluate.py",
+      "sha256": "74c7838f157d9db539dd80475e51049f2b7f0cf3c54736eec2714f8727b8fc1b"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/model_utils.py",
+      "sha256": "2008efaa21bbbfc181f1c76422427c55e98897fcaacdd4906b2bb90a5f0e4e80"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/prepare.py",
+      "sha256": "f8cfbfafe147fc81ec824ce9aae46b4712723ad5781a0c1a68b237ba90489be7"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/test_design.json",
+      "sha256": "90f74f7f6921353f8d1235efcd4dc3db7b3c1dc9bef7695e9ddc1a017609ad55"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/test_results.json",
+      "sha256": "ee31abef5a3b262e19fb1c300f94d7a43d166a6d9b2ddff049ebbf6d2aa3faa2"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/verification.json",
+      "sha256": "ad168062c845b609ab5c12312f93c6913acfabc902c2f16f976308c3b7b7fd86"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/write_report.py",
+      "sha256": "d14e9b808d0e7df7b40c9bc1b92d32bf37d0a4a21160d29a0422c8ade60206f9"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/README.md",
+      "sha256": "8fe64a6d2d9682e21b867bdc32f714030920c629282baae2a85f9f5dbfc271ec"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/embed.py",
+      "sha256": "20bac6d9015887d388e86f3370fbc405291dd4700b0c018027f6e4a90c415942"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/evaluate.py",
+      "sha256": "df364be7426d60b8df1498657072c66ca3309a8fd2f7786f80b2d4b5e90eda17"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/experiment_plan.json",
+      "sha256": "d08f9b8673c4e252aa974ca5b8e8a54367facd48b6a4f6be907cd4bc71537461"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/manifest.json",
+      "sha256": "7d90e6b2c71508f42b04c969c3b703e2002bd44561ee29444008e550cc136942"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/model_utils.py",
+      "sha256": "f282f6aa0a510cb603121ecf37b1191321678e2c11ca5f1a1bbbe04efc0e240d"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/report.html",
+      "sha256": "0686460551f1038c1b038e597a2fb76dd4cce7f561b9a21b8812c566740bfeef"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/selection_locked.json",
+      "sha256": "324e171d38ba6a912d4743e259124d539693aed5c585ecdc51096a73692df273"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/status.json",
+      "sha256": "7d90e6b2c71508f42b04c969c3b703e2002bd44561ee29444008e550cc136942"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/test_design.json",
+      "sha256": "9ac4cce0aa79eb59a8159e1814b09859e9ef3d8f65775192720111201bd7b62b"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/test_results.json",
+      "sha256": "64c9414b6951b36f4ffaa5b95f0ae7582d1274d280ce3acb90b422217b6ea28e"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/train.py",
+      "sha256": "3eac0b2ec11e819b23ea8544d6a85d44362a2990749ba1c4d40aa5f2bf9bbe9d"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/training_curves.png",
+      "sha256": "1855ff5190d2cb8ca0d017925e2cbb1b531d3a2cd9aa560edd1a2cdd437a7626"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/training_exposures.json",
+      "sha256": "49654df1572054722c9ea810bb80f62f1e24505ef919dbcd324c7ae4f5498c1b"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/training_generalization_gap.json",
+      "sha256": "e3e31ad5c7ac0ea895e49da46d51406d2ff8bab59a13421f17b3938dc5621e8c"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/training_log.jsonl",
+      "sha256": "2d2cad08b8b9acc93b9b14ec74cc669d4424b8a05d640e482c0f0f2bbfb82750"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/validation_design.json",
+      "sha256": "568ec8bd0c563f36a3959ca0d2bf25320e344b5f66e2860ffb14b095372ea71a"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/validation_history.json",
+      "sha256": "2612eeb8bddb90dd110e4978513f9ddb9e793bf6ee828adc6b71776dcfd07d0a"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/verification.json",
+      "sha256": "4fe4ff20472e23b56a8d6bef05b29756054ff49a3f181b9d253eb922b4945187"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/README.md",
+      "sha256": "c35cbdc07a407b21876e017c19fef589bfcfed2b2deb860e1426670d04cb2163"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/baseline_validation.json",
+      "sha256": "02dab60110e419c067117a712e859544783a7bb16c2471d60be376f40bd11c50"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/embed.py",
+      "sha256": "20bac6d9015887d388e86f3370fbc405291dd4700b0c018027f6e4a90c415942"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/report.html",
+      "sha256": "fe1e498d1aace313486525a2d977022a6d5c376ca7b93d34f3a5a910b293f7b5"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/run_manifest.json",
+      "sha256": "ba37790c04961fc23e91b67993b4d0589c1d1c33b117d5cae5abddf769454fa6"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/selection_locked.json",
+      "sha256": "a69461479320d46e9044254c1917933d53e8c7211c3096d5661346e3420b0ce9"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/status.json",
+      "sha256": "61d6fec403f1522e693d2edf4e28ec5b71f3b2af32382608a6f49752779bfb3d"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/test_design.json",
+      "sha256": "4312edfaa04c8618e0cdc8b122af29c9c37fc071a04a747ebbe0b1033c02667c"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/test_results.json",
+      "sha256": "fd63696d9075471afbf48801d61adc45796e21dc8780b99d346b903e25c2ee99"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/train.py",
+      "sha256": "fecf647be6790debaebeb1911cb1764fb3b875512939f1d8209da0e44ddb4ff0"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/training_log.jsonl",
+      "sha256": "bdb554625f6ddf4ea526c0cd98a5fc33f749ea4bf1484338cda0e71a2191b81a"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/validation_design.json",
+      "sha256": "e2348f227a12c82218a391552937008382c6f69812b838fb13d6a1216c8677c4"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/validation_history.json",
+      "sha256": "bdced3b1964cea12e45dcc1f8165b4758def6a8f063562bdd74104f1f81b91c8"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/verification.json",
+      "sha256": "258d312f8db32cc46a65be345f90680ca41f8657675f060c6032d77d11d9c099"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/README.md",
+      "sha256": "a0b04f07045191aa698da46cf2e2b78ec789909c8ea1ad9b208a2a41f7a571f2"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/embed.py",
+      "sha256": "20bac6d9015887d388e86f3370fbc405291dd4700b0c018027f6e4a90c415942"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/evaluate.py",
+      "sha256": "296c3cd73ff0d56833fdfb1c2fbda8b48bd6635d9c5ac2ddff9490683bc57c10"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/evaluation_extension_before_test.json",
+      "sha256": "5f0540043b3839d2d41d7072c891ea31de55040daa5ccd8a235c6b8d7cc60037"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/experiment_plan.json",
+      "sha256": "337ef38dfd42f30c5bae4e180305e9d35f0f61c58d835514fa23e9e4156071ce"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/historical_embedding_check.json",
+      "sha256": "b0fe0df243abf793b1fd004c5fa5045b64bc929d2d3a59deeacdf25ea4155598"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/baseline_validation.json",
+      "sha256": "147ddc22d954127ce79f8a9e43a611eb7e1d5a84e77bdd37840c3c5741dc5787"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/manifest.json",
+      "sha256": "c4ef1b8e411108cd293b2be4e96b30179ff13e779506967974e648cfd364a1b2"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/status.json",
+      "sha256": "c4ef1b8e411108cd293b2be4e96b30179ff13e779506967974e648cfd364a1b2"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/training_log.jsonl",
+      "sha256": "32cd9a9081f087e7c14edb1083a13e4c0b85f92380836ca11ebad6bf34da16d7"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/validation_design.json",
+      "sha256": "e23b654b6112d5ea21249c60663511c7a02cadb2926f5ffd85829c049cf17756"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/validation_history.json",
+      "sha256": "1c1f0bcbd6c1e5a9352a3cb08ebdc15d19cdb433136e8b7a25e2b175dd77804a"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/baseline_validation.json",
+      "sha256": "147ddc22d954127ce79f8a9e43a611eb7e1d5a84e77bdd37840c3c5741dc5787"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/manifest.json",
+      "sha256": "a09d6d453ba4cea0ae333c53bb87247fb069b563df4ad7e737520c2687a7a1d4"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/status.json",
+      "sha256": "a09d6d453ba4cea0ae333c53bb87247fb069b563df4ad7e737520c2687a7a1d4"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/training_log.jsonl",
+      "sha256": "6505449fa3d83e5a5c61d8253672fe072a7766dd99e4a63032a2b256d277f828"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/validation_design.json",
+      "sha256": "e23b654b6112d5ea21249c60663511c7a02cadb2926f5ffd85829c049cf17756"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/validation_history.json",
+      "sha256": "1b0b921e8647be3e7ced1aa5a3e1bf625f624782811e9ad39cdb1a0123465b7d"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/baseline_validation.json",
+      "sha256": "147ddc22d954127ce79f8a9e43a611eb7e1d5a84e77bdd37840c3c5741dc5787"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/manifest.json",
+      "sha256": "8535c3c55fcdeb39d198b343a1609145bf473a0ac5cf3a22728dc9af48580d97"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/status.json",
+      "sha256": "8535c3c55fcdeb39d198b343a1609145bf473a0ac5cf3a22728dc9af48580d97"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/training_log.jsonl",
+      "sha256": "ca166fa51039b5c1d051d9f2b08f171eec4c1f530eed9d8c513bc06ac7730d55"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/validation_design.json",
+      "sha256": "e23b654b6112d5ea21249c60663511c7a02cadb2926f5ffd85829c049cf17756"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/validation_history.json",
+      "sha256": "87d041b0c067cf1f6e930050e0699244d1bba77060481a6f9a0fc817cce91a55"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/masking_audit.json",
+      "sha256": "c9c47e4bf562cb86bdc274b1ac4046742b8472191b54d9a3937bc25c18899dcb"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/method_checks.json",
+      "sha256": "31fb86411f440fba2522937b7817929736f88a32dc75d641d5619e2d796b18e1"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/original_on_new_validation.json",
+      "sha256": "d2af106e26b2a029592dc9dc56a071c04bd1a161a8467b33725f2250f3482062"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/provenance_timestamps.json",
+      "sha256": "944eaaa8895c89dac4dad72b725fcaefe5af1bf0944bcc9695481935059eb090"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/report.html",
+      "sha256": "ecf1fb50b302458a6ffc08dc9023d10f4b8accfffe90b0c6b5a9f4504a783e46"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/selection_locked.json",
+      "sha256": "5e9e9f2f99706d4f93b65e9aaf40faa06a8206987b050d3f6cb4f68e35d2bc2c"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/test_design.json",
+      "sha256": "4ef879c0aa850e527acff2b34927544e50a4d027d7cdfc1b5fc1e1f7b7efa31f"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/test_results.json",
+      "sha256": "67b3d3369bbc41251aab40042ecb6ceec6dede7d24171605f9c11077f09cc35c"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/train.py",
+      "sha256": "c2e3d8cf7b038bee76fb155fc85e106c9dc21fa3640b25918fbd3a4c6b5ad026"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/training_curves.png",
+      "sha256": "d7b846bbc3731476f30064476addb42f42ff4f61d97b1ef82e54d9ad027543bc"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/training_generalization_gap.json",
+      "sha256": "af34238b54d73f03e593849aa884075d08ff19a0412b3608cd6819bbf6fb70e6"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/verification.json",
+      "sha256": "104e46c89522cab90904e9f767022fba36ba6f18bd595b6995e37831f802953d"
+    },
+    {
+      "path": "outputs/latinbert-regularized/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-regularized/README.md",
+      "sha256": "246db08580cbd8637dce4b167c9ed0262d52b9d0ea3ab02d51b315903c5f1fd7"
+    },
+    {
+      "path": "outputs/latinbert-regularized/embed.py",
+      "sha256": "20bac6d9015887d388e86f3370fbc405291dd4700b0c018027f6e4a90c415942"
+    },
+    {
+      "path": "outputs/latinbert-regularized/experiment_plan.json",
+      "sha256": "b810a5fd47b8d08638f1ec804073c47a16a3b764250f86b6524a5a53418cf956"
+    },
+    {
+      "path": "outputs/latinbert-regularized/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-regularized/manifest.json",
+      "sha256": "e2afd49d13e90016e807381d4917a7727bd300bb94a6caee5e37469483edaa49"
+    },
+    {
+      "path": "outputs/latinbert-regularized/model_utils.py",
+      "sha256": "e6796b2d96d8f9f040cb5daef7b8e78d37a0f2344f2c49873b85ab7bb3557984"
+    },
+    {
+      "path": "outputs/latinbert-regularized/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-regularized/selection_locked.json",
+      "sha256": "a856190c99b67448810b6d90acd9a01127c85ca4d8c8f7832a15edcbdb09e37d"
+    },
+    {
+      "path": "outputs/latinbert-regularized/status.json",
+      "sha256": "e2afd49d13e90016e807381d4917a7727bd300bb94a6caee5e37469483edaa49"
+    },
+    {
+      "path": "outputs/latinbert-regularized/train.py",
+      "sha256": "b8ffd5ea7f3757b90d2ce534759273d6d86ac6d586b0232dd24c70a9121ae068"
+    },
+    {
+      "path": "outputs/latinbert-regularized/training_exposures.json",
+      "sha256": "0b24adacac4c2ab9eb80f0365115c1d54cb9bff3e22b666e8918685b2e73b6f0"
+    },
+    {
+      "path": "outputs/latinbert-regularized/training_generalization_gap.json",
+      "sha256": "e1cd76b22f48f61119e1551da5f44fcabc6d74b1ea30584b6b96a093a4c04bf0"
+    },
+    {
+      "path": "outputs/latinbert-regularized/training_log.jsonl",
+      "sha256": "cc1434133b193a6642c7d1efafecb23bbfad3396b6aa6f8c58f152616811654c"
+    },
+    {
+      "path": "outputs/latinbert-regularized/validation_design.json",
+      "sha256": "568ec8bd0c563f36a3959ca0d2bf25320e344b5f66e2860ffb14b095372ea71a"
+    },
+    {
+      "path": "outputs/latinbert-regularized/validation_history.json",
+      "sha256": "99e8369fb4692ab4195b5a031b95ebe73294eefa996d79050965a5c51ee90cef"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/BASE_MODEL_LICENSE",
+      "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/README.md",
+      "sha256": "ec869269fe10e2a7f2b874718a8fe99a25731f8105f34da1bdf570dc5d084421"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/author_transfer.png",
+      "sha256": "9f7b8e9dacf4f0ca1ccd2a7031a7fb4b570f9c1c1364b93aca3216f0e4785f2a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/base_test_embeddings.npz",
+      "sha256": "01f876842a17c38f5ab386deba37c1bea8502d6d76af6efe6f5d9e5cfc784219"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/completed_runs.json",
+      "sha256": "01ac713282080728ac3c68c4eb69d3abc5594a24ea3869ba61a99c47b8f6024c"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/content_cache_manifest.json",
+      "sha256": "adec2ef335158c3ee1f46530043ebe2200d6935e98bbf389809fb6b31b330249"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/embed.py",
+      "sha256": "d98c06206c270831a15f54ca28ff4ab961f6c90918bcfe7cb311a252a2ff6669"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/evaluate.py",
+      "sha256": "74c7838f157d9db539dd80475e51049f2b7f0cf3c54736eec2714f8727b8fc1b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/evaluation_progress.json",
+      "sha256": "ea870e0812b555196256f52d197cada1e110c730e23c98670826c6ea966b81b8"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/experiment_plan.json",
+      "sha256": "3e84090ec2f127ff9731b791dd6e7a664ca62fb29a8658b9fc943ef396d888e8"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/function_words.txt",
+      "sha256": "81e24cb7e7ff0eef9fb8e99b0769ec39a6f08d657a38830d41527813b01ee41d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/metric_checks.json",
+      "sha256": "bf282a57a20d7ff77bba7cefa90b9571a2de5d30de59bfc53051b06266d0f023"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/model_utils.py",
+      "sha256": "f282f6aa0a510cb603121ecf37b1191321678e2c11ca5f1a1bbbe04efc0e240d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/passage_length.png",
+      "sha256": "abb85d012792cb6997bea70bf0bdc33d7fa0e84d8790b3a1ddbafa8dfd28527b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/prepare.py",
+      "sha256": "f8cfbfafe147fc81ec824ce9aae46b4712723ad5781a0c1a68b237ba90489be7"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/probe_designs.json",
+      "sha256": "833c19a15ddaaf07bc5ca9f66b0414f959af5c3f011b8cbf6262970d69d3430a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/report.html",
+      "sha256": "cd2b2763721d1136e2dc841e4c46343827af9640ee4905a5e60c291bb02fe1c4"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/requirements.txt",
+      "sha256": "d9b26a85d0157ba1461b1d4448721cbc4db3f4c7442655dbbfbe4d9afc3c996b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/run_all.py",
+      "sha256": "f58eacd68985dbd4e16bcf34cd04c9d1159731242fa18512cc5ab21975bba1ab"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/development_history.json",
+      "sha256": "1002ee6580f80f6346f47b9b32477f6f63eedd20538c1c93357b55161ebf90fe"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/manifest.json",
+      "sha256": "9cce2ce05a1c579430b15a9d3531222a2ef1ede3c2dd00a237362c883103509e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/sampling_audit.json",
+      "sha256": "6eb8264fdabb701d6d0e6c96c61046043c4cbfbcb3ab8b6fe9222f263afa4bc8"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/status.json",
+      "sha256": "9cce2ce05a1c579430b15a9d3531222a2ef1ede3c2dd00a237362c883103509e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/training_exposures.json",
+      "sha256": "59294c4c6e4d05531259fe738e35704086273d2797ab202e1b16e57daaa4b580"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/training_log.jsonl",
+      "sha256": "26320a19c18ccb4fdd7f5e8d9204d31723b373574fb112239e59933f96deceae"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/development_history.json",
+      "sha256": "003ab918b4dcc2d3afd55cf8c641c6c15f4b17a6c564bfb822681f72b2181316"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/manifest.json",
+      "sha256": "d17fd8eb527f1273e0b284472bb8052602b221a98613d3228926e7f414bfafe9"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/sampling_audit.json",
+      "sha256": "e020132b697e607e39c917dac2ed3445625d5bfc6c57a4b7e723ddbf5aa26a07"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/status.json",
+      "sha256": "d17fd8eb527f1273e0b284472bb8052602b221a98613d3228926e7f414bfafe9"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/training_exposures.json",
+      "sha256": "07166115d74acae602d5cf422dbe3207751d7de3a01a4ea17f3c46fbee5842fc"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/training_log.jsonl",
+      "sha256": "dda81b2271541bfca5ad3b29db477347782b26b4eb8ec8cdc58a7394deabd9d1"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/development_history.json",
+      "sha256": "4fc1df12968351eb30bb5f2dc1082bdd19ec7eb1af029e4fa5add6e07f88422a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/manifest.json",
+      "sha256": "023251d7d14236b76a33ed1a0ad78227a04be2ff947c1d7f83161f5d8ba3daf3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/sampling_audit.json",
+      "sha256": "0633c22d287021c34e2d5e92a272917d7168ea43db955017a6c52f672bfb3cea"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/status.json",
+      "sha256": "023251d7d14236b76a33ed1a0ad78227a04be2ff947c1d7f83161f5d8ba3daf3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/training_exposures.json",
+      "sha256": "974868e29b39992eb5e28c8571172fc87f408b82b2f8e8382f2aad9e1b54bbf4"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/training_log.jsonl",
+      "sha256": "b542051df35a82f6e8bd4291211e01f2c0af585392337728534d48909ba27633"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/development_history.json",
+      "sha256": "749c15dcf6f6b946b0071e001f797cd32f3b45f5489706a641e882a1a6cd06ca"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/manifest.json",
+      "sha256": "eab76efd3162dc36991931df4ff1b16c4d46dd416e12fd2e1dc8e734b17ed8e0"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/sampling_audit.json",
+      "sha256": "ce84e15448776c6cfb9693a4253522d883ccc9cefb770d8060f93103fced72b6"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/status.json",
+      "sha256": "eab76efd3162dc36991931df4ff1b16c4d46dd416e12fd2e1dc8e734b17ed8e0"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/training_exposures.json",
+      "sha256": "c5e2144ed4c9093876bb2f447d9ff544883c19a3145b1a267ae994bc95bb3b76"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/training_log.jsonl",
+      "sha256": "8d09e588c10b68cb6cbe24c08dc9881a0bf60a8e3b7d8c5c467410395385a812"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/development_history.json",
+      "sha256": "e06fa8f656e56d3ce463529700688fa52779c51e9b7de56cc3d6cdff753fa8bb"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/manifest.json",
+      "sha256": "1f6da10c835e9c1ac3ffd6d08a7c32dee25b53afb430b1147bee2994581724f6"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/sampling_audit.json",
+      "sha256": "8cb373dd8832d232b1ad1e0f9d7684c8b62d959cce77b73fd7cffdc237d3c296"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/status.json",
+      "sha256": "1f6da10c835e9c1ac3ffd6d08a7c32dee25b53afb430b1147bee2994581724f6"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/training_exposures.json",
+      "sha256": "db7feb6cf78fe9a8979e9a1dc023b50322e41895fc59bbf7db9eb96908930cea"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/training_log.jsonl",
+      "sha256": "0854916c70367276f34ee5a1c3872ece5c8a75fac569bd4beb1ffbfd06227514"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/development_history.json",
+      "sha256": "af6c269fe1198365f8b1fc952de652c6413676a999ed06a6ec5c58a8084287d9"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/manifest.json",
+      "sha256": "2ceaae52fe7c407b3e6ddfaae5ba7c3d88ef37ab16a58f4a6a5f23d28d6dc71d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/sampling_audit.json",
+      "sha256": "d257bba3fb053835105ff8f911051c34650cbff5622a6756595af9d44c65fd92"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/status.json",
+      "sha256": "2ceaae52fe7c407b3e6ddfaae5ba7c3d88ef37ab16a58f4a6a5f23d28d6dc71d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/training_exposures.json",
+      "sha256": "8d03b9ebe8534be8fbbfef2cec8a452e5d572e46ecfe1235acd88e020f775d03"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/training_log.jsonl",
+      "sha256": "5bd4dbd2642db48c5762bdfba0bcb9cd62fb4c399cba38c82b392f2e6bd4e30a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/development_history.json",
+      "sha256": "8c1bed561207082781d9e162f073c1243e16528a2e6ab731809a7501e8ae51ba"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/manifest.json",
+      "sha256": "ba67ea35be14dfa39115dc486ef99f1e602cb05318c3f25023c42ca68dfae79d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/sampling_audit.json",
+      "sha256": "b72ec3f8f1b4fcadd5457a1ac18d2ad87079985a4cd893533f9f518bc5d33abc"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/status.json",
+      "sha256": "ba67ea35be14dfa39115dc486ef99f1e602cb05318c3f25023c42ca68dfae79d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/training_exposures.json",
+      "sha256": "0a5115edb3a1cdd8ccc3b9377c5420cecbf3aac4dde52c26f6ce46f0af5c398f"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/training_log.jsonl",
+      "sha256": "c2c7293b538b3a0aa58c1abfdef50d7ee460cea32185ea1fd9e323d570b7c148"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/development_history.json",
+      "sha256": "62bd87d674d654a32133cb8f314528c9a1ca352bf39619d9a2b7ee493977ef4b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/manifest.json",
+      "sha256": "92a9d8084c1d4f485d9b998e2a1edccc5289ba592109a242c24cad88d60f242f"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/sampling_audit.json",
+      "sha256": "6c48d06b85f1e32bf4495f96d83bed1e6b99057fa0fcf2ec91ed40d3de6b904c"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/status.json",
+      "sha256": "92a9d8084c1d4f485d9b998e2a1edccc5289ba592109a242c24cad88d60f242f"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/training_exposures.json",
+      "sha256": "3040b244bfb04a25d8faee03c7d0d9e5984f398727f52581e307ca5844efdf1d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/training_log.jsonl",
+      "sha256": "0746bed7341361172bb69a39daf2aaa0452783585895c713e852003f0ccfde8e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/development_history.json",
+      "sha256": "69baf83bf018a4d6e65da5a16223ffcdc19bc397d40c2ac0a5dd9df4d141ea3d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/manifest.json",
+      "sha256": "de5348aacefda33666a3cac5e0ebc78d621dca4527f3bd20a246c1b1c7c2b7a3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/sampling_audit.json",
+      "sha256": "432b856ecb8b7a5cd74d64d6a236becc392456095dede8780a57169be2ec074e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/status.json",
+      "sha256": "de5348aacefda33666a3cac5e0ebc78d621dca4527f3bd20a246c1b1c7c2b7a3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/training_exposures.json",
+      "sha256": "ce604e752412bce8848eceb0bff554c2410248b0b6bf493492736cffe21e3139"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/training_log.jsonl",
+      "sha256": "c119d77f7cbc750575e31cb3c188d26edad61444959fd0ebe677ecbb410e23e4"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/development_history.json",
+      "sha256": "3aa1d8d21def72995f59f2823915aa70a7b458513843da3cce6101f19b9ef656"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/manifest.json",
+      "sha256": "134258d03bf62799fc2f8aee5b933f56c07a818391fa2a6e69f3cc0d940af3c4"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/sampling_audit.json",
+      "sha256": "587ffc7a7333aeaa89ecc977410f63e1954481746858e08b07c3222ba0c16c06"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/status.json",
+      "sha256": "134258d03bf62799fc2f8aee5b933f56c07a818391fa2a6e69f3cc0d940af3c4"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/training_exposures.json",
+      "sha256": "7f07fe9c2f42990f11a25238cca38c249c9894b2c62d9300f809c3a0fd15527b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/training_log.jsonl",
+      "sha256": "eba48a7c433c62d04748458e0454b10f6a0ed1bd72b2877b04539cc13512e414"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/development_history.json",
+      "sha256": "f595de82e042452d6de96a76a2747b669266f3806d862ba5f6940a6e5fabc38b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/manifest.json",
+      "sha256": "560291edac9800469c07648088a7077c10884471cffacf2cf7f7339718b5f008"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/sampling_audit.json",
+      "sha256": "e71bd78d7c255c4adecb4fef0a6f0fef6b048605847d6199530f4a36a167e1b0"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/status.json",
+      "sha256": "560291edac9800469c07648088a7077c10884471cffacf2cf7f7339718b5f008"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/training_exposures.json",
+      "sha256": "fc159b40779b485636b233ab677a088250fbd57ba6cbabb6c560e4b75989419e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/training_log.jsonl",
+      "sha256": "df8311a0d1252599a97cff0d04c9de2b5b77a563f22be0c7088f8acfaa1dfcdd"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/development_history.json",
+      "sha256": "076d8a1bf5e52586734fcc2923003790c8510b06a5d9509441abf43b2a11223b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/manifest.json",
+      "sha256": "e016766376ac2e4a234abc5084c41c824fadbae3c684344319e133edd46324ee"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/sampling_audit.json",
+      "sha256": "de3174a2822b4ae6ef1ab5bf51d683723869ad28575d52e60b51207bc9cad4e1"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/status.json",
+      "sha256": "e016766376ac2e4a234abc5084c41c824fadbae3c684344319e133edd46324ee"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/training_exposures.json",
+      "sha256": "8ea0e564ad5e29154438bd3fbef2a6ba0e0609fc9be98b1178455301797e239a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/training_log.jsonl",
+      "sha256": "88e62c113102c56a94ce228b4becc167f210bc379ebafc444f33a93b300e428b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/development_history.json",
+      "sha256": "0f0d4a4506fb31634526a93d58efce9906591ea5b55b78f3898e186f97b463fc"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/manifest.json",
+      "sha256": "04136f6afb3aaa741a2876536409885fa509d94d709569c0eb5511d7b34f5949"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/sampling_audit.json",
+      "sha256": "8c59bd605f77736350a535ab96a751be8bbfc1860f7cc145413c8097dedf4a05"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/status.json",
+      "sha256": "04136f6afb3aaa741a2876536409885fa509d94d709569c0eb5511d7b34f5949"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/training_exposures.json",
+      "sha256": "bda31aae8cacd581102bea27cd837fe0eef768a0096e3666f06d12777bc4bbeb"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/training_log.jsonl",
+      "sha256": "2d17acf750a1f60190c0329c724ac50e3b4f02b0ec3f5acec4f7e60b8b9b7a3d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/development_history.json",
+      "sha256": "570b15266f2cead9afd195fe43cc0e94eba748c9429cba5c3e04038ee95d3fef"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/manifest.json",
+      "sha256": "30f6e464663b3783ab34d918bd4b20d137c696b1bd11d6a9021e55a137844cbe"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/sampling_audit.json",
+      "sha256": "be9fb2b656e5a4ae825d722d2cd11d20c7cf3e3ad5367f41a632731cca0eff5c"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/status.json",
+      "sha256": "30f6e464663b3783ab34d918bd4b20d137c696b1bd11d6a9021e55a137844cbe"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/training_exposures.json",
+      "sha256": "0f762b9b43d6578f24cb7436394d515f4df2e69116a5d67199e2c9d604a0cfa0"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/training_log.jsonl",
+      "sha256": "b700ed370367cba0408873900fd4476d1c7bd45d01eb739ed68f51a9d4dce99a"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/development_history.json",
+      "sha256": "ff6ea5f0976e6781661b53e0960bee5ea4157f4c1069f8e75bb8f7cf92094937"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/manifest.json",
+      "sha256": "564a8e88c1e1727b2240e6c82123df31c59c14192917fdc11cddc592ab05eb78"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/sampling_audit.json",
+      "sha256": "2aa9f923d001328ab81fb4fdcab1337bb583693f5f1dd9326e294966907182fc"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/status.json",
+      "sha256": "564a8e88c1e1727b2240e6c82123df31c59c14192917fdc11cddc592ab05eb78"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/training_exposures.json",
+      "sha256": "9d5d175f54218c6c91a7ea27a4d7c4fe77bcfd1dbf098c627e9b8317c4b0b792"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/training_log.jsonl",
+      "sha256": "e13912f45645d90a3e3a3ce253de10a6adc15d20a04f5c04dbfd49a8172b5847"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/development_history.json",
+      "sha256": "74ece1945287f2aae10fc8e59df798c3f293d6ce22a41c1791a72b10a49f728f"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/manifest.json",
+      "sha256": "f84b0fd4c48d83c2fff16ad763655349cea81087df31d3b358e81e0cdf0cacb6"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/sampling_audit.json",
+      "sha256": "f9d1da6e757d72fed793d506db70d6fce00fbb59c47104583d34549c3c272d8b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/status.json",
+      "sha256": "f84b0fd4c48d83c2fff16ad763655349cea81087df31d3b358e81e0cdf0cacb6"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/training_exposures.json",
+      "sha256": "92b61a258e001c5068e0c447e9c5f36deac90cd12f109bfd23158ab825955d13"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/training_log.jsonl",
+      "sha256": "fc80981d8c0a62c369f5bae9f55ef321b6f6e576c09b90bf537c238f86ae1dff"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/development_history.json",
+      "sha256": "f6db2e24682e2379a71ceb3ae1c2daee1bdeb2f50c0d8feedc2ca5dfc9ea7c06"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/manifest.json",
+      "sha256": "839594dc5cb4572b1d71f817a97e04b9c9f23ee5319d1e7c16f1d7a7d2750cb1"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/sampling_audit.json",
+      "sha256": "306ab6b9ab7905817b5f006b99027a1de2c080591591ad16c126822be0c81a5d"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/status.json",
+      "sha256": "839594dc5cb4572b1d71f817a97e04b9c9f23ee5319d1e7c16f1d7a7d2750cb1"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/training_exposures.json",
+      "sha256": "9a5001861e86b8a54b4daa6885fb887fc38b3c748cb7451958f204fb53df8ad7"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/training_log.jsonl",
+      "sha256": "906cff7fd9d0b2e900c4fa213327a842a91adc4bd2b59bf13314780478f42d61"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/development_history.json",
+      "sha256": "811860c5e1138ba15031c03297d38a634026d7426b908e765ff59e0f5ea979d3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/manifest.json",
+      "sha256": "17dd2e233193b1107d10bcc6ad45a0f6e5320c6f294bf4c169e2b1cf3802acab"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/sampling_audit.json",
+      "sha256": "2e730855246c0db520e679f068b3a334af5ce0c416fd72a40ab3fd6ac75fd54b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/status.json",
+      "sha256": "17dd2e233193b1107d10bcc6ad45a0f6e5320c6f294bf4c169e2b1cf3802acab"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/training_exposures.json",
+      "sha256": "1fce9122a71e097dccda6d69e0c3487701d80b881e729751337d61da03220821"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/training_log.jsonl",
+      "sha256": "feddebbf8dcfa5d0c4352f7b98d45896bce947379f4cc1076149b3c7fac8f8aa"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/sampler_preflight.json",
+      "sha256": "ee473eb43d0c13cf1a5093c1b4180088e4c436a2179fc35bc3a120bd53edf824"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/sampler_preflight_v1.json",
+      "sha256": "a2c324254104902e57ff1da273345e68846614d49bd9ffb22e6cd4e106359bc3"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/sampling_amendment.json",
+      "sha256": "c0d44d2da79e686ea3fa5e39f6cd2b06b0080a275d174a637592174e28be7069"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/selection_locked.json",
+      "sha256": "dc98317dec81e0a5ea2c91f69a8bfd6794a89e7fd3df38562217dd3dd0dfef3b"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/status.json",
+      "sha256": "1c14752989579a0f1c3abde70811b18f27dbb020a079a8f8707c4d310209673e"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/test_design.json",
+      "sha256": "90f74f7f6921353f8d1235efcd4dc3db7b3c1dc9bef7695e9ddc1a017609ad55"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/test_results.json",
+      "sha256": "2c8d12050d2060ba107e6679e156a9b0ccb56aff12604d00ca51f2f172f818fe"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/train.py",
+      "sha256": "2949aa479675f7f37322bd6ed444fb1c1ab34b8a099ddde17bf966f2f54602ee"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/verification.json",
+      "sha256": "70e18e97a8efb16c4169c78d46f00252d8ce1a8dfcb541bd4b9bcdbff1e97afd"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/write_report.py",
+      "sha256": "09eecf4fb593bfbccac3410f70537de04f8a0f532fa183dc92264572a8f26eb7"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/analyze_sulpicia.py",
+      "sha256": "b074dc8d3a544212fb16f7824ac845ea81094029ad14790dee1345b45ba25333"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/assessment_data.json",
+      "sha256": "281566622fb43cb966661c2470bbdd063950d54878d999aa2f23e49663699943"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/group_affinities.csv",
+      "sha256": "07aab153a2dc217d26abf01888eab65808d74d8c18f86479e66921b794ca28bd"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/report.html",
+      "sha256": "6b43bd6f6d4d9ea8ce02731a24c585641c8637c67822e36d6dce0cf2ca437144"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/report.md",
+      "sha256": "db4fb5f0136354e060fd6b9b987109f7b03c0527e7844ade278a0c2eec23f75f"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/sulpicia_affinities.png",
+      "sha256": "c9b69d04454f2a38a30af41d2bb73524ab7a2651d69141c79f0cb1a868414bac"
+    },
+    {
+      "path": "outputs/sulpicia-assessment/sulpicia_affinities.svg",
+      "sha256": "2775a27a644f137fd97e9425658a91711ceb7e6fd8582fff458ae03af6e157d0"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/README.md",
+      "sha256": "dcdfdacce144d5a8c715c3e8a78b3ab29de4ac60194f0e68168d64eea8ee7503"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/build.py",
+      "sha256": "2d8ad3c708db475df07e96d4142c3200bfd97f9fa5db379ec8aeb41836731cd8"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/01-overview.json",
+      "sha256": "acf88bafc468af35c9227ac522803d5c1e2ed52efd0aa60f0ffce5909b440ed0"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/02-target-comparisons.json",
+      "sha256": "0dc75db1b894742f1101522a6b22b60055a5ee97a1607483c384a95f7de208ff"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/03-sample-sizes.json",
+      "sha256": "3778c6bb6ca9ec5b213d5776e12cfe3ca89cdec551c071d44d7b3b4320931fda"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/04-length-controls.json",
+      "sha256": "1a9f7b06e4be455627a96de6df643497f9708f4fc01002a5bb5779d6d3a1d15d"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/05-gender-edits.json",
+      "sha256": "02f0cfc7ee744e36f14fb98627cd2058d40f1321b8b6a5545a1a0f41bdf7cf61"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/06-anonymous-sensitivity.json",
+      "sha256": "ddad74a470e8a6fb299e0f1458140f1edacda58ee898693022886f0ab0cb5aa0"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/07-ovid-works.json",
+      "sha256": "c014a209402c9d2486a747defe89dca9c7886c24840d05f96fa9d7c19cfa3eaf"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/08-robustness.json",
+      "sha256": "dc00d306715374d15f7cb335344a5af165a8b0efe2bf80b9c6c6751c2fb401ab"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/data/averages.npz",
+      "sha256": "a32f6baf3f7c0971de8a8288ddd550a435e421bc219dd6518dd7c5678d799e23"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/01-overview.png",
+      "sha256": "cd0f233f819a6f44d91ca60b30cafb432435f85ed759ba542ad178a6ee7ce286"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/01-overview.svg",
+      "sha256": "ec874ff1bed0770a9077e0aee9e679505526979543429afaf664988efa571f8b"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/02-target-comparisons.png",
+      "sha256": "f4697aefbe39b4662a9d52c11e6197233fbdece08ee0c2764bcb0706a67b6813"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/02-target-comparisons.svg",
+      "sha256": "9d15161b55820a7129747b2924c00043eb44b2d4d8df7131194a58ce90e5781c"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/03-sample-sizes.png",
+      "sha256": "26bd4929e8aec42d97a911c6117a07691920f96f3c9251e4db263919be129070"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/03-sample-sizes.svg",
+      "sha256": "2888338990cf24f73d2842da5674b81e1b4d758de7d868b6e87f8e1fe48cb53a"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/04-length-controls.png",
+      "sha256": "f78081ecba968c212f5e1887ac7c6e42ae27c350696f2f2598c75957e6c7c031"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/04-length-controls.svg",
+      "sha256": "70d0fc374b92957961cd953ed84fb153657b2b2ad10f059ec9f34fd5aabe53f7"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/05-gender-edits.png",
+      "sha256": "211d853e173fbbbd2d3e18263a591af6a7d2ee98ada3abb758602835c59c2db2"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/05-gender-edits.svg",
+      "sha256": "e41d585ffbbf1ba25b3c7964d73ff5299946538fd1b1d87f10edec608ef61efc"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/06-anonymous-sensitivity.png",
+      "sha256": "d7b8b2aeb7501f991345b79712fd98b141f3bd3f6efd3c39cd5fa45e22dc8cf4"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/06-anonymous-sensitivity.svg",
+      "sha256": "03351737c46398973a1d36ed680523850e490042b168027a7b05925f61770613"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/07-ovid-works.png",
+      "sha256": "901c85d44ac9d1e7c1a672a0dffeb51efb2fee80eadbd47acc199cfe5a419a34"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/07-ovid-works.svg",
+      "sha256": "a89de684e53b3a1d8af3554484934cadb2db95bb2668a5b2627ad7b59681b4cf"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/08-robustness.png",
+      "sha256": "0f591b4b86df1a23ea56737d35dab9a2ab2761c4dac2185f5873069241891282"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/figures/08-robustness.svg",
+      "sha256": "4aa9204fdd3ea98e592f28ed8b0dc3610e786d598c65110253d4d5550a068b59"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/manifest.json",
+      "sha256": "9aaf1fe6756b763f7bfa58028416e9f04e0b95af6ac9be5e47380a8fbad6c75e"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/report.html",
+      "sha256": "b55e03fab05bf4fdb29ad34112caf42c514110b41234d56b97afd0e1f0a0eae5"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary/validation.json",
+      "sha256": "cd4ed94b10e73e9b23385934302afc0b8373e4ef21b08aa9c67f23c504a91277"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/README.md",
+      "sha256": "81f5d97876aa3d5a8abd44e903370555d7e23de4538f23ce5339d546fff919fd"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/analyze.py",
+      "sha256": "2398b433194385622efe8ef9ffd2a8f7d83d3c20b6c83f2a80c8c2aaf197886d"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/centroids.npz",
+      "sha256": "e00b8e5dd1a2000cf12d64870ddca117920a39e35aa119225556f8a57b885966"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/cosine.csv",
+      "sha256": "af43a33b54096effcdc5fd43ab5405c1647fbb5e94c58819246769ef2e942e23"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/embeddings.npz",
+      "sha256": "fb0e6ed16bd740c5bf155ca30f0fc16f4584914958bf6b67cb2704ae326673e3"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/inputs.jsonl",
+      "sha256": "aab8cfb7ab0a64cbf457e56f804a3344e57f352269ff65d8b0d70401f554b134"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/leave_one_poem_out.png",
+      "sha256": "f0111659bea63239acf7a3d0f1ad56e2e6efeaba65341bc7047efc267af1e57f"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/leave_one_poem_out.svg",
+      "sha256": "2fa74669aeaa14a90960c5de59c0bea512a6c56468e88ef08822e50280295ac2"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/manifest.json",
+      "sha256": "073c340ed36c94cd0839d448ac66462f654518d5f78146b7ce2d5f96daf8c802"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/matched_collection_context.png",
+      "sha256": "2d974b933c3a3679f27d5520f2ee36b22c03386f5983b87933b9f090f2cd9eac"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/matched_collection_context.svg",
+      "sha256": "c83b60a5c9776373418775c6dec920c536e37bbfb3bf6df2a16d5bf268898edb"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/matched_samples.npz",
+      "sha256": "4cce9a4329ef19605f5250d430057d9c41dd10aa4d3095421dce70a81f49ca5d"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/report.html",
+      "sha256": "9eebf53165cf9117126c46ce1acdabf85a5a75dc6ce5605b84a228ec28fe616b"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/results.json",
+      "sha256": "7f0a4f28e9c496b0314c795d97a803358f8cd620ba650dd38bd79282d07244c3"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/similarity_heatmap.png",
+      "sha256": "199cfabcd6721c14a2470393958449da630079b5ad3cbdb5803399036a0851a8"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/similarity_heatmap.svg",
+      "sha256": "51f0265981e4c30502b4e569682be5954e95793c4b109be92153d45db88bd1df"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/validation.json",
+      "sha256": "f83e5b1bac925dfc2eb2bf382766c9c3ac79777984a8cd6786f8e7a2c7b0e453"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/README.md",
+      "sha256": "05182e9b632424b30001c96946a6747bfe904f5624942f0ddba6c670313d5508"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/analyze.py",
+      "sha256": "0651e3fdf0bb02cd1079611db1c5da01ece64df5bdd23c6468ad93739cce1a8e"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/comparison.png",
+      "sha256": "3a092423586b966e0b8f85326308c39301090035ee362ee4639942eccc0eae73"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/comparison.svg",
+      "sha256": "d65ba0866551c32ef0d96bd049fbb9eafbe2156cc8a891f144ee673c3dd322d2"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/edited_poems.txt",
+      "sha256": "d62c00365bcf1a0de160aa65e06def92ee8f01e3033297413dbef77e113b618e"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/edits.json",
+      "sha256": "af6857395ac501761275eb66173521fe4cb9544989f2bfc47018a5e8ab32d364"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/manifest.json",
+      "sha256": "8aa5bf7a40572cbad919872f38ae6293609d7d64f166432684b315ba2ef53023"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/paired_embeddings.npz",
+      "sha256": "1754806fc91e377a2b2028aef2ad05f2e64fb262a882c7a9822e8b90004e59aa"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/paired_inputs.jsonl",
+      "sha256": "d00a3184ecade21c2934bc6a4e558ae7a5bfbc3b327071b7a9541aeec8ba2da9"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/report.html",
+      "sha256": "8362e902590f5b276e265bd5415a7cda6f33aa1de3f2f5acf15009ea49bc586f"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/results.json",
+      "sha256": "fdeb46b2c98635bd3c0f49e296cde4018d61566745a0f8131ecb1ad394935e1a"
+    },
+    {
+      "path": "outputs/sulpicia-masculine-speaker/validation.json",
+      "sha256": "dd85da9a13150975337ac97954d9f18401e1f1ca399d30d54848e19f984354f4"
+    },
+    {
+      "path": "outputs/sulpicia-short-propertius/README.md",
+      "sha256": "c9907b0ea3f46ce2cf677410b47805f4a258baaa122747afc150129b35a8d8c0"
+    },
+    {
+      "path": "outputs/sulpicia-short-propertius/compare.py",
+      "sha256": "711c0cd46a46dd2b8b0e94c832e298dc7f4eb85cc90ebffd8f534f6d50f8eb6c"
+    },
+    {
+      "path": "outputs/sulpicia-short-propertius/comparison.png",
+      "sha256": "39a463cd8af443e704418a770d98511188c11f2aa7f1cd5d5ad6622b3387c192"
+    },
+    {
+      "path": "outputs/sulpicia-short-propertius/comparison.svg",
+      "sha256": "33ec109d0f266616dd0e7199aa34d0d6668de01926e72c4446b4beb8573b5159"
+    },
+    {
+      "path": "outputs/sulpicia-short-propertius/results.json",
+      "sha256": "0fc77a7efcf081991bf5fdcf78a3d9384c355c29a8db744b8b88532618dd08c7"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/README.md",
+      "sha256": "5f97102ff7386541a61a3102e3cfdf17a33542fd9cebe0adccd6a42fc297f4d0"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/analyze.py",
+      "sha256": "3b66ea7ed4f6a78d5671cd3b0a394829dadc130a1622dc4216aef768b1142170"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/comparison.png",
+      "sha256": "d336169c02088fef3d1f069c93f483ed14a4720d9df8d443147ff992f3bd96cc"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/comparison.svg",
+      "sha256": "82aa16e58e1d293d2a5ba4b3cb3000adcda5049add87aa95c8e15513a0f16d91"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/corpus.json",
+      "sha256": "abf0fb30980e7a0c7099a566fe5796dedb8dea34b77aa75050f817363f28175a"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/embeddings.npz",
+      "sha256": "ab727684a28808548e3023cd26503f12102e87cab5c360bbc3eb23134fc0ef32"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/inputs.jsonl",
+      "sha256": "827c1323641419004d2f9a1ef29f497681e380ec15585c85cd222b0af541144a"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/manifest.json",
+      "sha256": "4630c0ac4f4f51c94d95397c566d564fc3dbf1f919e46700670bded4ba9ad8bf"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/poems.txt",
+      "sha256": "94beb47711364edc1a5a7da56da3341369f7dab437310bd2fc4b7c9e92c4f576"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/pre_encoding_manifest.json",
+      "sha256": "ef2c0abb7ed6955e7a84cc7d416da18159216a14b621ef51cd71bb950af9297a"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/report.html",
+      "sha256": "7d6a604eae65ee6d3cf558f338858411b7fb5170e2413085e0bc3801fae96891"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/results.json",
+      "sha256": "bbdac737ee15ebded9c980ce5d640ce117cdecac639d7cccca58c79b892f036a"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/scansion_audit.json",
+      "sha256": "6bb7ab7a531d11a9741d485dc916d10f2deaaefcad5282eebf218c86e262a712"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/scansion_input.txt",
+      "sha256": "4b704616315903c28738af1be07532e4286d4292e77528e024e7843e1fed198a"
+    },
+    {
+      "path": "outputs/sulpicia-synthetic-short-poems/validation.json",
+      "sha256": "2bf01c10b636e76ae7c0f4d421f2f192d30627b54e10ad03f98a8c72faff8c50"
+    },
+    {
+      "path": "outputs/tibullus-authorship/README.md",
+      "sha256": "1ebe732e0275ef1c67e96f56f41007e0baf98f69b76fc976f5727e4378b81802"
+    },
+    {
+      "path": "outputs/tibullus-authorship/analyze.py",
+      "sha256": "7ceed1687e42e227525f109534f363bb08f1628f7149de4c0b782afd95b673b4"
+    },
+    {
+      "path": "outputs/tibullus-authorship/annotated_poems.json",
+      "sha256": "23a8b8105b129aeaf4bf7c5b8511a11c2ea422e32a1ed571d5bdc7af7cbd4e70"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_cocluster_k2.csv",
+      "sha256": "29ea120549fa44a1bedecff4385a822c1bc2bf7efb5fe572a19007d9616647d7"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_cocluster_k3.csv",
+      "sha256": "ce4733168785749d2bc0e34ffdfe335753183aa8e633dc34a45013dc6a7599de"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_cocluster_k4.csv",
+      "sha256": "e752ce0d91bcc1730c609c371734da1f7b36d8ec69fdce7304ad7aacb8c649d9"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_cocluster_k5.csv",
+      "sha256": "13f2473c5d2d25fe295c44f30d1ae77ee42ef1a152d1b4622d635da04f684464"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_cocluster_k6.csv",
+      "sha256": "37bfa575371a1794985f22eedb92cc8e9dfe061280001862c3ea7e08fd09f9f6"
+    },
+    {
+      "path": "outputs/tibullus-authorship/bootstrap_mutual_top3.csv",
+      "sha256": "1b37d7ffb34a9f25849c6ad4de27626249017604c448777c737f2ac3164e737d"
+    },
+    {
+      "path": "outputs/tibullus-authorship/build_report.py",
+      "sha256": "f488b0629f22715d34691f7cc2a2128db7f6c466a2bc93f498dfb40417a61ab5"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_function_last4_centered_cosine.csv",
+      "sha256": "c3670fb7747ce266887141246086ff703ede2eac80c7008f56c13f420a2b2f1a"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_function_last4_uncentered_cosine.csv",
+      "sha256": "0a6340b842b4ee12416c345cdb078a7642e7dc73aee955e6b8c14df2476dc62f"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_function_middle4_centered_cosine.csv",
+      "sha256": "9a809eb45a9e2ed3e74d49bd7c2afec49fc4161fb3c35096a3c388278923c3ee"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_function_middle4_uncentered_cosine.csv",
+      "sha256": "03de69ad32e4e000703f8172d708660da7438e711a81573109e092fcd2d25f30"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask100_last4_centered_cosine.csv",
+      "sha256": "0cf9c228f8c2568170ef4bcd0148a2a5549f2b8d5ddd4851cb6d3f7546d42dd6"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask100_last4_uncentered_cosine.csv",
+      "sha256": "ec1a818af45e3a96d2518c7a175293e562c16456fac9f30e9f6a9a7b77473ba6"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask100_middle4_centered_cosine.csv",
+      "sha256": "8a790afc6745cdafbed3a804c8ba8ad4a77bc42295a055dda7c39cc1e54fda60"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask100_middle4_uncentered_cosine.csv",
+      "sha256": "12101297635f20b6a1794e24b061b79a22c8e0c4d147fa1686551612e1aaf1e3"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask50_last4_centered_cosine.csv",
+      "sha256": "05ea81c041e21a4883b63dc75e45bc42445964ceebd7bd6c4c44a0344426f579"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask50_last4_uncentered_cosine.csv",
+      "sha256": "7b0708e3e3cc2cea57d28807e5c8b21f05704778ca6b918232c2009636d7a64d"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask50_middle4_centered_cosine.csv",
+      "sha256": "3ca858dc87a56ee4489469036505c542b939e3298d3aff39d22bee89992ae867"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_mask50_middle4_uncentered_cosine.csv",
+      "sha256": "d907ecad5b2682444410b411c0aa11bb6d62b9f5a09bb0c36d67c65c86b1668a"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_raw_last4_centered_cosine.csv",
+      "sha256": "ddced354383bb49dfa836fc2aff33faa9d0d80fa81db4bd6f3602e8dffdc0cd2"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_raw_last4_uncentered_cosine.csv",
+      "sha256": "e8311af930989256e269b2a4ae305c13c67a3f2dfb704c8c3b2d1239282dc5bd"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_raw_middle4_centered_cosine.csv",
+      "sha256": "7067e60d088b3750e9d192233f444086ccdf452d3351cde22355de2c70a4d5e3"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c4_raw_middle4_uncentered_cosine.csv",
+      "sha256": "880cbb8e54057e038baae2e63028826b519d992773334d212ad41c5f58f4152b"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_function_last4_centered_cosine.csv",
+      "sha256": "e1789abfa95cd3bc1d1a29a011c365bf160c885e93de8f151a1a1d5fcd4e06bf"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_function_last4_uncentered_cosine.csv",
+      "sha256": "e6a2a5f84b865bb1c479392cad2711178e805b3ce7da72502201c18f2fb0167e"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_function_middle4_centered_cosine.csv",
+      "sha256": "81378f21541ca868e3578bd810a7c1dc32c16d38bb367f5ad6bfe2eafc554573"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_function_middle4_uncentered_cosine.csv",
+      "sha256": "5b4de04fc89cacd7d81d333eff9db3c3eb48bc336853e1f4609d2a1a49c15781"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask100_last4_centered_cosine.csv",
+      "sha256": "025654baff3d5933237cba3e0b44375a6c07796b26ef9619089203a195a56057"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask100_last4_uncentered_cosine.csv",
+      "sha256": "8e28cf5c955251238581341dc6fab4dea4bb41e99c64239be4e5da500c72dbea"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask100_middle4_centered_cosine.csv",
+      "sha256": "61c8b29fd0bce9c0ea4c671e74f0c8f3363eae0f72b3da3168ee8392897ef398"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask100_middle4_uncentered_cosine.csv",
+      "sha256": "0e7521ab50fb6f41c9b1e2806f5e8f73d700bbae4ae1af75b776dcba9b74385d"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask50_last4_centered_cosine.csv",
+      "sha256": "835cdb606d722690bce9863b15d00443ea117f1adbd6f16a98d7a6bf9cafef3a"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask50_last4_uncentered_cosine.csv",
+      "sha256": "76a8c67bc0adce6134ba4c82139faa707c74daa87fa56ade040df8df5215032f"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask50_middle4_centered_cosine.csv",
+      "sha256": "69ad33381432c3b251945a5f12f6c8a125edc3a5054a4eed022006e463012369"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_mask50_middle4_uncentered_cosine.csv",
+      "sha256": "14011cbd77f841e2529316c75a4ca3a4f48930edd102964ad74737421b1e4080"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_raw_last4_centered_cosine.csv",
+      "sha256": "761efc49b8435e082e7ebcd9a16f2357cc5d03ffb0125b3c9fb4b948171a7325"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_raw_last4_uncentered_cosine.csv",
+      "sha256": "f92b554cd35db37f1f4290bf527f38cd103ed0473260b814208472ad0d2d9c0c"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_raw_middle4_centered_cosine.csv",
+      "sha256": "aa6b99060c946b0ff0365d594f318d433733016c41fe80c86880b40384890bd8"
+    },
+    {
+      "path": "outputs/tibullus-authorship/c8_raw_middle4_uncentered_cosine.csv",
+      "sha256": "1dccdd91de3659dd9c525d56294a1a8fdb180c91beb8d2fe2a351eb190cdbe3f"
+    },
+    {
+      "path": "outputs/tibullus-authorship/cleaned_poems.txt",
+      "sha256": "5e98f4bcf41b10e1c3814e2fe404672b633b14ce9e9b10c6f8cc2a6fb4feda06"
+    },
+    {
+      "path": "outputs/tibullus-authorship/comparison_heatmap.png",
+      "sha256": "0af1bbee816f0247aee1923fcc42e8555255b33ee2dbec001259c73101764256"
+    },
+    {
+      "path": "outputs/tibullus-authorship/comparison_heatmap.svg",
+      "sha256": "be08ff0eb4f81279ee1d8e262355eec082d0a71f9cadccbd65f8b4cb3face653"
+    },
+    {
+      "path": "outputs/tibullus-authorship/dendrogram.png",
+      "sha256": "65fac17eac5d72b256796070644e1934eb6268db2d8c20d68cadfa42603e52a5"
+    },
+    {
+      "path": "outputs/tibullus-authorship/design.json",
+      "sha256": "92583a0cd9eaf06aa65a898773dc5c7f312439aee9916389fee8dbe3f1c507ec"
+    },
+    {
+      "path": "outputs/tibullus-authorship/embed.py",
+      "sha256": "22e4e016a2bf37033dbc3f4e1de23b96a29b3d5ad7ab05a4ccbc5757c3346d86"
+    },
+    {
+      "path": "outputs/tibullus-authorship/extraction_audit.json",
+      "sha256": "0b68df3675d04f4c4d2d3cf54371665007d3944b5f0e9201f6ff9298314dd3bd"
+    },
+    {
+      "path": "outputs/tibullus-authorship/function_words.json",
+      "sha256": "f82449a0c7f184af111f67ee4bd1155092b0035ff0ec6babbd4315adb328477b"
+    },
+    {
+      "path": "outputs/tibullus-authorship/length_control.png",
+      "sha256": "ac1c7d56f41a9c385da9addb60a11657586bc4908de5e103ed7ac5ce79195d1b"
+    },
+    {
+      "path": "outputs/tibullus-authorship/matched4verse_mean_affinity.csv",
+      "sha256": "568742d951b7567422bb2eac5f50a9e7a1304501f5b9ed4466af59ff018762d2"
+    },
+    {
+      "path": "outputs/tibullus-authorship/matched4verse_mutual_top3.csv",
+      "sha256": "1d1bc09b2efc9a97652ba0f721a99dfedebc46db9171ba6397ca4fc9ea3839d0"
+    },
+    {
+      "path": "outputs/tibullus-authorship/pairwise_results.csv",
+      "sha256": "b915f20c66945316fb708e1feba8fbfd39ed07767fbfd27f12b945ee676d9c08"
+    },
+    {
+      "path": "outputs/tibullus-authorship/poems.json",
+      "sha256": "28e9d4278558a10eaf5ead9bcfd76670ebbc914817a548a78d4e079b0ff5e594"
+    },
+    {
+      "path": "outputs/tibullus-authorship/prepare.py",
+      "sha256": "ef9241d6b5e9b26733cb20423305066dd42b2c09faf32e83e36ed504923104fc"
+    },
+    {
+      "path": "outputs/tibullus-authorship/report.html",
+      "sha256": "884c21a0cc426296fdd3ca767c94022ea5c94d6c3047acd05ce5399e7cced3d3"
+    },
+    {
+      "path": "outputs/tibullus-authorship/report.md",
+      "sha256": "14bc11fdeed48c378b063241b06285b503ba955696c3784af6a6098ecf207622"
+    },
+    {
+      "path": "outputs/tibullus-authorship/requirements.txt",
+      "sha256": "7069272160ff82d1fb40b9c75735fab766f49bd965175b1fc3b06a04a1944cc6"
+    },
+    {
+      "path": "outputs/tibullus-authorship/results_summary.json",
+      "sha256": "ded3dbe276e6a3474a9f5d2de7366f98e88068116c3062e348b9264e903f2aac"
+    },
+    {
+      "path": "outputs/tibullus-authorship/run_manifest.json",
+      "sha256": "a235f339c2f890d19e864492700244cd31bcca921f82fa6d2e603226b8c6d983"
+    },
+    {
+      "path": "outputs/tibullus-authorship/setup_models.py",
+      "sha256": "2bf7b6c47c88220319082e6dab1546147009402aaa3f0fb72d25170b9da9c441"
+    },
+    {
+      "path": "outputs/tibullus-authorship/stability.png",
+      "sha256": "6efaae306708ccb8b3cf1d221d25cf65fdd0085775dd672eb3be7c78d60bfbcc"
+    },
+    {
+      "path": "outputs/tibullus-authorship/structural_features.json",
+      "sha256": "e45d34de520d1cc5218d43ce637937ee29cb7ae68cbff8f5e463675d8756b9f4"
+    },
+    {
+      "path": "outputs/tibullus-authorship/structural_similarity.csv",
+      "sha256": "3c2085655513ed230ad5a0645812abd91b299caccaa740468129afbd65b80b3c"
+    },
+    {
+      "path": "outputs/tibullus-authorship/style_consensus.csv",
+      "sha256": "e42700fb3063125fe9364d64cda8d19ecb2f832ddcd269b8608c859df88a5a1f"
+    },
+    {
+      "path": "outputs/tibullus-authorship/style_consensus_8verse.csv",
+      "sha256": "745dd7c7402880f1a89458cbdada6548e4c4b10d8c00e0a4f19481e431da164f"
+    },
+    {
+      "path": "outputs/tibullus-authorship/style_consensus_elegiacs_only.csv",
+      "sha256": "8063379c4ced06ac886b3df6cc1b2dcfe212f7028421009c4a7ff9f1ddf1846c"
+    },
+    {
+      "path": "outputs/tibullus-authorship/style_consensus_middle.csv",
+      "sha256": "9ec89a3da570bb60903887fc02970f766344d2c3e07beae90e08ce95226ff9d9"
+    },
+    {
+      "path": "outputs/tibullus-authorship/style_consensus_uncentered.csv",
+      "sha256": "caf116130e4bdd37d7e9ae116aa3a919511e81279d0cc1ee1f237efcd41d7215"
+    },
+    {
+      "path": "outputs/tibullus-authorship/subset_clusters.json",
+      "sha256": "d0b178b066f4bf2751e503b1a575ae6b5345fdeec20e7be7c65c3be1248b5ba4"
+    },
+    {
+      "path": "outputs/tibullus-authorship/tokenization_audit.json",
+      "sha256": "aa5f04e726a4b7855bfda431261861b02dac2649c6e9c7605ed639bee08ba19d"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/README.md",
+      "sha256": "b05d404b649ee4d594a8be5c94169bdd5b6a085e56ecfbc8d108c58fea6fb0c0"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/audit.py",
+      "sha256": "90ea1dfdfa83f012a0ac9a009d835718c4b68abfa20b7cb133d6fc6470b49ea3"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/benchmark.py",
+      "sha256": "475cef61ee8cc12860fce63e7fa473b3f90c064a0e9bd581547ff33f3e109ca0"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/benchmark_by_length.png",
+      "sha256": "ce929b77d2ae19f2cf6fa37fea5ca87528e425e447ca664b659f5b287388138a"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/benchmark_by_length.svg",
+      "sha256": "1bc851d199af2682b5fa70736c36150ba99ca40b125f0395666c5811772b11c0"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/benchmark_results.csv",
+      "sha256": "188d5d47b5c6281af079b0299f8eafa19aaeb55017666943fe1377c54efdf6bc"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/benchmark_results.json",
+      "sha256": "28638dfc0b5dcb33166da92ddd675b1e2d10b88266d29df0352ac30a9b6bc1d7"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/book_work_holdout.json",
+      "sha256": "9d7c75826cd7125c5ed3d86a0b979beadbc1036d06761e5228893992ceaf6bf2"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/build_report.py",
+      "sha256": "16217a528cd823cd449fd4012f212cac043509ddcc1d6ddfbbd01bacc1e724e4"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/corpus.py",
+      "sha256": "eefb7b7ad23d6127ba8dac12fc2b6d43f0f65e77d38a5949d2eda7bfcf73226f"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/corpus_inventory.csv",
+      "sha256": "3874a048dc9e6b832b64deada6c7f3fb3f0d3e9e1d4236831326b704f04df7c8"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/design.json",
+      "sha256": "62218e41ad7de3e70fbf4dc492ddba1afc2cc0f01b288f98ef86129edf18c865"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/encode.py",
+      "sha256": "992450352d40c2d192ed5ec6971fa72acc67f86fb9add4a1fae1977792c1087c"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/encoding_audit.json",
+      "sha256": "c428a50ef7d83d74cb6aaa7963a5a473dfdaf8f83654c8bfdebc5dfc58d17280"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/exact_phrase_matches.json",
+      "sha256": "b23e05a63cbe824b1c7c13783350c336740136c82de4e834aff75de23dbe4080"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/fold_audit.json",
+      "sha256": "6e0d91e9fde97dcffb7330d615235128b14e80cff7b4e2eebc976f1a03fff569"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/model_manifest.json",
+      "sha256": "b939bd6cbd7f5fd3dfb4ded14f96734125a9ee5d1eb0e21f17effc2c884ed313"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/nearest_passages.csv",
+      "sha256": "bdbaf5644f67ce3c8c93ef2c9e5cadb23aafd1d6a988be099e050d01bf7614d9"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/nearest_passages.json",
+      "sha256": "a29fd94e4d135f6fd3d66e742453339c812e88430ce6b1154a55f6fdf538d098"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/ovid_work_transfer.json",
+      "sha256": "c186252a9acddc253002a45cf744436a4471384d8c556242bb630bb0a3d2b230"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/passages.py",
+      "sha256": "12182a3d2be1ac2761a2c3b84899c867e27c55257ad4aac3ab06982523bedaa0"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/phrase_matches.py",
+      "sha256": "c24d1c6ffbd118287c9de21040f4f3e3a25388acd234ccebe8c07c736db9ceea"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/poem_comparisons.png",
+      "sha256": "e8c5573ad10847e8684cb5d2dbe3454d13d4562e8736abfc99572cf48bb79fca"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/poem_comparisons.svg",
+      "sha256": "bdc0d055567a91bae6f8bcc5fc88b15ad85525b4995221d4ea08226366736e7f"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/poem_summary.csv",
+      "sha256": "d979ae06a80f007caf34685e3814d3bee6ae71aa756a8ebeb28b15866d3b51c2"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/report.html",
+      "sha256": "4c3b741a85af1e97074597a9c197af2bde8cdda7cf7e6a047c08be53e010b02d"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/report.md",
+      "sha256": "d9b264a163a9f4285fd5e11dc7b76c5c64385dd709e4cd914c1164e27b23ecff"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/requirements.txt",
+      "sha256": "5860278f5d03723c18736f40a22fdd1182023dc666f8249bda81f3c1ba19679d"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/setup_models.py",
+      "sha256": "a25addb2aafa925f200d64d030dab61ff2f008dc2a8e8f92adda8f0a2ce5aba3"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/source_manifest.json",
+      "sha256": "bd102634ea971c8f4056bfa8a994da87653277626dd0b6d5cec689d4b5b5369f"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/style.py",
+      "sha256": "1e700216537adaf08696f5cf221552fcaeb89dbd0a6e3449f076cad5b5af6623"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/target_extraction_audit.json",
+      "sha256": "0b68df3675d04f4c4d2d3cf54371665007d3944b5f0e9201f6ff9298314dd3bd"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/target_poems.json",
+      "sha256": "28e9d4278558a10eaf5ead9bcfd76670ebbc914817a548a78d4e079b0ff5e594"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/target_predictions.json",
+      "sha256": "46f0791f53833f8b6751707addc7a8e2a03f8ebd88ea670f5f3bdd9990eb272e"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/validation.json",
+      "sha256": "6c0f268eb335ff95479d55ce4eb827056b10eebee30f565770cab62b6273666c"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/verification.py",
+      "sha256": "c378c233b7202a262c1edc0758d11710c2f9c3bee9c49e1a88b1d4932a3a5895"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/verification_results.json",
+      "sha256": "fe286828cb02162a93d28e23ba5e7ba9c284a415b7ceefbda6c3aaec38df3568"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/averages.npz",
+      "sha256": "102bded3de37beae6849fe6d9933e09e5ddeb588fcbfb9f5cc2a9aafee09a23f"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/compare.py",
+      "sha256": "6efc9d1529d47e0ecfd3193e3031083b3b4ea34a88a502dd07b33ee4364efd22"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/comparison.png",
+      "sha256": "c055261ae69a00285cfbf4a9f481d6047c9027e513ccdbc861def702ee98572e"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/comparison.svg",
+      "sha256": "a01ddc63a1fa552270133d2b3134835f8c82c75f8ef506597df5833e9e9e8d5b"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/inputs.jsonl",
+      "sha256": "9e5653162ffaa3d04b36e340eb107d532976ef3534cfd5ec7f20df3b57a9674d"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/manifest.json",
+      "sha256": "3b09c810c345fb47c5c140a635641b5c2f7d91980566bd17108b95a7d7cef561"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/report.html",
+      "sha256": "d38e2db7f3ada8b906544bcf2a22f354a62677a65594071ef0a026691fa34e0b"
+    },
+    {
+      "path": "outputs/tibullus-i4-iii9/results.json",
+      "sha256": "1c135eb8e5e0ccb40afd59292ec8ec4a7c27002e292b8a609f619dc556485fbd"
+    }
+  ],
+  "excluded_files": [
+    {
+      "path": "outputs/.DS_Store",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/__pycache__/build_and_compare.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/graffiti.pdf",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/graffiti.txt",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola1739.html",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola1746.html",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola1891.html",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola1956.html",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola4091.html",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/anonymous-elegy-comparison/sources/mappola4091.txt",
+      "reason": "Third-party paper or website snapshot; retain source URLs and research results"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/gal_fra1.html",
+      "reason": "Modern reconstructed source snapshot; retain source URLs and derived research records"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/gal_fra2.html",
+      "reason": "Modern reconstructed source snapshot; retain source URLs and derived research records"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus/sources/gal_fra3.html",
+      "reason": "Modern reconstructed source snapshot; retain source URLs and derived research records"
+    },
+    {
+      "path": "outputs/augustan-poetry-corpus.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/__pycache__/classifier.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/__pycache__/run.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261120/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261121/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/ovid_20261122/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261120/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261121/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/propertius_20261122/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261120/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261121/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/classifier.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/runs/tibullus_20261122/test_predictions.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/__pycache__/model_utils.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier/support/__pycache__/prepare.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-author-classifier.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/__pycache__/experiment.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/__pycache__/head.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261120/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261121/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261122/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/ovid_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261120/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261121/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261122/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/propertius_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261120/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261121/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261122/head.safetensors",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/runs/tibullus_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/__pycache__/evaluate.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/__pycache__/model_utils.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head/support/__pycache__/prepare.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-frozen-head.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/__pycache__/evaluate.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/__pycache__/model_utils.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/__pycache__/train.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-intermediate/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-intermediate.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-propertius-heldout.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/larger_adapter/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/long_control/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/margin_elegy/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-propertius-improved.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/latinbert-regularized/__pycache__/model_utils.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-regularized/__pycache__/train.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-regularized/best_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-regularized/best_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-regularized/best_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-regularized/last_adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-regularized/last_adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-regularized/last_adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/__pycache__/evaluate.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/__pycache__/model_utils.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/__pycache__/prepare.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/__pycache__/train.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_control_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/ovid_topic_controlled_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_control_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/propertius_topic_controlled_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_control_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261120/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261121/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/adapter/README.md",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/adapter/adapter_config.json",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/adapter/adapter_model.safetensors",
+      "reason": "Model checkpoint directory"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer/runs/tibullus_topic_controlled_20261122/test_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/latinbert-topic-transfer.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/.DS_Store",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/README.md",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/build.py",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/01-overview.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/02-target-comparisons.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/03-sample-sizes.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/04-length-controls.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/05-gender-edits.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/06-anonymous-sensitivity.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/07-ovid-works.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/08-robustness.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/data/averages.npz",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/01-overview.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/01-overview.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/02-target-comparisons.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/02-target-comparisons.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/03-sample-sizes.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/03-sample-sizes.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/04-length-controls.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/04-length-controls.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/05-gender-edits.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/05-gender-edits.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/06-anonymous-sensitivity.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/06-anonymous-sensitivity.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/07-ovid-works.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/07-ovid-works.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/08-robustness.png",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/figures/08-robustness.svg",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/manifest.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/report.html",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary 2/validation.json",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/sulpicia-averaging-summary.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/sulpicia-group-averages/__pycache__/analyze.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/tibullus-authorship/__pycache__/embed.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/tibullus-authorship/block_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/tibullus-authorship/poem_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/tibullus-authorship-results.zip",
+      "reason": "Not research code, result, or selected data"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/__pycache__/benchmark.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/__pycache__/style.cpython-311.pyc",
+      "reason": "Duplicate or Python cache"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/annotated_corpus.json",
+      "reason": "Large legacy intermediate; retain source code and summarized results"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/block_embeddings.npz",
+      "reason": "Regenerable experiment embedding cache"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/blocks.json",
+      "reason": "Large legacy intermediate; retain source code and summarized results"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/corpus.json",
+      "reason": "Large legacy intermediate; retain source code and summarized results"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison/heldout_predictions.json",
+      "reason": "Large legacy intermediate; retain source code and summarized results"
+    },
+    {
+      "path": "outputs/tibullus-external-comparison-results.zip",
+      "reason": "Not research code, result, or selected data"
+    }
+  ],
+  "path_sanitized_files": [
+    "outputs/anonymous-elegy-comparison/documents.jsonl",
+    "outputs/latinbert-frozen-head/test_results.json"
+  ],
+  "notes": [
+    "Original experiment manifests retain original input hashes; publication path sanitization can change the bytes of metadata files.",
+    "Historical source files retain their own licenses and attributions.",
+    "Training weights, virtual environments, user input PDF, downloaded modern papers and large legacy intermediates are omitted."
+  ],
+  "publication_validation": "Rebuilt all eight averaging graphs locally from the published cached inputs; verified against original cosine matrices."
+}

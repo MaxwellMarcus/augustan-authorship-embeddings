@@ -1,0 +1,282 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anonymous elegiac collections and Sulpicia</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:1180px;margin:45px auto;padding:0 25px;color:#192838;background:#f9fafc}h1{font-size:34px}h2{margin-top:2em}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:9px;border-bottom:1px solid #d4dce5;text-align:right}td:first-child,th:first-child{text-align:left}img{width:100%;background:white;border:1px solid #dce4ec}pre{white-space:pre-wrap}details{padding:10px;border-bottom:1px solid #ddd}.note{background:#e8eef7;padding:18px;border-radius:8px}a{color:#2855ac}</style><h1>Anonymous elegiac collections and Sulpicia</h1><p>19 November 2026 · Frozen LatinBERT · Additive comparison corpus</p><div class="note"><b>Read these as collection similarities, not authorship probabilities.</b> The collections can contain multiple authors. Averaging reduces some sampling variation but does not eliminate topic, genre, or textual-editing effects.</div><h2>Collection averages</h2><table><thead><tr><th>Collection</th><th>Poems / units</th><th>Couplets</th><th>Sulpicia</th><th>Gender-swapped</th><th>Garland</th><th>Sulpicia, equal poem</th></tr></thead><tbody><tr><td>Catalepton</td><td>9</td><td>62</td><td>0.977320</td><td>0.977123</td><td>0.981559</td><td>0.979505</td></tr><tr><td>Inscriptions</td><td>6</td><td>6</td><td>0.966479</td><td>0.966482</td><td>0.964772</td><td>0.965173</td></tr><tr><td>Priapea</td><td>34</td><td>96</td><td>0.980796</td><td>0.980113</td><td>0.986429</td><td>0.976766</td></tr><tr><td>Garland</td><td>5</td><td>57</td><td>0.979286</td><td>0.977118</td><td>1.000000</td><td>0.978355</td></tr><tr><td>Tibullus</td><td>16</td><td>615</td><td>0.978454</td><td>0.977120</td><td>0.994444</td><td>0.976901</td></tr><tr><td>Propertius</td><td>92</td><td>1966</td><td>0.981621</td><td>0.980126</td><td>0.992047</td><td>0.981696</td></tr><tr><td>Ovid</td><td>69</td><td>4195</td><td>0.982324</td><td>0.980754</td><td>0.991937</td><td>0.981634</td></tr></tbody></table><p><b>Interpretation:</b> With equal couplet weights, Priapea is closer to Sulpicia (0.9808) than Catalepton is (0.9773). Equal poem weights reverse that order: Catalepton 0.9795, Priapea 0.9768. Neither collection is closer to Sulpicia than Propertius or Ovid under either weighting. Both full collections are closer to each of the three known elegists than to Sulpicia. These are descriptive comparisons, not evidence assigning an author.</p><p>The short Catalepton subset is a useful natural size comparison: six poems and 38 lines, versus Sulpicia’s six poems and 40 lines. Its similarity to Sulpicia is 0.9769 with equal couplet weights and 0.9771 with equal poem weights. Similar collection size does not create an unusually close match here, although differences of topic, style and possible authorship remain.</p><img src="sulpicia_comparison.png" alt="Cosine similarity to original and gender-swapped Sulpicia under two weighting rules"><h2>Length and editorial sensitivity</h2><table><thead><tr><th>Collection</th><th>Poems / units</th><th>Couplets</th><th>Sulpicia</th><th>Gender-swapped</th><th>Garland</th><th>Sulpicia, equal poem</th></tr></thead><tbody><tr><td>Catalepton (4–10 lines)</td><td>6</td><td>19</td><td>0.976915</td><td>0.978101</td><td>0.970934</td><td>0.977096</td></tr><tr><td>Priapea (4–10 lines)</td><td>23</td><td>61</td><td>0.979086</td><td>0.978186</td><td>0.985610</td><td>0.976452</td></tr><tr><td>Inscriptions (less edited)</td><td>3</td><td>3</td><td>0.940635</td><td>0.940849</td><td>0.946415</td><td>0.938489</td></tr><tr><td>Catalepton (without epilogue)</td><td>8</td><td>60</td><td>0.977448</td><td>0.977286</td><td>0.981521</td><td>0.980032</td></tr><tr><td>Priapea (without III)</td><td>33</td><td>91</td><td>0.980370</td><td>0.979686</td><td>0.986218</td><td>0.976375</td></tr></tbody></table><p>The short subsets include all eligible poems of 4–10 lines, selected before embeddings. They are not exact matches to Sulpicia’s six-poem profile. Catalepton short includes the four-line epilogue (source 14a = modern 15). The less-edited inscription subset omits 1904, 4091 and 10241; it is only three couplets. Two of those come from the same house.</p><img src="heatmap.png" alt="Pairwise cosine heatmap of collection centroids"><h2>What was added</h2><ul><li><b>Catalepton:</b> nine elegiac poems, using the existing Perseus/Ellis source. One corrupt couplet (IX.29–30) is excluded; 62 usable couplets remain. The six iambic poems and extra epitaph 13a are outside this comparison.</li><li><b>Corpus Priapeorum:</b> 34 elegiac poems from the 80-poem collection, distinct from the three Appendix Vergiliana Priapea. The metrical index in Gau/Hayes/Nimis mistakenly includes XV: its own heading correctly calls it hendecasyllabic. XV is excluded.</li><li><b>Inscriptions:</b> six independent wall-couplet units from five CIL entries, a purposive pilot rather than an exhaustive corpus. Adopted published readings are documented below. Repeated versions and recognizable canonical quotations are not multiplied.</li></ul><h2>Dating and method</h2><p>Catalepton’s composition and compilation dates are uncertain; a first-century CE collection is proposed in scholarship. The Priapea source labels the collection approximately 90 CE. Pompeian inscriptions predate the destruction in 79 CE, which does not establish Augustan composition. These are nearby-period comparisons, not secure contemporary controls.</p><p>Frozen LatinBERT, equal-word pooling of each two-line pair, unit couplets, normalized group means. Secondary: normalize each poem mean then average poems equally. No new training or fitted projection.</p><p>Original Sulpicia, Garland and known elegists reuse the earlier verified embedding cache. Gender-swapped Sulpicia uses the existing full speaker/lover/rival reversal. Known authors retain all usable elegy from the existing corpus. No fitting was performed. Cache provenance, document membership, individual poem similarities and leave-one-poem-out values are supplied in JSON.</p><ul><li>Collection centroids are not author labels; unknown numbers of authors.</li><li>Averaging does not remove topic. Genre, editorial practice, dates and sample size remain confounded.</li><li>Short subsets restrict poem length but do not exactly match the six-poem Sulpicia profile.</li><li>Raw cosines are compressed near one and are not probabilities or significance tests.</li><li>Inscriptions are a six-couplet purposive pilot, much smaller than Sulpicia; two share a house.</li><li>Frozen model may have encountered these works in pretraining; no claim of held-out generalization.</li></ul><h2>Data and reproducibility</h2><p><a href="documents.jsonl">Documents</a> · <a href="line_pairs.jsonl">Couplets</a> · <a href="results.json">Results and individual poems</a> · <a href="selection.json">Selection and exclusions</a> · <a href="manifest.json">Provenance</a> · <a href="validation.json">Validation</a> · <a href="build_and_compare.py">Analysis script</a></p><h2>Texts and editorial decisions</h2><details><summary>Catalepton · 1</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>DELIA saepe tibi uenit. sed, Tucca, uidere
+non licet: occulitur limine clausa uiri.
+Delia saepe tibi, non uenit adhuc mihi: namque
+si occulitur, longe est tangere quod nequeas.
+uenerit: audiui. sed iam mihi nuntius iste
+quid prodest? illi dicite, quoi rediit.</pre></details><details><summary>Catalepton · 3</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Aspice, quem ualido subnixum gloria regno
+altius et caeli sedibus extulerat:
+terrarum hic bello magnum concusserat orbem,
+hic reges Asiae fregerat, hic populos;
+hic graue seruitium tibi, iam tibi, Roma, ferebat
+(cetera namque uiri cuspide conciderant):
+cum subito in medio rerum certamine praeceps
+corruit, ex patria pulsus in exilium.
+tale deae numen; tali mortalia nutu
+fallax momento temporis hora terit.</pre></details><details><summary>Catalepton · 4</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Quocumque ire ferunt uariae nos tempora uitae,
+tangere quas terras quosque uidere homines,
+dispeream, si te fuerit mihi carior alter.
+alter enim quis te dulcior esse potest,
+cui iuueni ante alios diui diuumque sorores
+cuncta, neque indigno, Musa, dedere bona,
+cuncta, quibus gaudet Phoebi chorus ipseque Phoebus?
+doctior o quis te, Musa, fuisse potest?
+o quis te in terris loquitur iucundior uno?
+Clio nam certe candida non loquitur.
+quare illud satis est, si te permittis amari;
+nam contra ut sit amor mutuus, unde mihi?</pre></details><details><summary>Catalepton · 7</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Scilicet hoc sine fraude, Vari dulcissime, dicam:
+dispeream, nisi me perdidit iste putus.
+sin autem praecepta uetant me dicere, sane
+non dicam, sed me perdidit iste puer.</pre></details><details><summary>Catalepton · 8</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Villula, quae Sironis eras, et pauper agelle,
+uerum illi domino tu quoque diuitiae,
+me tibi et hos una mecum, quos semper amaui,
+si quid de patria tristius audiero,
+commendo, in primisque patrem. tu nunc eris illi,
+Mantua quod fuerat quodque Cremona prius.</pre></details><details><summary>Catalepton · 9</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Pauca mihi, niueo sed non incognita Phoebo,
+pauca mihi doctae dicite Pegasides.
+uictor adest, magni magnum decus ecce triumphi,
+uictor, qua terrae quaque patent maria,
+horrida barbaricae portans insignia pugnae,
+magnus ut Oenides utque superbus Eryx;
+nec minus idcirco uestros expromere cantus
+maximus et sanctos dignus inire choros.
+hoc itaque insuetis iactor magis, optime, curis,
+quid de te possim scribere quidue tibi.
+namque (fatebor enim) quae maxima deterrendi
+debuit, hortandi maxima causa fuit.
+pauca tua in nostras uenerunt carmina chartas,
+carmina cum lingua, tum sale Cecropio,
+carmina, quae Phrygium, saeclis accepta futuris,
+carmina, quae Pylium uincere digna senem.
+molliter hic uiridi patulae sub tegmine quercus
+Moeris pastores et Meliboeus erant,
+dulcia iactantes alterno carmina uersu,
+qualia Trinacriae doctus amat iuuenis.
+certatim ornabant omnes heroida diui,
+certatim diuae munere quoque suo.
+felicem ante alias o te scriptore puellam!
+altera non fama dixerit esse prior:
+non illa, Hesperidum ni munere capta fuisset,
+quae uolucrem cursu uicerat Hippomenen;
+candida cycneo non edita Tyndaris ouo,
+non supero fulgens Cassiopea polo,
+non defensa diu †multum certamine equorum
+optabant †grauidae quod sibi quaeque manus†,
+saepe animam generi pro qua pater impius hausit,
+saepe rubrae similis sanguine fluxit humus;
+regia non Semele, non Inachis Acrisione,
+immiti expertae fulmine et imbre Iouem;
+non cuius raptu pulsi liquere penatis
+Tarquinii patrios, filius atque pater,
+illo quo primum dominatus Roma superbos
+mutauit placidis tempore consulibus.
+multa neque immeritis donauit praemia alumnis,
+praemia Messallis maxima Publicolis.
+nam quid ego immensi memorem studia ista laboris?
+horrida quid durae tempora militiae?
+castra foro toties, urbi praeponere castra,
+tam procul haec gnato, tam procul haec patria?
+immoderata pati iam sidera, iamque calores?
+sternere uel dura posse super silice?
+saepe trucem aduerso perlabi sidere pontum?
+saepe mare audendo uincere, saepe hiemem?
+saepe etiam densos immittere corpus in hostis,
+communem belli nec meminisse deum?
+nunc celeres Afros, periurae milia gentis,
+aurea nunc rapidi flumina adire Tagi?
+nunc aliam ex alia bellando quaerere gentem,
+uincere et Oceani finibus ulterius?
+non nostrum est tantas, non, inquam, attingere laudes
+quin ausim hoc etiam dicere, uix hominum est.
+ipsa haec, ipsa ferent rerum monumenta per orbem,
+ipsa sibi egregium facta decus parient.
+nos ea, quae tecum finxerunt carmina diui,
+Cynthius et Musae, Bacchus et Aglaie,
+si laude aspirare humilis et adire Cyrenas,
+si patrio Graios carmine adire sales
+possumus, optatis plus iam procedimus ipsis.
+hoc satis est; pingui nil mihi cum populo.</pre></details><details><summary>Catalepton · 11</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Quis deus, Octaui, te nobis abstulit? an quae
+dicunt, a, nimio pocula dura mero?
+uobiscum, si est culpa, bibi. sua quemque sequuntur
+fata: quid immeriti crimen habent cyathi?
+scripta quidem tua nos multum mirabimur et te
+raptum et Romanam flebimus historiam,
+sed tu nullus eris. peruersi dicite manes,
+hunc superesse patri quae fuit inuidia?</pre></details><details><summary>Catalepton · 14</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Si mihi susceptum fuerit decurrere munus,
+o Paphon, o sedes quae colis Idalias,
+Troius Aeneas Romana per oppida digno
+iam tandem ut tecum carmine uectus eat:
+non ego ture modo aut picta tua templa tabella
+ornabo et puris serta feram manibus;
+corniger hos aries humilis, sed maxima, taurus,
+uictima sacratos sparget honore focos,
+marmoreusque tibi caput, ignicolorius alas,
+in morem picta stabit Amor pharetra.
+adsis, o Cytherea: tuus te Caesar Olympo
+et Surrentini litoris ara uocat.</pre></details><details><summary>Catalepton · 14a</summary><p>Existing Perseus/Ellis text. Source 14a is modern 15. Exclude corrupt couplet IX.29-30.</p><p><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Source</a></p><pre>Vate Syracosio qui dulcior, Hesiodoque
+maior, Homereo non minor ore fuit,
+illius haec quoque sunt diuini elementa poetae
+et rudis in uario carmine Calliope.</pre></details><details><summary>Corpus Priapeorum · 1</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Carminis incompti lusus lecture procaces,
+conveniens Latio pone supercilium.
+non soror hoc habitat Phoebi, non Vesta sacello,
+nec quae de patrio vertice nata dea est,
+sed ruber hortorum custos, membrosior aequo,
+qui tectum nullis vestibus inguen habet.
+aut igitur tunicam parti praetende tegendae,
+aut quibus hanc oculis adspicis, ista lege.</pre></details><details><summary>Corpus Priapeorum · 3</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Obscure poteram tibi dicere: «da mihi, quod tu
+des licet assidue, nil tamen inde perit.
+da mihi, quod cupies frustra dare forsitan olim,
+cum tenet obsessas invida barba genas,
+quodque Iovi dederat qui raptus ab alite sacra
+miscet amatori pocula grata suo,
+quod virgo prima cupido dat nocte marito,
+dum timet alterius vulnus inepta loci.»
+simplicius multo est «da pedicare» Latine
+dicere. quid faciam? crassa Minerva mea est.</pre></details><details><summary>Corpus Priapeorum · 5</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Quam puero legem fertur dixisse Priapus,
+versibus his infra scripta duobus erit:
+«quod meus hortus habet, sumas impune licebit,
+si dederis nobis, quod tuos hortus habet.»</pre></details><details><summary>Corpus Priapeorum · 7</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Cum loquor, una mihi peccatur littera: nam Te
+Pe-dico semper blaesaque lingua mihi est.</pre></details><details><summary>Corpus Priapeorum · 9</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Cur obscena mihi pars sit sine veste, requiris?
+quaere, tegat nullus cur sua tela deus.
+fulmen habens mundi dominus tenet illud aperte;
+nec datur aequoreo fuscina tecta deo.
+nec Mavors illum, per quem valet, occulit ensem,
+nec latet intrepidae Palladis hasta sinu.
+num pudet auratas Phoebum portare sagittas?
+clamne solet pharetram ferre Diana suam?
+num tegit Alcides nodosae robora clavae?
+sub tunica virgam num deus ales habet?
+quis Bacchum gracili vestem praetendere thyrso,
+quis te celata cum face vidit, Amor?
+nec mihi sit crimen, quod mentula semper aperta est:
+hoc mihi si telum desit, inermis ero.</pre></details><details><summary>Corpus Priapeorum · 11</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Ne prendare cave. prenso nec fuste nocebo,
+saeva nec incurva vulnera falce dabo:
+traiectus conto sic extendere pedali,
+ut culum rugam non habuisse putes.</pre></details><details><summary>Corpus Priapeorum · 13</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Percidere puer, moneo: futuere puella:
+barbatum furem tertia poena manet.</pre></details><details><summary>Corpus Priapeorum · 16</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Qualibus Hippomenes rapuit Schoeneida pomis,
+qualibus Hesperidum nobilis hortus erat,
+qualia credibile est spatiantem rure paterno
+Nausicaam pleno saepe tulisse sinu,
+quale fuit malum, quod littera pinxit Aconti,
+qua lecta est cupido pacta puella viro:
+qualiacunque pius dominus florentis agelli
+imposuit mensae, nude Priape, tuae.</pre></details><details><summary>Corpus Priapeorum · 18</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Commoditas haec est in nostro maxima pene,
+laxa quod esse mihi femina nulla potest.</pre></details><details><summary>Corpus Priapeorum · 20</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Fulmina sub Iove sunt; Neptuni fuscina telum,
+ense potens Mars est, hasta, Minerva, tua est,
+sutilibus Liber committit proelia thyrsis,
+fertur Apollinea missa sagitta manu,
+Herculis armata est invicti dextera clava:
+at me terribilem mentula tenta facit.</pre></details><details><summary>Corpus Priapeorum · 21</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Copia me perdit: tu suffragare rogatus,
+indicio nec nos prode, Priape, tuo,
+quaeque tibi posui tamquam vernacula poma,
+de Sacra nulli dixeris esse via.</pre></details><details><summary>Corpus Priapeorum · 22</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Femina si furtum faciet mihi virve puerve,
+haec cunnum, caput hic praebeat, ille nates.</pre></details><details><summary>Corpus Priapeorum · 24</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Hic me custodem fecundi vilicus horti
+mandati curam iussit habere loci.
+fur habeas poenam, licet indignere «feram»que
+«propter holus» dicas «hoc ego?» «propter holus».</pre></details><details><summary>Corpus Priapeorum · 27</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Deliciae populi, magno notissima circo
+Quintia, vibratas docta movere nates,
+cymbala cum crotalis, pruriginis arma, Priapo
+ponit et adducta tympana pulsa manu:
+pro quibus, ut semper placeat spectantibus, orat,
+tentaque ad exemplum sit sua turba dei.</pre></details><details><summary>Corpus Priapeorum · 30</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>«Falce minax et parte tua maiore, Priape,
+ad fontem, quaeso, dic mihi qua sit iter.»
+vade per has vites, quarum si carpseris uvam,
+cur aliter sumas, hospes, habebis aquam.</pre></details><details><summary>Corpus Priapeorum · 33</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Naidas antiqui Dryadasque habuere Priapi,
+et quo tenta dei vena subiret, erat.
+nunc adeo nihil est, adeo mea plena libido est,
+ut Nymphas omnis interiisse putem.
+turpe quidem factu, sed ne tentigine rumpar,
+falce mihi posita fiet amica manus.</pre></details><details><summary>Corpus Priapeorum · 38</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Simpliciter tibi me, quodcunque est, dicere oportet,
+natura est quoniam semper aperta mihi:
+pedicare volo, tu vis decerpere poma;
+quod peto, si dederis, quod petis, accipies.</pre></details><details><summary>Corpus Priapeorum · 40</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Nota Suburanas inter Telethusa puellas,
+quae, puto, de quaestu libera facta suo est,
+cingit inaurata penem tibi, sancte, corona:
+hoc pathicae summi numinis instar habent.</pre></details><details><summary>Corpus Priapeorum · 42</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Laetus Aristagoras natis bene vilicus uvis
+de cera facta dat tibi poma, deus.
+at tu sacrati contentus imagine pomi
+fac veros fructus ille, Priape, ferat.</pre></details><details><summary>Corpus Priapeorum · 43</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Velle quid hanc dicas, quamvis sim ligneus, hastam,
+oscula dat medio si qua puella mihi?
+augure non opus est: «in me» mihi credite, dixit
+«utetur veris viribus hasta rudis.»</pre></details><details><summary>Corpus Priapeorum · 49</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Tu, quicunque vides circa tectoria nostra
+non nimium casti carmina plena ioci,
+versibus obscenis offendi desine: non est
+mentula subducti nostra supercilii.</pre></details><details><summary>Corpus Priapeorum · 53</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Contentus modico Bacchus solet esse racemo,
+cum capiant alti vix cita musta lacus,
+magnaque fecundis cum messibus area desit,
+in Cereris crines una corona datur.
+tu quoque, dive minor, maiorum exempla secutus,
+quamvis pauca damus, consule poma boni.</pre></details><details><summary>Corpus Priapeorum · 54</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>CD si scribas temonemque insuper addas,
+qui medium vult te scindere, pictus erit.</pre></details><details><summary>Corpus Priapeorum · 55</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Credere quis possit? falcem quoque - turpe fateri -
+de digitis fures subripuere meis.
+nec movet amissi tam me iactura pudorque
+quam praebent iustos altera tela metus:
+quae si perdidero, patria mutabor, et olim
+ille tuos civis, Lampsace, Gallus ero.</pre></details><details><summary>Corpus Priapeorum · 60</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Si quot habes versus, tot haberes poma, Priape,
+esses antiquo ditior Alcinoo.</pre></details><details><summary>Corpus Priapeorum · 62</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Securi dormite, canes: custodiet hortum,
+cum sibi dilecta Sirius Erigone.</pre></details><details><summary>Corpus Priapeorum · 65</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Hic tibi, qui rostro crescentia lilia morsit,
+caeditur e tepida victima porcus hara:
+ne tamen exanimum facias pecus omne, Priape,
+horti sit, facias, ianua clausa tui.</pre></details><details><summary>Corpus Priapeorum · 67</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Penelopes primam Didonis prima sequatur
+et primam Cadmi syllaba prima Remi,
+quodque fit ex illis, tu mi deprensus in horto,
+fur, dabis: hac poena culpa luenda tua est.</pre></details><details><summary>Corpus Priapeorum · 68</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Rusticus indocte si quid dixisse videbor,
+da veniam: libros non lego, poma lego.
+sed rudis hic dominum totiens audire legentem
+cogor Homereas edidicique notas.
+ille vocat, quod nos psolen, ψολόεντα κεραυνόν,
+et quod nos culum, κουλεόν ille vocat.
+μερδαλέον certe nisi res non munda vocatur,
+et pediconum mentula merdalea est.
+quod nisi Taenario placuisset Troica cunno
+mentula, quod caneret, non habuisset opus.
+mentula Tantalidae bene si non nota fuisset,
+nil, senior Chryses quod quereretur, erat.
+haec eadem socium tenera spoliavit amica,
+quaeque erat Aeacidae, maluit esse suam.
+ille Pelethroniam cecinit miserabile carmen
+ad citharam, cithara tensior ipse sua.
+nobilis hinc nata nempe incipit Ilias ira
+principiumque sacri carminis illa fuit.
+altera materia est error fallentis Ulixei;
+si verum quaeras, hunc quoque movit amor.
+hic legitur radix, de qua flos aureus exit,
+quam cum μῶλυ vocat, mentula μῶλυ fuit.
+hic legimus Circen Atlantiademque Calypson
+grandia Dulichii vasa petisse viri.
+huius et Alcinoi mirata est filia membrum
+frondenti ramo vix potuisse tegi.
+ad vetulam tamen ille suam properabat, et omnis
+mens erat in cunno, Penelopea, tuo:
+quae sic casta manes, ut iam convivia visas
+utque fututorum sit tua plena domus.
+e quibus ut scires quicunque valentior esset,
+haec es ad arrectos verba locuta procos:
+«nemo meo melius nervum tendebat Ulixe,
+sive illi laterum sive erat artis opus.
+qui quoniam periit, vos nunc intendite, qualem
+esse virum sciero, vir sit ut ille meus.»
+hac ego, Penelope, potui tibi lege placere,
+illo sed nondum tempore factus eram.</pre></details><details><summary>Corpus Priapeorum · 71</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Si commissa meae carpes pomaria curae,
+dulcia qui doleam perdere, doctus eris.</pre></details><details><summary>Corpus Priapeorum · 72</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Tutelam pomari, diligens Priape, facito:
+rubricato furibus minare mutinio.
+Quod moneas non est, quia si furaberis ipse
+grandia mala, tibi bracchia macra dabo.</pre></details><details><summary>Corpus Priapeorum · 73</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Obliquis quid me, pathicae, spectatis ocellis?
+non stat in inguinibus mentula tenta meis.
+quae tamen exanimis nunc est et inutile lignum,
+utilis haec, aram si dederitis, erit.</pre></details><details><summary>Corpus Priapeorum · 74</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>Per medios ibit pueros mediasque puellas
+mentula, barbatis non nisi summa petet.</pre></details><details><summary>Corpus Priapeorum · 80</summary><p>Kytzler text via Augustana. Poem III has a tentative Ovid attribution in source; no author assigned. VII Pe-dico joined as pedico for tokenization.</p><p><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Source</a></p><pre>At non longa bene est, at non bene mentula crassa
+et quam si tractes, crescere posse putes?
+me miserum, cupidas fallit mensura puellas:
+non habet haec aliud mentula maius eo.
+utilior Tydeus qui, si quid credis Homero,
+ingenio pugnax, corpore parvus erat.
+sed potuit damno nobis novitasque pudorque
+esse, repellendus saepius iste mihi.
+dum vivis, sperare licet: tu, rustice custos,
+huc ades et nervis, tente Priape, fave.</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 1904</summary><p>Graverini, Ovidian Graffiti, p. 10: adopted literary reading. MAPPOLA 1739 has Admiror o pariens and ruinis; repeated witnesses 2461/2487 not added.</p><p><a href="https://www.openstarts.units.it/server/api/core/bitstreams/db8b4278-986b-4f81-93a4-1d3afb6bae39/content">Source</a></p><pre>Admiror, paries, te non cecidisse ruina
+qui tot scriptorum taedia sustineas</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 4091</summary><p>Interpretative quisquis adopted for inscribed quis, explicitly marked as an editorial correction in MAPPOLA. Duplicate variants not added.</p><p><a href="https://db.mappola.eu/r/Inscriptions/show/1904">Source</a></p><pre>Quisquis amat valeat, pereat qui nescit amare
+bis tanto pereat quisquis amare vetat</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 4957</summary><p>MQDQ/CLE 932 reading dices retained (other editions dicis). Search-index text available; live MQDQ was a service notice.</p><p><a href="https://www.mqdq.it/ce/testo/ordinata/pf2280786">Source</a></p><pre>Miximus in lecto. Fateor, peccauimus, hospes
+si dices quare nulla matella fuit</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 7698b</summary><p>CLE 2054 lines 3-4, one complete wall couplet. Separate unit from the linens couplet, not an independent author claim. Damaged first wall couplet omitted.</p><p><a href="https://open.unive.it/mqdq/ce/testo/ordinata/pf2322771">Source</a></p><pre>Lasciuos uultus et blandos aufer ocellos
+coniuge ab alterius, sit tibi in ore pudor</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 7698c</summary><p>CLE 2054 lines 5-6, one complete wall couplet. Two units share the same House of the Moralist context.</p><p><a href="https://open.unive.it/mqdq/ce/testo/ordinata/pf2322771">Source</a></p><pre>Abluat unda pedes, puer et detergeat udos
+mappa torum uelet, lintea nostra caue</pre></details><details><summary>Pompeian elegiac inscriptions · CIL IV 10241</summary><p>MQDQ adopted reading (h)ora expanded, prose salutation omitted. Graverini discusses metrical irregularity and fragmentary superior variant 1698, excluded. MAPPOLA gives missa instead of pressa; do not conflate witnesses/readings.</p><p><a href="https://open.unive.it/mqdq/ce/testo/ordinata/pf2364226">Source</a></p><pre>Vellem essem gemma hora non amplius una
+ut tibi signanti oscula pressa darem</pre></details><h2>Sources</h2><ul><li><a href="https://www.jstor.org/stable/j.ctv1mcpmgv.9">Catalepton metrical inventory: Franklinos</a></li><li><a href="https://www.tha.de/~harsch/Chronologia/Lspost01/Priapea/pri_corp.html">Priapea Latin text: Bibliotheca Augustana / Kytzler</a></li><li><a href="https://www.faenumpublishing.com/uploads/2/3/9/8/23987979/priapea_-_songs_for_a_phallic_god%E2%80%8B.pdf">Priapea metrical reference: Gau, Hayes and Nimis</a></li><li><a href="https://academic.oup.com/book/40538/chapter-abstract/347864227">Catalepton date discussion: Farrell</a></li><li><a href="https://www.openstarts.units.it/server/api/core/bitstreams/db8b4278-986b-4f81-93a4-1d3afb6bae39/content">Graverini: Ovidian Graffiti</a></li></ul></html>

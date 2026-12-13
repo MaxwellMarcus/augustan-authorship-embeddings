@@ -1,0 +1,90 @@
+[
+  {
+    "id": "Synthetic:1",
+    "topic": "A gust scattering leaves",
+    "lines": [
+      "Frondibus excussis nunc sibilat aura per arva.",
+      "Frons cadit et vento fertur in alta loca.",
+      "Pulveris in medio stat quercus frondibus orba.",
+      "Nuda sub astris stat, nec timet illa Notum.",
+      "Saepe levis ventus volvit per prata favillas.",
+      "Sic cinis ipse volat, pulvere mixtus abit.",
+      "Frons fugit a terra levibus iam vecta per arva",
+      "Ventis; fit navis, nec mare nosse potest.",
+      "Mox cadit in fossam, tacito sub sole quiescit.",
+      "Non manet in ventis parvula forma diu."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  },
+  {
+    "id": "Synthetic:2",
+    "topic": "An old bridge",
+    "lines": [
+      "Saxea moles stat super amnem frigida nocte.",
+      "Pons vetus et lapides pondera multa ferunt.",
+      "Fluminis impetus est gravis; arcus pondera tollunt.",
+      "Saxa sub arcu stant, nec fugit inde lapis.",
+      "Non tamen annorum vestigia candidus arcus",
+      "Celat: iam fessus vulnera multa gerit.",
+      "Rusticus hunc pontem plaustro transire parabat.",
+      "Nec timet adventum, saxa quieta manent."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  },
+  {
+    "id": "Synthetic:3",
+    "topic": "A stone wall",
+    "lines": [
+      "Hic lapis ordine nunc stat firmus margine campi.",
+      "Non cadit et pluvias sustinet ille graves.",
+      "Tempore consumptus stat murus; frigida saxa",
+      "Muscus iam tegit haec, nec movet illa gelu."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  },
+  {
+    "id": "Synthetic:4",
+    "topic": "A cat watching mice",
+    "lines": [
+      "Parvula feles stat nunc prono corpore iuxta.",
+      "Mus fugit in latebras; parva foramina sunt.",
+      "Saepe levis feles captat per tecta fugaces",
+      "Mures; nec cessat, dum tacet alta domus.",
+      "Cauda levis motu nunc pulsat frigida saxa.",
+      "Mus tamen in tenebris tutus ab ore latet."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  },
+  {
+    "id": "Synthetic:5",
+    "topic": "A child skipping stones",
+    "lines": [
+      "Parvulus innocuus nunc mittit in aequora saxum.",
+      "Saxum ter salit et conditur inde freto.",
+      "Circulus in medio fit latus gurgite longo.",
+      "Unda levis pulsat litora nota mihi.",
+      "Ille manu saxum rursus de litore tollit.",
+      "Et numerat saltus, dum movet unda latus."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  },
+  {
+    "id": "Synthetic:6",
+    "topic": "A jar of honey",
+    "lines": [
+      "Dulcia dona gerit vas parvum, mella sub umbra.",
+      "Parva sed in fundo copia mellis erat.",
+      "Aureus in tenebris nitet umor; parvula gutta",
+      "Labitur et mensam flumine lenta rigat.",
+      "Musca levis venit et dulcem petit ore liquorem.",
+      "Nec tamen in suco libera penna manet."
+    ],
+    "synthetic": true,
+    "meter": "Intended elegiac couplets; approximate, not guaranteed classical verse"
+  }
+]

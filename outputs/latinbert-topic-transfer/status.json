@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "completed_training_runs": 18,
+  "expected_training_runs": 18,
+  "evaluation_complete": true,
+  "artifact_checks_complete": true,
+  "completed_at": "2026-11-19T01:50:03.733999+00:00"
+}

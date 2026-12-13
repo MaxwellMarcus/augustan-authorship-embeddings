@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "embedding IDs and shape",
+    "finite embeddings",
+    "independently recomputed primary cosine",
+    "poems and inputs unchanged since before encoding",
+    "matched line-count profile",
+    "equal-couplet regrouping invariant",
+    "no exact line matches in archived comparison corpus",
+    "figure visually inspected"
+  ]
+}

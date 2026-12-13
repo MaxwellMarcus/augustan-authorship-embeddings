@@ -1,0 +1,156 @@
+{
+  "source_sha256": "c62e3c263244af9ee89340e807ff418ee1371432aa20bdac6287f9fe62f210f2",
+  "removed": [
+    {
+      "page": 1,
+      "text": "LIBER TERTIVS LYGDAMI ALIORVMQUE ELEGIAE"
+    },
+    {
+      "page": 1,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 1,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 1/15"
+    },
+    {
+      "page": 2,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 2,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 2/15"
+    },
+    {
+      "page": 3,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 3,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 3/15"
+    },
+    {
+      "page": 4,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 4,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 4/15"
+    },
+    {
+      "page": 5,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 5,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 5/15"
+    },
+    {
+      "page": 6,
+      "text": "Panegyricus Messallae"
+    },
+    {
+      "page": 6,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 6,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 6/15"
+    },
+    {
+      "page": 7,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 7,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 7/15"
+    },
+    {
+      "page": 8,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 8,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 8/15"
+    },
+    {
+      "page": 9,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 9,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 9/15"
+    },
+    {
+      "page": 10,
+      "text": "De Sulpici Incerti Auctoris Elegiae"
+    },
+    {
+      "page": 10,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 10,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 10/15"
+    },
+    {
+      "page": 11,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 11,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 11/15"
+    },
+    {
+      "page": 12,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 12,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 12/15"
+    },
+    {
+      "page": 13,
+      "text": "Sulpiciae Elegidia"
+    },
+    {
+      "page": 13,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 13,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 13/15"
+    },
+    {
+      "page": 14,
+      "text": "Incerti Auctoris"
+    },
+    {
+      "page": 14,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 14,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 14/15"
+    },
+    {
+      "page": 15,
+      "text": "TibullusThe Latin LibraryThe Classics Page"
+    },
+    {
+      "page": 15,
+      "text": "11/17/26, 10:14 AM Tibullus Book III"
+    },
+    {
+      "page": 15,
+      "text": "https://www.thelatinlibrary.com/tibullus3.html 15/15"
+    }
+  ],
+  "notes": [
+    "Unicode NFKC expands PDF ligatures. No conjectural corrections.",
+    "VII retains the verse labeled 112b; 212 verses total.",
+    "X preserves the PDF transposition: printed 21\u201322 precede printed 17\u201320.",
+    "Source readings such as mauultl, conigium, cacruleo, Iononemque are retained.",
+    "Embeddings lowercase, normalize v/u and j/i, and omit punctuation. Verse text remains unchanged."
+  ]
+}

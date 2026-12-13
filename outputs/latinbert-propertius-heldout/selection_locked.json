@@ -1,0 +1,10 @@
+{
+  "best_step": 600,
+  "validation_auc": 0.6342696217222732,
+  "baseline_validation_auc": 0.5177737762728294,
+  "stop_reason": "step_limit",
+  "training_seconds": 43.57087016105652,
+  "unique_training_pairs_seen": 4875,
+  "peak_observed_mps_driver_GB": 1.174700032,
+  "base_parameters_unchanged": true
+}

@@ -1,0 +1,61 @@
+{
+  "folds": [
+    "Propertius",
+    "Tibullus",
+    "Ovid"
+  ],
+  "seeds": [
+    20261120,
+    20261121,
+    20261122
+  ],
+  "samplers": [
+    "control",
+    "topic_controlled"
+  ],
+  "runs": 18,
+  "updates": 900,
+  "lr": 0.0001,
+  "warmup": 100,
+  "cosine_horizon": 2400,
+  "weight_decay": 0.05,
+  "rank": 16,
+  "alpha": 32,
+  "lora_dropout": 0.15,
+  "layers": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "targets": [
+    "query",
+    "value"
+  ],
+  "microbatch": 24,
+  "accumulation": 2,
+  "mask_probability": 0.25,
+  "loss": "Same supervised contrastive loss, temperature .1; all same-poem comparisons excluded",
+  "checkpoint_policy": "Exactly update 900 for every run, fixed before training; no author-test or development checkpoint selection",
+  "initialization": "Fresh untouched LatinBERT and identical adapter initialization within each paired seed",
+  "content_proxy": "Frozen LatinBERT contextual embeddings pooled over non-function words; no content encoder fine-tuning. May contain style as well as topic.",
+  "topic_sampling": "Alternate which author supplies four topic-diverse seed poems; greedy farthest-quartile poem choices, prefer different work when available. Match distinct opposing poems from their top four content-similar choices. Pick three length-preferred seed couplets and three content-matched opposing couplets. Same author/meter schedule and batch size as control.",
+  "mining_scope": "Training poems only within each fold; cache contains union of training IDs from the three folds but every sampler filters to its own train split",
+  "evaluation": "Fixed samples of eligible love elegy; held-out-author query AUC with cross-poem positives, meter and +/-2-word matching, equal candidate-poem and anchor-poem weights. Macro across 3 held-out authors; seeds reported individually.",
+  "length_evaluation": "Non-overlapping blocks of 1, 2, or 3 adjacent couplets in the same poem/document; normalized mean of individual embeddings; +/-2 words per couplet matching. For comparison across lengths also use only poems with >=3 eligible adjacent couplets.",
+  "primary_comparison": "Paired topic-controlled minus control at update 900; must show consistent author-level gains and outperform frozen base before recommending disputed attribution",
+  "interpretation": "Exploratory rotating-author comparison, not independent confirmation; Propertius previously inspected. Folds share training material and are not independent samples.",
+  "book_III_used": false,
+  "Grattius_used": false,
+  "model_utils_sha256": "f282f6aa0a510cb603121ecf37b1191321678e2c11ca5f1a1bbbe04efc0e240d",
+  "corpus_sha256": "2dd8d35fd71e6d3584504757545e4228aa4550f047a84755281f8fa489dcfe99",
+  "fold_sha256": {
+    "Propertius": "41d19ce6933bf7db8f09ea5384fc669efe2e6ca3e2216db4f734424c23bf9e47",
+    "Tibullus": "a021ad6bacd59c9fa37cdfa1afabee021e3e994fd80e476005ffe089eeaae8b5",
+    "Ovid": "50da48dca2b264610da7e5f1bc024aa80cbf1513b09a9eee45fe45852e05c1fa"
+  }
+}

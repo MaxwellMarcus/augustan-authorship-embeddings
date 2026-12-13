@@ -1,0 +1,27 @@
+{
+  "identity_initialization": true,
+  "both_linear_layers_receive_gradients_after_warm_start": true,
+  "cached_inputs_not_modified": true,
+  "sampler_labels_and_groups_match_metadata": true,
+  "fold_group_disjointness": true,
+  "fold_counts": {
+    "Propertius": {
+      "train": 13017,
+      "validation": 2700,
+      "known_author_test": 3284,
+      "unknown_author_test": 1966
+    },
+    "Tibullus": {
+      "train": 13936,
+      "validation": 2909,
+      "known_author_test": 3507,
+      "unknown_author_test": 615
+    },
+    "Ovid": {
+      "train": 8221,
+      "validation": 1266,
+      "known_author_test": 1351,
+      "unknown_author_test": 10129
+    }
+  }
+}

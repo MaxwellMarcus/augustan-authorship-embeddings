@@ -1,0 +1,531 @@
+{
+  "tool": "CLTK 1.5.0 with supplied selected lexical vowel lengths",
+  "accepted": 39,
+  "lines": [
+    {
+      "poem": 1,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Frondibus excussīs nunc sībilat aura per arva.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": "  -  U U  -  -  -   -    - U U   - U  U  -  U ",
+      "scanner_accented_output": "Frōndibus ēxcūssīs nūnc sībilat aura per ārva.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Frons cadit et ventō fertur in alta loca.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": "  -    U U  -   -  -  -  U  U  -  U  U U ",
+      "scanner_accented_output": "Frōns cadit ēt vēntō fērtur in ālta loca.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Pulveris in medio stat quercus frondibus orba.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -  U U  -   U U-   -    -  -    -  U U  -  U ",
+      "scanner_accented_output": "Pūlveris īn mediō stāt quērcūs frōndibus ōrba.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Nuda sub astris stat, nec timet illa Notum.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " - U  U  -   -    -    -   U U  -  U  U U  ",
+      "scanner_accented_output": "Nūda sub āstrīs stāt, nēc timet īlla Notum.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 5,
+      "input_with_selected_lexical_macrons": "Saepe levis ventus volvit per prata favillas.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": "  - U  U -   -  -   -  -   -    - U  U -  U  ",
+      "scanner_accented_output": "Saepe levīs vēntūs vōlvīt pēr prāta favīllas.",
+      "notes": [
+        "Corrected invalid fifth foot."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 6,
+      "input_with_selected_lexical_macrons": "Sic cinis ipse volat, pulvere mixtus abit.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -   U U  -  U  U -    -  U U  -  U  U U  ",
+      "scanner_accented_output": "Sīc cinis īpse volāt, pūlvere mīxtus abit.",
+      "notes": [
+        "Dactylic pentameter"
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 7,
+      "input_with_selected_lexical_macrons": "Frons fugit ā terrā levibus iam vecta per arva",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": "  -    U U  -  -  -  U U -   -   -  U  U  -  U",
+      "scanner_accented_output": "Frōns fugit ā tērrā levibūs iām vēcta per ārva",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 8,
+      "input_with_selected_lexical_macrons": "Ventis; fit navis, nec mare nosse potest.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 12,
+      "scansion": " -  -    -   - -    -   U U  -  U  U -   ",
+      "scanner_accented_output": "Vēntīs; fīt nāvīs, nēc mare nōsse potēst.",
+      "notes": [
+        "Spondaic pentameter"
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 9,
+      "input_with_selected_lexical_macrons": "Mox cadit in fossam, tacitō sub sōle quiēscit.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -   U U  -   -  -    U U -  -   - U   U-  U  ",
+      "scanner_accented_output": "Mōx cadit īn fōssām, tacitō sūb sōle quiēscit.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 1,
+      "line": 10,
+      "input_with_selected_lexical_macrons": "Non manet in ventis parvula forma diu.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " -   U U  -   -  -   -  U U  -  U  UU ",
+      "scanner_accented_output": "Nōn manet īn vēntīs pārvula fōrma diu.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Saxea moles stat super amnem frigida nocte.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " - UU  - -    -   U U  -  -    - U U  -  U ",
+      "scanner_accented_output": "Sāxea mōlēs stāt super āmnēm frīgida nōcte.",
+      "notes": [
+        "Corrected invalid fifth foot.",
+        "invalid foot converted to spondee."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Pons vetus et lapides pondera multa ferunt.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -    U U  -   U U -   -  U U  -  U  U -   ",
+      "scanner_accented_output": "Pōns vetus ēt lapidēs pōndera mūlta ferūnt.",
+      "notes": [
+        "Dactylic pentameter"
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Fluminis impetus est gravis; arcus pondera tollunt.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 16,
+      "scansion": "  - U U  -  U U  -     U U   -  -   -  U U  -  -   ",
+      "scanner_accented_output": "Flūminis īmpetus ēst gravis; ārcūs pōndera tōllūnt.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Saxa sub arcu stant, nec fugit inde lapis.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " - U  U  -  -   -     -   U U  -  U  U U  ",
+      "scanner_accented_output": "Sāxa sub ārcū stānt, nēc fugit īnde lapis.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 5,
+      "input_with_selected_lexical_macrons": "Non tamen annōrum vestīgia candidus arcus",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -   U U  -  - -   -  - UU  -  U U  -  U ",
+      "scanner_accented_output": "Nōn tamen ānnōrūm vēstīgia cāndidus ārcus",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 6,
+      "input_with_selected_lexical_macrons": "Celat: iam fessus vulnera multa gerit.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 12,
+      "scansion": " - -    -   -  -   -  U U  -  U  U U  ",
+      "scanner_accented_output": "Cēlāt: iām fēssūs vūlnera mūlta gerit.",
+      "notes": [
+        "Spondaic pentameter"
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 7,
+      "input_with_selected_lexical_macrons": "Rusticus hunc pontem plaustro transire parabat.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -  U U   -    -  -     -   -   -  - U  U - U  ",
+      "scanner_accented_output": "Rūsticus hūnc pōntēm plaustrō trānsīre parābat.",
+      "notes": [
+        "Corrected invalid fifth foot."
+      ]
+    },
+    {
+      "poem": 2,
+      "line": 8,
+      "input_with_selected_lexical_macrons": "Nec timet adventum, saxa quiēta manent.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " -   U U  -  -  -    - U   U- U  U -   ",
+      "scanner_accented_output": "Nēc timet ādvēntūm, sāxa quiēta manēnt.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 3,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Hic lapis ordine nunc stat firmus margine campi.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -   U U  -  U U  -     -   -  -   -  U U  -  U ",
+      "scanner_accented_output": "Hīc lapis ōrdine nūnc stāt fīrmūs mārgine cāmpi.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 3,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Non cadit et pluvias sustinet ille graves.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -   U U  -    U U-   -  U U  -  U   U U  ",
+      "scanner_accented_output": "Nōn cadit ēt pluviās sūstinet īlle graves.",
+      "notes": [
+        "Dactylic pentameter"
+      ]
+    },
+    {
+      "poem": 3,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Tempore consumptus stat murus; frigida saxa",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -  U U  -  -   -    -   - -     - U U  - U",
+      "scanner_accented_output": "Tēmpore cōnsūmptūs stāt mūrūs; frīgida sāxa",
+      "notes": [
+        "Inverted amphibrachs corrected.",
+        "Corrected invalid fifth foot."
+      ]
+    },
+    {
+      "poem": 3,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Muscus iam tegit haec, nec movet illa gelu.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " -  -   -   U U    -    -   U U  -  U  U U ",
+      "scanner_accented_output": "Mūscūs iām tegit haec, nēc movet īlla gelu.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Parvula fēlēs stat nunc prōnō corpore iuxta.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -  U U  - -    -   -     - -  -  U U  -  U ",
+      "scanner_accented_output": "Pārvula fēlēs stāt nūnc prōnō cōrpore iūxta.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Mus fugit in latebras; parva foramina sunt.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -   U U  -   U U  -    -  U  U - U U  -   ",
+      "scanner_accented_output": "Mūs fugit īn latebrās; pārva forāmina sūnt.",
+      "notes": [
+        "Dactylic pentameter"
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Saepe levis fēlēs captat per tecta fugaces",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": "  - U  U -   - -   -  -   -   -  U  U - U ",
+      "scanner_accented_output": "Saepe levīs fēlēs cāptāt pēr tēcta fugāces",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Mures; nec cessat, dum tacet alta domus.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 12,
+      "scansion": " - -    -   -  -    -   U U  -  U  U U  ",
+      "scanner_accented_output": "Mūrēs; nēc cēssāt, dūm tacet ālta domus.",
+      "notes": [
+        "Spondaic pentameter"
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 5,
+      "input_with_selected_lexical_macrons": "Cauda levis motu nunc pulsat frigida saxa.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": "  - U  U -   - -  -    -  -    - U U  - U ",
+      "scanner_accented_output": "Cauda levīs mōtū nūnc pūlsāt frīgida sāxa.",
+      "notes": [
+        "Corrected invalid fifth foot.",
+        "invalid foot converted to spondee."
+      ]
+    },
+    {
+      "poem": 4,
+      "line": 6,
+      "input_with_selected_lexical_macrons": "Mus tamen in tenebrīs tutus ab ōre latet.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": " -   U U  -   U U  -   - U  U  - U  U U  ",
+      "scanner_accented_output": "Mūs tamen īn tenebrīs tūtus ab ōre latet.",
+      "notes": [
+        "Dactylic pentameter"
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Parvulus innocuus nunc mittit in aequora saxum.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 16,
+      "scansion": " -  U U  -  U U-   -    -  U  U   -  U U  - U  ",
+      "scanner_accented_output": "Pārvulus īnnocuūs nūnc mīttit in aequora sāxum.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Saxum ter salit et conditur inde freto.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " - -   -   U U  -   -  U U  -  U   U U ",
+      "scanner_accented_output": "Sāxūm tēr salit ēt cōnditur īnde freto.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Circulus in medio fit latus gurgite longo.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -  U U  -   U U-  -   - -   -  U U  -  U ",
+      "scanner_accented_output": "Cīrculus īn mediō fīt lātūs gūrgite lōngo.",
+      "notes": [
+        "Inverted amphibrachs corrected.",
+        "invalid foot converted to spondee."
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Unda levis pulsat litora nota mihi.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": "-  U  U -   -  -   - U U  - U  U U ",
+      "scanner_accented_output": "Ūnda levīs pūlsāt lītora nōta mihi.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 5,
+      "input_with_selected_lexical_macrons": "Ille manū saxum rursus dē lītore tollit.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 14,
+      "scansion": "-  U  U -  - -   -  -   -  - U U  -  U  ",
+      "scanner_accented_output": "Īlle manū sāxūm rūrsūs dē lītore tōllit.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 5,
+      "line": 6,
+      "input_with_selected_lexical_macrons": "Et numerat saltus, dum movet unda latus.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": "-   U U -   -  -    -   U U  -  U  U U  ",
+      "scanner_accented_output": "Ēt numerāt sāltūs, dūm movet ūnda latus.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 1,
+      "input_with_selected_lexical_macrons": "Dulcia dōna gerit vās parvum, mella sub umbra.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 15,
+      "scansion": " -  UU  - U  U -   -   -  -    -  U  U  -   U ",
+      "scanner_accented_output": "Dūlcia dōna gerīt vās pārvūm, mēlla sub ūmbra.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 2,
+      "input_with_selected_lexical_macrons": "Parva sed in fundō cōpia mellis erat.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " -  U  U  -   -  -  - UU  -  U  U U  ",
+      "scanner_accented_output": "Pārva sed īn fūndō cōpia mēllis erat.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 3,
+      "input_with_selected_lexical_macrons": "Aureus in tenebrīs nitet ūmor; parvula gutta",
+      "meter": "hexameter",
+      "accepted": false,
+      "syllable_count": 15,
+      "scansion": " -  -  -   - -  -   U U  - -    -  U U  -  U",
+      "scanner_accented_output": "",
+      "notes": [
+        "Inverted amphibrachs corrected."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 4,
+      "input_with_selected_lexical_macrons": "Labitur et mensam flumine lenta rigat.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " - U U  -   -  -    - U U  -  U  U U  ",
+      "scanner_accented_output": "Lābitur ēt mēnsām flūmine lēnta rigat.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 5,
+      "input_with_selected_lexical_macrons": "Musca levis venit et dulcem petit ōre liquorem.",
+      "meter": "hexameter",
+      "accepted": true,
+      "syllable_count": 16,
+      "scansion": " -  U  U -   U U  -   -  -   U U  - U  U  - U  ",
+      "scanner_accented_output": "Mūsca levīs venit ēt dūlcēm petit ōre liquōrem.",
+      "notes": [
+        "Valid by positional stresses."
+      ]
+    },
+    {
+      "poem": 6,
+      "line": 6,
+      "input_with_selected_lexical_macrons": "Nec tamen in sūcō lībera penna manet.",
+      "meter": "pentameter",
+      "accepted": true,
+      "syllable_count": 13,
+      "scansion": " -   U U  -   - -  - U U  -  U  U U  ",
+      "scanner_accented_output": "Nēc tamen īn sūcō lībera pēnna manet.",
+      "notes": [
+        "penultimate foot onward normalized."
+      ]
+    }
+  ],
+  "caution": "Heuristic scansion, not an independent guarantee of quantity, grammar, or poetic quality. User accepted approximate syllable lengths; no further metric polishing."
+}

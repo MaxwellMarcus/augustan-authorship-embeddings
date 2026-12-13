@@ -1,0 +1,122 @@
+[
+  {
+    "weighting": "couplet",
+    "reference": "Tibullus",
+    "Sulpicia": 0.9784536279286024,
+    "Garland": 0.9944440182114592
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Propertius",
+    "Sulpicia": 0.9816207920515182,
+    "Garland": 0.9920468601238924
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Ovid",
+    "Sulpicia": 0.98232366921106,
+    "Garland": 0.9919369167333938
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Short Propertius",
+    "Sulpicia": 0.9722796406754667,
+    "Garland": 0.9726917014074408
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Catalepton",
+    "Sulpicia": 0.9773203832395942,
+    "Garland": 0.9815590069228625
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Catalepton (4–10 lines)",
+    "Sulpicia": 0.9769145467036787,
+    "Garland": 0.9709344504534506
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Priapea",
+    "Sulpicia": 0.9807955902185475,
+    "Garland": 0.9864290177522593
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Priapea (4–10 lines)",
+    "Sulpicia": 0.9790863934915801,
+    "Garland": 0.9856096251454117
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Inscriptions",
+    "Sulpicia": 0.9664793938579108,
+    "Garland": 0.9647719239694805
+  },
+  {
+    "weighting": "couplet",
+    "reference": "Synthetic poems",
+    "Sulpicia": 0.9271066976543585,
+    "Garland": 0.944739490316802
+  },
+  {
+    "weighting": "poem",
+    "reference": "Tibullus",
+    "Sulpicia": 0.9769005679093664,
+    "Garland": 0.9945066644509619
+  },
+  {
+    "weighting": "poem",
+    "reference": "Propertius",
+    "Sulpicia": 0.9816958618797655,
+    "Garland": 0.9918597004498199
+  },
+  {
+    "weighting": "poem",
+    "reference": "Ovid",
+    "Sulpicia": 0.981633541692288,
+    "Garland": 0.9913781873957674
+  },
+  {
+    "weighting": "poem",
+    "reference": "Short Propertius",
+    "Sulpicia": 0.9727285856304927,
+    "Garland": 0.9734785628502178
+  },
+  {
+    "weighting": "poem",
+    "reference": "Catalepton",
+    "Sulpicia": 0.9795046711491933,
+    "Garland": 0.9793659817659162
+  },
+  {
+    "weighting": "poem",
+    "reference": "Catalepton (4–10 lines)",
+    "Sulpicia": 0.9770963379820075,
+    "Garland": 0.9708712229545127
+  },
+  {
+    "weighting": "poem",
+    "reference": "Priapea",
+    "Sulpicia": 0.976766308986355,
+    "Garland": 0.9833626892454006
+  },
+  {
+    "weighting": "poem",
+    "reference": "Priapea (4–10 lines)",
+    "Sulpicia": 0.9764517878423113,
+    "Garland": 0.9842065303334093
+  },
+  {
+    "weighting": "poem",
+    "reference": "Inscriptions",
+    "Sulpicia": 0.9651733581753905,
+    "Garland": 0.9649641529085445
+  },
+  {
+    "weighting": "poem",
+    "reference": "Synthetic poems",
+    "Sulpicia": 0.9235744627657032,
+    "Garland": 0.9422752668356101
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "independent_inference_max_abs_error": 0.0,
+  "reloaded_validation_auc_error": 0.0,
+  "train_validation_test_poems_disjoint": true,
+  "frozen_base_unchanged": true,
+  "finite_unit_vectors": true,
+  "propertius_excluded_from_finetuning_and_selection": true,
+  "adapter_sha256": "375602d1b61ebaff5125d92281a2b62869ae12209545e3edbedf73868e191a1b"
+}

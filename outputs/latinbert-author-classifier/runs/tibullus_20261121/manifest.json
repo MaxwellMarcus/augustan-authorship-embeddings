@@ -1,0 +1,120 @@
+{
+  "status": "complete",
+  "held_author": "Tibullus",
+  "seed": 20261121,
+  "authors": [
+    "Horace",
+    "Ovid",
+    "Propertius",
+    "Virgil"
+  ],
+  "selected_step": 1150,
+  "completed_updates": 1550,
+  "training_seconds": 0.9814581659156829,
+  "validation": {
+    "balanced_accuracy": 0.8100732600732602,
+    "balanced_nll": 0.40151345429477187,
+    "balanced_brier": 0.24448148813479367,
+    "per_author_accuracy": {
+      "Horace": 0.9583333333333336,
+      "Ovid": 0.7307692307692307,
+      "Propertius": 0.6761904761904761,
+      "Virgil": 0.875
+    },
+    "row_normalized_confusion": [
+      [
+        0.9583333333333336,
+        0.020833333333333336,
+        0.0,
+        0.020833333333333336
+      ],
+      [
+        0.019230769230769235,
+        0.7307692307692307,
+        0.1826923076923077,
+        0.06730769230769233
+      ],
+      [
+        0.0,
+        0.31488095238095254,
+        0.6761904761904761,
+        0.008928571428571432
+      ],
+      [
+        0.09375,
+        0.03125,
+        0.0,
+        0.875
+      ]
+    ],
+    "passages": 288,
+    "poems": 37,
+    "mean_probability": [
+      0.26553505858650606,
+      0.27168142645765747,
+      0.22796738442451975,
+      0.23481612640954483
+    ],
+    "mean_normalized_entropy": 0.2195838563764652,
+    "mean_max_probability": 0.8719637179158751,
+    "entropy_of_mean_probability": 0.9979379995011797,
+    "mean_total_variation_from_uniform": 0.6434581940956142,
+    "fraction_entropy_at_least_095": 0.0
+  },
+  "training_probe": {
+    "balanced_accuracy": 0.934766747485632,
+    "balanced_nll": 0.18978368316516883,
+    "balanced_brier": 0.10184192070779961,
+    "per_author_accuracy": {
+      "Horace": 0.9870689655172413,
+      "Ovid": 0.8685344827586207,
+      "Propertius": 0.904296875,
+      "Virgil": 0.9791666666666665
+    },
+    "row_normalized_confusion": [
+      [
+        0.9870689655172413,
+        0.0,
+        0.0,
+        0.012931034482758617
+      ],
+      [
+        0.021551724137931032,
+        0.8685344827586207,
+        0.06465517241379308,
+        0.04525862068965515
+      ],
+      [
+        0.00390625,
+        0.087890625,
+        0.904296875,
+        0.00390625
+      ],
+      [
+        0.013888888888888885,
+        0.006944444444444442,
+        0.0,
+        0.9791666666666665
+      ]
+    ],
+    "passages": 1340,
+    "poems": 169,
+    "mean_probability": [
+      0.2536062553444295,
+      0.25166137951956913,
+      0.2386257880439617,
+      0.2561065794163502
+    ],
+    "mean_normalized_entropy": 0.18185844186551772,
+    "mean_max_probability": 0.9033123723968518,
+    "entropy_of_mean_probability": 0.9997344466155872,
+    "mean_total_variation_from_uniform": 0.6667866981944112,
+    "fraction_entropy_at_least_095": 0.0
+  },
+  "entropy_rejection_threshold": 0.49658864736557007,
+  "classifier_sha256": "4de0764ab0bf73928e5e407a005b333dd80dec830f8e81825ea90c738820e849",
+  "plan_sha256": "3d7b6ca6b284ddc981cf2994da972d6550bf72d1dd3440e076f7623e2dca725a",
+  "base_loaded_during_training": false,
+  "held_author_used_in_training_or_selection": false,
+  "validation_reload_nll_error": 0.0
+}
