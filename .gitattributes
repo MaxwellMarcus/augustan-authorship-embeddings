@@ -1,0 +1,9 @@
+*.npz binary
+*.png binary
+*.pdf binary
+*.svg linguist-generated=true
+*.html linguist-generated=true
+*.json linguist-generated=true
+*.jsonl linguist-generated=true
+*.csv linguist-generated=true
+outputs/**/sources/** linguist-vendored=true
